@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T12:00+09:00",
+ "generated_at": "2026-11-29T10:36+09:00",
  "ai_summary": true,
  "categories": [
   {
@@ -62,255 +62,243 @@
  "items": [
   {
    "category": "medical",
-   "title": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
-   "summary": "米メディケアは、インフレ抑制法に基づく医療費抑制の対象を拡大し、特許切れまたは期限が近い13の新薬について2028年の公定価格を設定した。対象となる医薬品は大幅な薬価引き下げに直面することになる。",
-   "link": "https://www.healthcaredive.com/news/inflation-reduction-act-2028-final-medicare-drug-price/875783/",
-   "source": "Healthcare Dive",
+   "title": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
+   "summary": "米食品医薬品局（FDA）は、バーテックス・ファーマシューティカルズが開発中の治験用腎臓病薬に対する審査期間を延長した。同薬を巡っては潜在的な安全性への懸念が指摘されており、疑問に対処するための確認が進められている。",
+   "link": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
+   "source": "STAT",
    "lang": "en",
-   "date": "2026-11-26T01:26+09:00",
-   "title_ja": "米メディケア、インフレ抑制法に基づき新たに13医薬品の2028年価格を設定"
-  },
-  {
-   "category": "medical",
-   "title": "【75歳以上の医療の保険料】都道府県で月4990円〜1万352円の差。均等割は所得に応じ7割・5割・2割軽減 - LIMO | くらしとお金の経済メディア",
-   "summary": "75歳以上が加入する後期高齢者医療制度の保険料は、都道府県により月額4990円から1万352円と大きな差がある。均等割額については、加入者の所得水準に応じて7割、5割、2割の軽減措置が設けられている。",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWVkx1VWxNRU8tNk4zTXRKaVE4WlZmSTRqRmp1N1JaNDZqRm5sSERIdV9qS05NXzU1WWhfYVI5UGRCQW9WNm13SGhET2c?oc=5",
-   "source": "Google News 診療報酬・医療制度",
-   "lang": "ja",
-   "date": "2026-11-28T10:05+09:00",
-   "title_ja": "75歳以上の医療保険料に都道府県で最大2倍超の地域差"
+   "date": "2026-11-28T01:00+09:00",
+   "title_ja": "FDA、バーテックス社の治験中腎臓病薬の審査期間を延長"
   },
   {
    "category": "dental",
-   "title": "歯科定期受診 5割止まり 日本歯科医師会調査 予防の意識 浸透不十分 - 沖縄タイムス社",
-   "summary": "日本歯科医師会の調査によると、歯科の定期受診を行っている人の割合は約5割にとどまっていることが分かった。口腔内の健康維持に向けた予防意識が依然として社会に十分に浸透していない実態が浮き彫りとなっている。",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83R0U5eGFiV1UwSE5NM3BlcEZINVNJeDdBYzJqTVVkcFJqWmFkMHJxeDhBeE5hSzNBdFkzY3NNMnFPeFRNSmRwRzBDbmhtQ2NVTWVWU3BPTlZUSVNpYnc?oc=5",
+   "title": "津堅島に歯科医派遣 日大松戸歯学部 うるま市と協定 - 沖縄タイムス社",
+   "summary": "日本大学松戸歯学部と沖縄県うるま市が協定を締結し、無歯科医地区である津堅島への歯科医師派遣を開始する。離島における歯科医療体制の維持・向上を目指した取り組みである。",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tQlFqSXU4N2Rvcks5VmxFT0lfOTRFTGtpV09lTkFRT1k0NFdQU3FOeHBvandiZEFBOWhGMUpxTng3WEV6clExQ0NkMmlUOHJDUTNRVGRld0xfZzI1Mnc?oc=5",
    "source": "Google News 歯科業界",
    "lang": "ja",
-   "date": "2026-11-28T03:58+09:00",
-   "title_ja": "歯科の定期受診率は5割止まり、日本歯科医師会の調査で予防意識の不足が判明"
+   "date": "2026-11-29T03:58+09:00",
+   "title_ja": "日大松戸歯学部とうるま市が協定、津堅島へ歯科医派遣"
   },
   {
    "category": "business",
-   "title": "データセンター整備めぐり 政府が関係者向け指針策定へ",
-   "summary": "全球的なデータセンター整備の急増に伴い、周辺住民との摩擦が生じていることを受け、政府は事業者や自治体、電力会社が遵守すべき新たな指針を策定する方針を固めた。円滑な整備環境の構築を目指す。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261128de82863",
+   "title": "[ITmedia エンタープライズ] SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+   "summary": "AIエージェントの台頭による「SaaS終焉論」に対し、調査会社ITRが国内147市場を分析した調査結果を発表。2029年度までの見通しを示し、SaaSとAIの最新の関係性や市場への影響について提示している。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+   "source": "ITmedia",
+   "lang": "ja",
+   "date": "2026-11-29T08:00+09:00",
+   "title_ja": "SaaS終焉論に結論、ITRアナリストが指摘するSaaSとAIの関係"
+  },
+  {
+   "category": "business",
+   "title": "通販「フェリシモ」アドレスなど最大166万件余 漏えいのおそれ",
+   "summary": "通信販売大手のフェリシモは、不正アクセスの影響により、メール配信先となっていた最大166万件余りのメールアドレスなどが外部へ漏えいした可能性があると発表した。同社は影響範囲などの確認を進めている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261128de82980",
    "source": "NHK 経済",
    "lang": "ja",
-   "date": "2026-11-28T10:47+09:00",
-   "title_ja": "政府、データセンター整備に伴う地域摩擦防止へ事業者向け指針策定へ"
-  },
-  {
-   "category": "business",
-   "title": "Will new energy fixes cost more in January?",
-   "summary": "イランの軍事衝突による天然ガス価格の急騰を受け、数百万世帯で1月の光熱費が26％跳ね上がる見込みとなっている。エネルギー価格の固定プラン改定に伴う家計への負担増が懸念されている。",
-   "link": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "lang": "en",
-   "date": "2026-11-28T01:05+09:00",
-   "title_ja": "1月の光熱費が26％急騰へ、イラン情勢に伴うガス価格上昇が影響"
+   "date": "2026-11-28T17:18+09:00",
+   "title_ja": "フェリシモで不正アクセス、メールアドレス最大166万件が漏えいの恐れ"
   },
   {
    "category": "politics",
    "title": "問責決議案否決 与党“消費税法案成立を” 野党“疑惑を追及”",
-   "summary": "関文部科学大臣に対する問責決議案は与党などの反対多数で否決された。会期末まで2週間となる中、与党側は食料品の消費税減税関連法案の成立を優先し、野党側は疑惑追及を継続する方針をとっている。",
+   "summary": "閣僚に対する問責決議案が反対多数で否決された。国会会期末が迫る中、与党側は食料品の消費税減税に関連する法案の成立に全力を挙げる方針であり、野党側は疑惑追及を強めている。",
    "link": "https://news.web.nhk/newsweb/na/nd-20261128de82805",
    "source": "NHK 政治",
    "lang": "ja",
    "date": "2026-11-28T06:29+09:00",
-   "title_ja": "関文科相の問責決議案が否決、与党は消費税減税法案の成立に注力へ"
+   "title_ja": "関文科相への問責決議案が否決、与党は消費税減税法案成立を目指す"
   },
   {
    "category": "politics",
-   "title": "独 核禁止条約再検討会議を欠席へ - Yahoo!ニュース",
-   "summary": "ドイツが核兵器禁止条約の再検討会議に欠席する方針を固めた。核廃絶に向けた初の再検討会議が国連本部で開催される中、締約国会議への関与をめぐり、国際世論や各国の安全保障政策における姿勢の違いが浮き彫りとなっている。",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qaXc4R3A5LUxBWXJYWFB3aTBYal8xeHIyMWY3eDQ3XzJHajBnYUY1Uk9WTjBDcG4yLWFxZmlfMUxlWkVuVnlrWndBc3ZqZ0Nt?oc=5",
-   "source": "Google News 政治",
+   "title": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く",
+   "summary": "ウクライナ北部の企業がロシア軍による攻撃を受け7人が死亡した。一方、ロシア側はウクライナのドローン1200機以上を撃墜したと発表しており、両国間での激しい攻撃の応酬が続いている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261129de83127",
+   "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-11-28T11:17+09:00",
-   "title_ja": "ドイツが核兵器禁止条約の再検討会議を欠席へ"
+   "date": "2026-11-29T08:33+09:00",
+   "title_ja": "ロシア軍の攻撃でウクライナ北部にて7人死亡、攻撃の応酬が激化"
   },
   {
    "category": "ai",
-   "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-   "summary": "米国42州の司法長官連合は、連邦破産法第11条の適用下にある対話型AI企業キャラクターAIに対し、ユーザーのチャットデータの売却を阻止する動きを開始した。プライバシー侵害への懸念から共同で差し止めを求めている。",
-   "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-   "source": "The Verge AI",
-   "lang": "en",
-   "date": "2026-11-26T18:54+09:00",
-   "title_ja": "米42州の司法長官、経営破綻したキャラクターAIによるチャット履歴売却の差し止めを要求"
-  },
-  {
-   "category": "ai",
-   "title": "AIリスク監査の実施、わずか5.7％ 内部監査が追い付かない「もう一つのリスク」とは？",
-   "summary": "調査によると、今後重要となるリスクとしてAIを挙げた回答が過半数を占めた一方、AIリスクに対する内部監査を実施済みの企業は5.7％にとどまった。ガバナンス体制がAIの普及スピードに追いついていない実態が示された。",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html",
+   "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+   "summary": "AIエージェントの進展に伴う「SaaS終焉論」に対し、ITRが国内クラウドサービス等の147市場を調査した分析結果を発表。2029年度までの市場予測を示し、AIとSaaSの関係性について説明している。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-11-27T10:50+09:00",
-   "title_ja": "AIリスクを重視する企業は半数超も、内部監査の実施は5.7％にとどまる"
+   "date": "2026-11-29T08:00+09:00",
+   "title_ja": "AIエージェントの台頭とSaaS市場の見通し、ITRアナリストが解説"
   },
   {
-   "category": "startup",
-   "title": "散らばる医療データをAIで使える形にするAevius、2,200万ドルを調達",
-   "summary": "Mass General Brigham からスピンアウトした Aevius は現地時間17日、Insight Partners がリードする2,200万ドルの資金を得て始動したと発表した。同社は、医療のデータを AI […]",
-   "link": "https://thebridge.jp/2026/11/aevius-raises-22m",
-   "source": "THE BRIDGE",
+   "category": "ai",
+   "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+   "summary": "日常業務でのExcel依存が企業のDXやAI活用の妨げとなっている現状を分析。既存の業務慣行や現場の反発を乗り越えて業務改革を成功させた企業の事例を通じ、AI時代の業務のあり方を考察する。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+   "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-11-27T10:13+09:00"
+   "date": "2026-11-29T08:00+09:00",
+   "title_ja": "エクセル依存が招くDXとAI活用の障壁、企業の業務改革事例から探る解決策"
   },
   {
    "category": "startup",
-   "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-   "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-   "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "summary": "Sakana AIのCEOは、自社開発の国産AIモデルについて、日本の安全保障にとどまらず国内の産業競争力を強化することを目的としていると述べた。独自のAI開発を通じて日本の産業基盤の維持と発展を目指す。",
+   "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
    "source": "TechCrunch",
    "lang": "en",
-   "date": "2026-11-26T02:35+09:00"
+   "date": "2026-11-28T23:00+09:00",
+   "title_ja": "Sakana AIのCEO、国産モデルは日本の安全保障以上の意義があると語る"
   },
   {
    "category": "finance",
-   "title": "貸金業関係資料集について掲載しました。",
-   "summary": "",
-   "link": "https://www.fsa.go.jp/status/kasikin/20261126/index.html",
+   "title": "国際関係,金融安定理事会による「グローバルなシステム上重要な銀行（G-SIB）の2026年リスト」を公表しました。",
+   "summary": "金融安定理事会（FSB）は「グローバルなシステム上重要な銀行（G-SIB）の2026年リスト」を公表した。国際的な金融システムの安定性を維持するため、重点的な規制対象となる主要銀行を指定している。",
+   "link": "https://www.fsa.go.jp/inter/fsf/20261126/20261126.html",
    "source": "金融庁",
    "lang": "ja",
-   "date": "2026-11-27T02:00+09:00"
+   "date": "2026-11-27T02:00+09:00",
+   "title_ja": "金融安定理事会による「グローバルなシステム上重要な銀行（G-SIB）の2026年リスト」公表"
   },
   {
    "category": "finance",
-   "title": "為替相場まとめ１１月２３日から１１月２７日の週 - みんかぶ FX/為替",
-   "summary": "為替相場まとめ１１月２３日から１１月２７日の週 みんかぶ FX/為替",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4d3E2X29DMjl0ZVByUUtod1FmVk5CdE5Uanh3RTRkQUpFMkk5SW9MR0lLMmpzMDVsWDhDZzVOa19RYXBvRDBueQ?oc=5",
-   "source": "Google News 市況",
-   "lang": "ja",
-   "date": "2026-11-28T07:50+09:00"
+   "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+   "summary": "11月の相場下落によりS&P 500は調整局面に入った。しかし過去の動向を見ると、調整局面に入ったからといって必ずしも本格的な弱気相場や景気後退に直結するわけではないことが示されている。",
+   "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+   "source": "CNBC Markets",
+   "lang": "en",
+   "date": "2026-11-27T22:21+09:00",
+   "title_ja": "S&P 500が調整局面入りも、必ずしも弱気相場や景気後退を意味せず"
   },
   {
    "category": "society",
-   "title": "皇居「乾通り」で紅葉楽しむ 秋の一般公開はじまる",
-   "summary": "皇居の「乾通り」の一般公開が28日から始まり、大勢の人たちがふだんは立ち入ることができない並木道を歩き、見頃の紅葉を楽しみました。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261128de82874",
-   "source": "NHK 社会",
-   "lang": "ja",
-   "date": "2026-11-28T11:26+09:00"
-  },
-  {
-   "category": "society",
-   "title": "宮城県山中で身元不明2人の遺体 1人は横浜の女子高校生か 警察",
-   "summary": "27日、宮城県の山中で身元が分からない2人が遺体で見つかり、警察はこのうち1人は10月から行方が分からなくなっている横浜市の高校1年の女子生徒の可能性があるとみて確認を進めています。警察は女子生徒を連…",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261127de82799",
+   "title": "ネパール土石流 行方不明者のうち3900人超の死亡認定を勧告",
+   "summary": "ネパールと中国の国境付近で発生した大規模土石流について、ネパールの災害対策委員会は、行方不明者の7割超にあたる3900人以上を死亡認定するよう政府へ勧告した。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261129de83123",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2026-11-28T08:39+09:00"
+   "date": "2026-11-29T08:29+09:00",
+   "title_ja": "ネパール土石流 行方不明者のうち3900人超の死亡認定を勧告"
   },
   {
    "category": "world",
-   "title": "ドイツ 冬の風物詩「クリスマスマーケット」が始まる",
-   "summary": "ドイツで伝統のクリスマスマーケットが始まり、会場には多くの人が訪れてクリスマスの華やかな雰囲気に包まれています。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261128de82848",
+   "title": "スペイン総選挙 きょう投開票 住宅価格高騰への対応など争点",
+   "summary": "スペインで住宅価格高騰などを争点とする総選挙の投開票が行われる。世論調査では野党の国民党が右派勢力と過半数を確保し、8年ぶりの政権交代が実現するとの見方が強まっている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261128de83071",
    "source": "NHK 国際",
    "lang": "ja",
-   "date": "2026-11-28T08:45+09:00"
+   "date": "2026-11-29T04:56+09:00",
+   "title_ja": "スペイン総選挙 きょう投開票 住宅価格高騰への対応など争点"
   },
   {
    "category": "world",
-   "title": "Nigeria's 'ultimate hard man' who become an online meme",
-   "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
+   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "summary": "ミャンマー国軍による空爆が結婚式場や学校を直撃し、数日間で数十人の民間人が死亡した。軍事政権と反政府勢力の衝突が激化し、地域住民への犠牲が拡大している。",
+   "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "lang": "en",
-   "date": "2026-11-28T10:20+09:00"
+   "date": "2026-11-29T01:53+09:00",
+   "title_ja": "ミャンマー国軍の空爆により結婚式場や学校で数十人が死亡"
+  },
+  {
+   "category": "science",
+   "title": "GMOペパボ 利用者情報51万件余漏えい 一部のパスワードも",
+   "summary": "GMOペパボは、自社システムへの不正アクセスによりレンタルサーバー等の利用者情報約51万件が漏えいしたと発表した。一部のパスワードも含まれており、詳細の調査が進められている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261127de82789",
+   "source": "NHK 科学・文化",
+   "lang": "ja",
+   "date": "2026-11-27T22:48+09:00",
+   "title_ja": "GMOペパボ 利用者情報51万件余漏えい 一部のパスワードも"
   },
   {
    "category": "science",
    "title": "生成AIへの不安 「犯罪に悪用される」が73% NHK世論調査",
-   "summary": "急速に普及が進む生成AIについて、NHKの世論調査で期待と不安を聞いたところ、期待することとしては「仕事の効率化が進む」が62％だった一方、不安は「犯罪に悪用される」が最も多く73％でした。",
+   "summary": "NHKの世論調査によると、生成AIへの期待は「仕事の効率化が進む」が62％となった一方、不安としては「犯罪に悪用される」が最多の73％に達したことが明らかになった。",
    "link": "https://news.web.nhk/newsweb/na/nd-20261127de82786",
    "source": "NHK 科学・文化",
    "lang": "ja",
-   "date": "2026-11-28T05:34+09:00"
-  },
-  {
-   "category": "science",
-   "title": "そばチェーン「ゆで太郎」は、なぜ個人情報を「持たない」と決めた？ 8年続いたバースデークラブ終了の理由を社長に聞いた",
-   "summary": "ゆで太郎システムは、個人情報の漏えいリスクを理由に、約4000人が登録する「バースデークラブ」の終了を決めた。8年続けた制度を廃止する理由や、個人情報を持たずに顧客との関係を築く戦略を社長に聞いた。",
-   "link": "https://www.itmedia.co.jp/news/article/2611/28/2000003529/",
-   "source": "ITmedia NEWS",
-   "lang": "ja",
-   "date": "2026-11-28T10:00+09:00"
+   "date": "2026-11-28T05:34+09:00",
+   "title_ja": "生成AIへの不安 「犯罪に悪用される」が73% NHK世論調査"
   },
   {
    "category": "law",
    "title": "無線局の免許等関連手続の電子申請義務化に係る制度改正案に対する意見募集（電波法施行規則の一部を改正する省令案）",
-   "summary": "案の公示日：2026/11/28 受付締切日時：2026/12/28 00:00 カテゴリー：電気通信 問合せ先（所管省庁・部局名等）：総務省総合通信基盤局 電波部電波政策課 電話：03-5253-5874",
+   "summary": "総務省は、無線局の免許手続きにおける電子申請義務化に向けた電波法施行規則の改正案を公表し、意見募集を開始した。デジタル化推進に伴う関係手続きの見直しが行われる。",
    "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210803&Mode=0",
    "source": "パブリックコメント(e-Gov)",
    "lang": "ja",
-   "date": "2026-11-28T00:00+09:00"
+   "date": "2026-11-28T00:00+09:00",
+   "title_ja": "無線局の免許等手続き電子申請義務化に係る制度改正案の意見募集"
   },
   {
    "category": "law",
-   "title": "- 確定申告書等作成コーナー",
-   "summary": "確定申告書等作成コーナー",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4STBuZEl5YTFmbTQ1Slp3NGFxNkR4Y3VHU2V2Q0p4UTF4dkZ2WEFnLUNpR0pkYU1WYldSXzIzeHh0RWhVS2xVZ201TGZCc2RtdXFDMGpTTkE?oc=5",
-   "source": "国税庁・法務省・個人情報保護委員会",
+   "title": "無人航空機の登録講習機関及び登録更新講習機関に関する省令の一部改正（案）に関する意見募集について",
+   "summary": "国土交通省は、無人航空機（ドローン）の登録講習機関および登録更新講習機関に関する省令の一部改正案を公布し、意見募集を開始した。講習機関の適正な運用に向けた見直しが行われる。",
+   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261234&Mode=0",
+   "source": "パブリックコメント(e-Gov)",
    "lang": "ja",
-   "date": "2026-11-28T09:46+09:00"
+   "date": "2026-11-27T00:00+09:00",
+   "title_ja": "無人航空機の登録講習機関等に関する省令改正案の意見募集"
   },
   {
    "category": "environment",
-   "title": "2026年11月 - 環境省",
-   "summary": "2026年11月 環境省",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CTU1QQU5JU2pTV0VsU2tKdHRWeTdlbUtJSzdqR29ad2NhUS1nV3dlTG4wUTI4dUIwSjRoUDFxYXFHUlZVY3R0SVhTMnpuUDRE?oc=5",
-   "source": "環境省・資源エネルギー庁",
-   "lang": "ja",
-   "date": "2026-11-28T11:19+09:00"
-  },
-  {
-   "category": "environment",
-   "title": "The US army just detonated a poison bomb over Iowa | Steven Donziger",
-   "summary": "The shocking situation in Iowa is a metaphor for much of what is wrong with the United States There’s no way to hide it: the US government just deliberately detonated a poison bomb of lead azide over the state of Iowa wh…",
-   "link": "https://www.theguardian.com/commentisfree/2026/nov/27/army-lead-poison-bomb-iowa",
+   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "summary": "活発なエルニーニョ現象に伴う数週間の豪雨により、エクアドルでは少なくとも34人が死亡しました。ペルー北部やエクアドル沿岸部で河川が氾濫し、住民の救助や避難活動が進められています。",
+   "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
    "source": "The Guardian Environment",
    "lang": "en",
-   "date": "2026-11-28T04:30+09:00"
+   "date": "2026-11-29T06:47+09:00",
+   "title_ja": "強烈なエルニーニョ現象によりペルーとエクアドルで河川が氾濫"
+  },
+  {
+   "category": "environment",
+   "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
+   "summary": "土地の沈下と海面の上昇により、2050年までにアフリカの沿岸部にあるメガシティに暮らす700万人以上の住民が、深刻な洪水被害のリスクに晒されると専門家が警告しています。",
+   "link": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
+   "source": "Carbon Brief",
+   "lang": "en",
+   "date": "2026-11-28T04:00+09:00",
+   "title_ja": "2050年までに地盤沈下するアフリカの大都市で700万人が水害リスクに直面"
   },
   {
    "category": "work",
-   "title": "標準的なカリキュラム案で扱う生活上の行為の事例（トルコ語訳） - 日本語教育コンテンツ共有システム",
-   "summary": "標準的なカリキュラム案で扱う生活上の行為の事例（トルコ語訳） 日本語教育コンテンツ共有システム",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOUdWd0xWa1Iya3V3cHZ4Vkc2aHN0WDZ4Z1NfYlEzQktQNUd1eHZhTkMxaGFDZUkyRTA2aGNxNVJrUDl2MTdoZnlRQU0yMzFONnRqR0FQWTBVbXNfMTV3RUdQUU14NEdvamg1QjFrTGgzRnl2NVVpSEwtM0hRTTJlVGc3ZHpMdmJpcjJSclhkSlRyQmF2dHUyWmg0OU43OF9OWmtzdzBaYm5ucVRFMVFiMElYTW1FT0dWYUZHMFpzbG4zNVBZOC1BRi1LTkFJekRFekJ5cGNwb2tHTEtGUk5tYUk1cTZaRlctVXVB?oc=5",
+   "title": "複数の脳領域を同時に刺激するとより複雑な体性感覚が生じる 大阪大学が発見 - 大学ジャーナルオンライン",
+   "summary": "大阪大学の研究グループは、脳の複数の領域を同時に刺激することで、より複雑な体性感覚が生じることを発見しました。脳機能の解明や新たな神経リハビリ技術への応用が期待されます。",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBxUkx3U19mcjhHdTNJMXA1LWUxZEtsWmNkYndFTFlQajcwSDhNczh4Tk5PT3FLeURGa2lpUEswMkdEbzZHTmo0?oc=5",
    "source": "文科省・大学ジャーナル・人事",
    "lang": "ja",
-   "date": "2026-11-27T23:01+09:00"
+   "date": "2026-11-28T17:01+09:00",
+   "title_ja": "大阪大学が複数の脳領域への同時刺激による複雑な体性感覚の発生を発見"
   },
   {
    "category": "work",
-   "title": "令和９年度からの私立大学医学部の収容定員の増加に係る学則変更予定一覧 - 文部科学省",
-   "summary": "令和９年度からの私立大学医学部の収容定員の増加に係る学則変更予定一覧 文部科学省",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEYlB3NDA4cXd6N3pPdFkzMmpJeHBrdjRwNzhZZ1lHR2ktWWh3cDA0NkFmcmNGc3JUNGFvUDhVWHY1enRXSEkybmJqWUZUcXdwVXpnT0wtQ0Q2YUoyNkxCOGhDQ3hKYUJGTy12eEZaMDVNdjFRNlR3?oc=5",
+   "title": "10月時点の大学生就職内定率73％ 人手不足背景に高水準 - 大学ジャーナルオンライン",
+   "summary": "10月時点における大学生の就職内定率が73％に達したことが分かりました。企業の人手不足を背景に採用意欲が高まっており、過去と比較しても高水準を維持しています。",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5LMy1nS1JlYkh4cnNOMWxyNFpsWnNId0ViVmptNmtxNjhhN05JNDNmd2toT1hEMkFqbzBYbG5kRDlCY2F6VE9r?oc=5",
    "source": "文科省・大学ジャーナル・人事",
    "lang": "ja",
-   "date": "2026-11-27T22:08+09:00"
+   "date": "2026-11-28T11:06+09:00",
+   "title_ja": "10月時点の大学生就職内定率は73% 深刻な人手不足背景に高水準維持"
   },
   {
    "category": "security",
-   "title": "Weekly Report: 複数のPalo Alto Networks製品に脆弱性",
-   "summary": "複数のPalo Alto Networks製品に脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261126.html#1",
-   "source": "JPCERT/CC",
-   "lang": "ja",
-   "date": "2026-11-26T09:24+09:00"
+   "title": "Hackers breach US Air Force flagship Cloud One computing platform",
+   "summary": "ハッカーが米空軍の主要クラウド基盤「Cloud One」に侵入したことが報じられました。戦術や人事、後方支援に関する膨大なデータへの影響が懸念されています。",
+   "link": "https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
+   "source": "Defense News",
+   "lang": "en",
+   "date": "2026-11-27T23:23+09:00",
+   "title_ja": "ハッカーが米空軍の基幹クラウドプラットフォーム「Cloud One」に侵入"
   },
   {
    "category": "security",
-   "title": "北九州市小倉南区で防災チャレンジパーク 11月29日、マウンテンバイク走行体験や防災食のキッチンカー登場 - 47NEWS",
-   "summary": "北九州市小倉南区で防災チャレンジパーク 11月29日、マウンテンバイク走行体験や防災食のキッチンカー登場 47NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrdUVpY0d4Qmo4TjhzRXFQT0NWSzNKelpLSWd3OFlBYm5mMkF6Qjlyd3pjQV8yU1RINWt5ZmFHQkJLYVd5bjEzcTRHSQ?oc=5",
+   "title": "ヨーロッパで相次いで発生しているサイバー攻撃：憂慮すべきリスク。 - Vietnam.vn",
+   "summary": "ヨーロッパ各地で深刻なサイバー攻撃が相次いで発生しており、社会インフラや主要機関への影響が懸念されています。安全保障上のリスクに対する脅威が高まっています。",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcFNaWTFMMVh4SVRBUG8zbzBaVUJLSWYyRl9abFlxQXEyZ1RadFN2UE9tZHVycTNJWG1MQ3ZPYlhkNGs1VzRpRk95WFFxTE1DVzZ1aGxpcWZ0c2QtMlh3dmZZZkt2TEdKTmdHZW9SU1NTcDNhdXRsTDBreEtPZDQ4eWtTU3NtdnZtaGc?oc=5",
    "source": "Google News 災害・防衛",
    "lang": "ja",
-   "date": "2026-11-28T11:45+09:00"
+   "date": "2026-11-29T09:52+09:00",
+   "title_ja": "欧州で連続発生するサイバー攻撃と高まるセキュリティ上のリスク"
   }
  ]
 }
