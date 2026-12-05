@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T05:47+09:00",
- "ai_summary": false,
+ "generated_at": "2026-12-05T11:40+09:00",
+ "ai_summary": true,
  "categories": [
   {
    "id": "medical",
@@ -62,255 +62,223 @@
  "items": [
   {
    "category": "medical",
-   "title": "周産期の骨粗鬆症をどう考えるか - 日本医事新報社",
-   "summary": "周産期の骨粗鬆症をどう考えるか 日本医事新報社",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KOUhybUZMakR0MzFhdW5OQ0VlOFhxU2JZb0FIcnRPdW5WS0dscDdfVGFGTDhFeFd6VWFSMGIyZzRCQlh1ZUtoT0JnZkZ4UQ?oc=5",
-   "source": "MT・日本医事新報",
-   "lang": "ja",
-   "date": "2026-12-04T02:50+09:00"
+   "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
+   "summary": "米国の高齢者の多くが肥満治療薬GLP-1のメディケア適用を望んでいるものの、今夏に手頃な価格でのアクセス拡大を目的に開始された試験プログラムについて、約4分の3が依然としてその存在を認識していないことが調査で明らかになった。",
+   "link": "https://www.healthcaredive.com/news/most-seniors-dont-know-about-medicares-glp-1-pilot/876469/",
+   "source": "Healthcare Dive",
+   "lang": "en",
+   "date": "2026-12-05T04:28+09:00",
+   "title_ja": "米メディケアのGLP-1試験適用、高齢者の約4分の3が認知せず"
   },
   {
    "category": "medical",
-   "title": "2026年11月９日 第138回社会保障審議会介護保険部会 議事録",
-   "summary": "",
-   "link": "https://www.mhlw.go.jp/stf/newpage_77804.html",
-   "source": "厚生労働省",
-   "lang": "ja",
-   "date": "2026-12-03T19:00+09:00"
+   "title": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
+   "summary": "エーラース・ダンロス症候群のある病型に対する新たな分類の導入が進められているが、患者の間で反発が広がっている。新分類によって病状が信用されなくなったり、診断が見過ごされたりする人が増えるのではないかという懸念が生じている。",
+   "link": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
+   "source": "STAT",
+   "lang": "en",
+   "date": "2026-12-05T04:34+09:00",
+   "title_ja": "関節過可動型エーラース・ダンロス症候群の改名方針に患者から反発"
   },
   {
    "category": "dental",
-   "title": "豪華講師陣が福岡に集結 OddS総会開催！ - クインテッセンス出版",
-   "summary": "豪華講師陣が福岡に集結 OddS総会開催！ クインテッセンス出版",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YcEFiSk80b3VGeXhhNFVKUUxrQ1V1SC1HYjl5R0dhWHJCTF90OFVoM0ppZzNoZm1FVFBqel81TTBLeG9FSlNjRXV3eXV1aWJXRTN5RzBydm9TUEtMb1E?oc=5",
-   "source": "歯科専門(クインテッセンス・デンタルプラザ)",
-   "lang": "ja",
-   "date": "2026-12-03T18:25+09:00"
+   "title": "Intraoral Cameras Market Forecast to 2035: Growth Accelerates on Digital Dentistry Adoption and Teledentistry Integration - IndexBox",
+   "summary": "2035年までの口腔内カメラ市場予測によると、デジタル歯科の導入進展や遠隔歯科診療との統合により、市場成長が加速する見通しである。技術の進歩と遠隔医療への需要増加が、機器の普及と市場拡大を後押ししている。",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNUw3Njh3ajlxMWxvNkNTRE5XMFI0WV9PaWYtdUM4RzAyRW5EcDYwWlFkRWo5RXlFeC1tOVlKSlZXWHhyNmpEVDZTMXJmVkhMaE9RYTYtbmg0VTZEQVltbWVYd0tBZy1KamRESUptVlIxeEphd1pzbkVvMVlwV1JNRTlTQmE5LXRzcVA2a0RZOUZHWnlWTHBZcW41SjZiRWJtaVlyOU12ZVdrbUZDUUJpVXZTbnljVm1LVWZtZ3BKTkR6eXJNRS1qd0JGd1Vjc0hQazRtazlibjUwam5UOEc2TjR0VFI?oc=5",
+   "source": "Google News Dentistry",
+   "lang": "en",
+   "date": "2026-12-05T09:36+09:00",
+   "title_ja": "口腔内カメラ市場、2035年まで成長加速へ　デジタル・遠隔歯科普及が後押し"
   },
   {
    "category": "dental",
-   "title": "【2026年】前橋市の歯医者さん おすすめしたい15医院 - メディカルドック",
-   "summary": "【2026年】前橋市の歯医者さん おすすめしたい15医院 メディカルドック",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwQjZ6ekVwdEVXZHJaMDdxcDBuSVppMlN5VUczcHZCS1VSdU9nZkV3SVhmbzlMRldYM0YzVWl2QzBhWWtLVEk2OERsSXBfT1pnQXQyQjgxcmpLOUVMbWk2ZEZuc0d2Zw?oc=5",
-   "source": "Google News 歯科業界",
-   "lang": "ja",
-   "date": "2026-12-03T20:14+09:00"
+   "title": "Dentures & Dental Support Market Forecast to 2035: Aging Population and Premiumization Drive Growth - IndexBox",
+   "summary": "2035年に向けた義歯および歯科サポート市場の予測レポートによると、世界的な人口の高齢化と製品のプレミアム化（高付加価値化）が市場拡大の主な成長要因となっている。高齢者層の増加に伴い、義歯や関連支援製品への需要が高まっている。",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdkpZRGpkOUtsNFI2RjdJNWZWZlVhNHdkWC04YTN0Y0NwVkdPZDFJcXJ2WDB6ekRwZF91REJlZ0N2MmRpS09JNVpqZWt6Smc0c2czTDZHYnpGQ0dlSVV2alNJNVZTT0VudGN2M1NTVkVaemZWZUhBUXEyRGRCTjd5T2x5Wlk3ekl3X3A5Vk5oTWl5djVBb2dmTDJKYngxTVBJYU14dkxzRnB2N3ZOVE0yZ0ZQYUJkNGNUV1VtM1ZKZDBBZEty?oc=5",
+   "source": "Google News Dentistry",
+   "lang": "en",
+   "date": "2026-12-05T07:11+09:00",
+   "title_ja": "義歯・歯科サポート市場の2035年予測、高齢化と高付加価値化が成長を牽引"
   },
   {
    "category": "business",
-   "title": "[ITmedia News] カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
-   "summary": "動画生成AI「Kling 4.0」は、プロンプトで指示するだけでなく、AIアシスタントと“壁打ち”しながら映像を詰めていけるようになった。カット割りやアングルの指定、日本語のリップシンクはどこまで通用するのか。筆者自身の声を登録して、トーク動画の生成にも挑んでみた。一発生成の完成度の先に見えてきたのは、映像制作の“やり方”そのものへの問いだった。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
-   "source": "ITmedia",
-   "lang": "ja",
-   "date": "2026-12-03T19:00+09:00"
-  },
-  {
-   "category": "business",
-   "title": "片山財務相がベッセント長官と会談 為替など高い警戒感で一致",
-   "summary": "外国為替市場で円安が進む中、片山財務大臣は3日夜、アメリカのベッセント財務長官とオンラインで会談し、為替を含む市場の動向について日米で高い警戒感を持って連携していくことで一致しました。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261203de85995",
+   "title": "ナスダック株価指数 2％超下落 AI関連銘柄に売り注文広がる",
+   "summary": "4日のニューヨーク株式市場で、半導体やAI関連銘柄を中心に売り注文が先行し、ハイテク株比率が高いナスダック総合株価指数が前日比で580ポイント余り、率にして2.3％を超える大幅な下落を記録した。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261205de86664",
    "source": "NHK 経済",
    "lang": "ja",
-   "date": "2026-12-04T04:04+09:00"
+   "date": "2026-12-05T06:42+09:00",
+   "title_ja": "ナスダックが2％超下落、AI・半導体関連銘柄に売り広がる"
+  },
+  {
+   "category": "business",
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "summary": "米国のトランプ大統領は、米議会で厳しい追及を受けた半導体大手エヌビディアのジェンスン・フアンCEOを擁護した。大統領は半導体を「世界で最も強力な兵器」と位置づけ、フアン氏を保護しなければならないと主張した。",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "lang": "en",
+   "date": "2026-12-05T11:34+09:00",
+   "title_ja": "トランプ米大統領、議会証言後のエヌビディアCEOフアン氏を擁護"
   },
   {
    "category": "politics",
-   "title": "消費税 定数削減 野党は並行審議認めず 会期延長の見方も",
-   "summary": "国会の会期末が迫る中、与党側は、参議院で食料品の消費税減税関連法案の審議を積み重ねるとともに、衆議院議員の定数削減法案を早期に審議入りさせ、ともに会期内に成立させたい考えです。 これに対し野党側は、…",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261204de86032",
+   "title": "消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”",
+   "summary": "食料品の消費税減税関連法案を巡り、参議院の特別委員会で総理出席の質疑が予定されている。会期末が迫る中、与党側が審議を積み重ねて法案成立を目指すのに対し、野党側は責任追及の姿勢を強めており、与野党の攻防が続いている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-04T05:04+09:00"
+   "date": "2026-12-05T05:01+09:00",
+   "title_ja": "食料品消費税減税法案、参院特委で質疑へ　与野党で攻防"
   },
   {
    "category": "politics",
-   "title": "安保3文書有識者報告書 非核三原則の理念維持を 見直し意見も",
-   "summary": "安全保障関連の3文書の改定に向けた政府の有識者会議は近くとりまとめる報告書で、非核三原則について、政策上の方針として堅持してきたことに触れ、こうした基本理念の維持が重要だという認識を示す方向で調整して…",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261203de86007",
+   "title": "成長戦略実行計画案 “来年度から5年間を「集中投資期間」に”",
+   "summary": "政府が取りまとめる成長戦略実行計画案の概要が判明した。来年度からの5年間を「集中投資期間」と位置づけ、おおむね四半期ごとに進捗を点検する方針などを盛り込む見通しで、重点分野への集中的な投資を加速させる狙いがある。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261204de86633",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-04T04:41+09:00"
+   "date": "2026-12-04T23:54+09:00",
+   "title_ja": "政府の成長戦略計画案、来年度から5年間を「集中投資期間」に設定へ"
   },
   {
    "category": "ai",
-   "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
-   "summary": "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-03T17:44+09:00"
-  },
-  {
-   "category": "ai",
-   "title": "Rethinking governance for AI at scale",
-   "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d…",
-   "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "title": "Here’s how AI is hijacking the drug industry from the inside",
+   "summary": "最先端AI企業が製薬業界において主導権を急速に拡大している現状を分析。AIモデルの進化により創薬プロセスや臨床研究の枠組みが根底から変化し、製薬産業の内部構造そのものがAIによって変革されつつある様子を論じている。",
+   "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
    "source": "MIT Technology Review",
    "lang": "en",
-   "date": "2026-12-03T23:00+09:00"
+   "date": "2026-12-04T19:00+09:00",
+   "title_ja": "製薬業界の主導権を握りつつある最先端AIの変革動向"
+  },
+  {
+   "category": "ai",
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "summary": "米フードデリバリー大手のDoorDashは、11月に受けたサイバー攻撃により利用者の住所や連絡先情報が流出したと発表した。ハッカーは自動化されたAIツールを用いてシステムに不正アクセスしたことが判明している。",
+   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "source": "The Verge AI",
+   "lang": "en",
+   "date": "2026-12-04T22:57+09:00",
+   "title_ja": "ドアディッシュ、自動化AIツールを用いたサイバー攻撃で情報漏洩"
   },
   {
    "category": "startup",
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-   "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "summary": "インド政府は業界からの数か月にわたる働きかけを受け、海外投資家が同国で租税条約の優遇措置を適用するための基準を明確化しました。タイガー・グローバルを巡る問題などを経て、税務上の取り扱いにおける指針が整備されました。",
+   "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
    "source": "TechCrunch",
    "lang": "en",
-   "date": "2026-12-04T01:27+09:00"
+   "date": "2026-12-05T05:51+09:00",
+   "title_ja": "インド、海外スタートアップ投資家向けの租税条約適用基準を明確化"
   },
   {
    "category": "startup",
-   "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
-   "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
-   "link": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+   "title": "T. Rowe Price raises $880M for late-stage startups",
+   "summary": "投資信託大手の米ティー・ロウ・プライスは、上場前の大型スタートアップへの投資を目的として約8億8000万ドルを調達しました。アンソロピックやデータブリックスといった企業への投資を視野に入れているとされています。",
+   "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
    "source": "TechCrunch",
    "lang": "en",
-   "date": "2026-12-03T14:00+09:00"
-  },
-  {
-   "category": "finance",
-   "title": "その他,令和８年10月に開催された業界団体との意見交換会において、金融庁が提起した主な論点を公表しました。",
-   "summary": "",
-   "link": "https://www.fsa.go.jp/common/ronten/index.html",
-   "source": "金融庁",
-   "lang": "ja",
-   "date": "2026-12-04T02:00+09:00"
-  },
-  {
-   "category": "finance",
-   "title": "ランド/円【ZARJPY】：外国為替相場FXレート・チャートをリアルタイム表示 - Yahoo!ファイナンス",
-   "summary": "ランド/円【ZARJPY】：外国為替相場FXレート・チャートをリアルタイム表示 Yahoo!ファイナンス",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oeXFlVVRhMEwyZXR0VDVrczRTRVJ6Y3JmTmFEU3pubUVYdXVvMHktMkx2UDBuTlVUbVNFM193NVJTMXgyVmlwSFlkTGVtT2ZPSFUtSzdR?oc=5",
-   "source": "Google News 市況",
-   "lang": "ja",
-   "date": "2026-12-04T03:25+09:00"
+   "date": "2026-12-04T09:38+09:00",
+   "title_ja": "米ティー・ロウ・プライス、上場前の大型スタートアップ向けに約8.8億ドルを調達"
   },
   {
    "category": "society",
-   "title": "遺伝性の乳がんの女性 着床前診断を申請 学会で審査へ",
-   "summary": "出産を希望する大阪の女性が、受精卵に乳がんのリスクを高める遺伝子の変異がないか調べるため「着床前診断」の実施を日本産科婦人科学会に申請したことがわかりました。 着床前診断の審査は倫理面で慎重な検討が…",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261203de86000",
+   "title": "核兵器禁止条約再検討会議 「実効性を強化」の政治宣言で閉幕",
+   "summary": "国連本部で開催されていた核兵器禁止条約の初の再検討会議は、核リスクの高まりを背景に、条約の実効性を強化するという政治宣言を採択して閉幕しました。参加各国は条約の実効性向上に向けて連携する方針を確認しました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261205de86658",
    "source": "NHK 社会",
    "lang": "ja",
-   "date": "2026-12-04T05:00+09:00"
+   "date": "2026-12-05T07:13+09:00",
+   "title_ja": "核兵器禁止条約の再検討会議、実効性強化を掲げる政治宣言を採択し閉幕"
   },
   {
    "category": "society",
-   "title": "核兵器禁止条約会議議長「核の傘はリスク」参加働きかけ強化",
-   "summary": "国連で開かれている核兵器禁止条約の初めての再検討会議の議長がNHKなどのインタビューに応じ「核の傘はリスクを生む」と述べ、日本を含む条約に参加していない国々への働きかけを強めていく考えを示しました。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261204de86030",
-   "source": "NHK 主要",
+   "title": "アメリカ 特殊詐欺の年間被害額3兆円に 日本などと連携強化を",
+   "summary": "東南アジアを拠点とする特殊詐欺によるアメリカ国内の年間被害額が約3兆円に上ることが明らかになりました。被害が深刻化する中、米国務省の高官は日本や東南アジア各国と連携して取り締まりを強化する方針を示しています。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261205de86667",
+   "source": "NHK 社会",
    "lang": "ja",
-   "date": "2026-12-04T05:01+09:00"
+   "date": "2026-12-05T05:22+09:00",
+   "title_ja": "米国の特殊詐欺被害が年3兆円規模に拡大、東南アジア拠点に対策連携へ"
   },
   {
    "category": "world",
-   "title": "エヌビディアCEO 半導体のう回輸出の可能性を認める",
-   "summary": "アメリカの半導体大手、「エヌビディア」のジェンスン・フアンCEOが連邦議会上院の公聴会で証言し、「当社の半導体が搭載されたコンピューターが密輸されていると考えている」と述べ、先端半導体が中国にう回輸出…",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261204de86031",
+   "title": "ヨーロッパ各国などがロシアの「影の船団」制裁対象拡大で一致",
+   "summary": "ロシアが制裁を回避して原油を輸送する「影の船団」に対し、欧州を中心とする約20の国や機関が制裁対象を拡大する方針で一致しました。対象を従来の船舶本体だけでなく、船長や海運業界全体へ広げて締め付けを強化します。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261205de86677",
    "source": "NHK 国際",
    "lang": "ja",
-   "date": "2026-12-04T04:51+09:00"
-  },
-  {
-   "category": "world",
-   "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
-   "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "lang": "en",
-   "date": "2026-12-04T05:11+09:00"
+   "date": "2026-12-05T06:46+09:00",
+   "title_ja": "欧州など約20の国・機関、ロシア「影の船団」の制裁対象を海運業界等へ拡大で一致"
   },
   {
    "category": "science",
-   "title": "個人情報が漏えいしたら何に注意？ 情報ごとのリスクと対策",
-   "summary": "企業などへの不正アクセスによる個人情報の漏えいが相次いでいます。自分の情報が漏えいしたと連絡が来たら、何に気をつければいいのでしょうか。 独立行政法人のIPA＝情報処理推進機構やセキュリティーに詳し…",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261203de85593",
-   "source": "NHK 科学・文化",
-   "lang": "ja",
-   "date": "2026-12-03T19:48+09:00"
-  },
-  {
-   "category": "science",
-   "title": "カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
-   "summary": "動画生成AI「Kling 4.0」は、プロンプトで指示するだけでなく、AIアシスタントと“壁打ち”しながら映像を詰めていけるようになった。カット割りやアングルの指定、日本語のリップシンクはどこまで通用するのか。筆者自身の声を登録して、トーク動画の生成にも挑んでみた。一発生成の完成度の先に見えてきたのは、映像制作の“やり方”そのものへの問いだった。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
+   "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
+   "summary": "YouTubeは人間のアーティストを保護するため、完全AI生成の楽曲を音楽サブスクの収益分配対象から段階的に除外すると発表しました。また、歌声のAI模倣を検出するツールを提供し、おすすめ表示でも人間による楽曲を優先します。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
    "source": "ITmedia NEWS",
    "lang": "ja",
-   "date": "2026-12-03T19:00+09:00"
+   "date": "2026-12-05T09:29+09:00",
+   "title_ja": "YouTube、完全AI生成楽曲を収益分配から除外　歌声模倣の検出ツールも導入"
+  },
+  {
+   "category": "science",
+   "title": "ZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外",
+   "summary": "ZOZOは、開発環境のデータベースに保管されていた取引先1506社や従業員の口座情報などが漏えいしたと発表しました。最大594万人分の注文情報流出が疑われた前回の事案に続く追加調査によって、新たな流出が発覚しました。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+   "source": "ITmedia NEWS",
+   "lang": "ja",
+   "date": "2026-12-04T20:17+09:00",
+   "title_ja": "ZOZO、開発環境から取引先1506社の口座情報流出が判明"
   },
   {
    "category": "law",
-   "title": "トルクロホスメチルに係る食品健康影響評価に関する審議結果（案）についての意見・情報の募集について",
-   "summary": "案の公示日：2026/12/02 受付締切日時：2026/12/31 23:59 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：【本件連絡先】 内閣府食品安全委員会事務局 評価第一課農薬評価室 塩澤、鈴木 電話：03(6234)1187又は1165",
-   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095260980&Mode=0",
+   "title": "結核医療の基準の一部を改正する件（案）について",
+   "summary": "厚生労働省健康・生活衛生局感染症対策課は、「結核医療の基準の一部を改正する件（案）」に関する意見募集を開始した。公示日は2026年12月5日で、受付締切は2027年1月4日0時00分までとなっている。",
+   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260284&Mode=0",
    "source": "パブリックコメント(e-Gov)",
    "lang": "ja",
-   "date": "2026-12-02T00:00+09:00"
-  },
-  {
-   "category": "law",
-   "title": "- 確定申告書等作成コーナー",
-   "summary": "確定申告書等作成コーナー",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nbjdlRG5NR0YyMnBiYWlPRWZsbmc0cmF3Z0pmMHNyajk4MkdTNzVLQTFmck9PQWUtTW8wZ0Y1TW9BUDRISkFEdEJhODJtZmh5ZURKR0ppbk9tVnVzQzRz?oc=5",
-   "source": "国税庁・法務省・個人情報保護委員会",
-   "lang": "ja",
-   "date": "2026-12-04T01:52+09:00"
+   "date": "2026-12-05T00:00+09:00",
+   "title_ja": "厚生労働省が「結核医療の基準」の一部改正案に関する意見募集を実施"
   },
   {
    "category": "environment",
-   "title": "家庭内の粒子状物質（PM）および揮発性有機化合物（VOCs）と幼児期の血圧との関連を検討した学術論文が、小児科学分野の国際学術誌「BMC Pediatrics」に掲載されました。 | 新着情報一覧 | エコチル調査 環境省 - 環境省",
-   "summary": "家庭内の粒子状物質（PM）および揮発性有機化合物（VOCs）と幼児期の血圧との関連を検討した学術論文が、小児科学分野の国際学術誌「BMC Pediatrics」に掲載されました。 | 新着情報一覧 | エコチル調査 環境省 環境省",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lbjFpN0ZpTDNRN1RLWHhzMl9UTDJsdVBFU05LQWc0QVUzcGdfMklVTklTN2RpRXM5cWt6a2JkdnVVdHpUeUk4Mk5qUzhxa1JBRDlVdDlqWnk1OFo3V1BNR1hB?oc=5",
-   "source": "環境省・資源エネルギー庁",
-   "lang": "ja",
-   "date": "2026-12-03T19:44+09:00"
-  },
-  {
-   "category": "environment",
-   "title": "Ben Jennings on this year’s Christmas list – cartoon",
-   "summary": "Continue reading...",
-   "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/03/ben-jennings-on-this-years-christmas-list-us-tech-companies-ai-el-nino-cartoon",
-   "source": "The Guardian Environment",
+   "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
+   "summary": "国際エネルギー機関（IEA）によると、現在進行中のホルムズ危機が「歴史上最大のエネルギーショック」を引き起こしている。この影響により、世界的な脱炭素および電化への移行の動きが急速に加速しているという。",
+   "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+   "source": "Carbon Brief",
    "lang": "en",
-   "date": "2026-12-04T02:41+09:00"
+   "date": "2026-12-05T00:13+09:00",
+   "title_ja": "IEA、史上最大のエネルギーショックが電化を加速させていると指摘"
   },
   {
-   "category": "work",
-   "title": "審議会新着情報一覧 - 文部科学省",
-   "summary": "審議会新着情報一覧 文部科学省",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBV0lObVFtbllVOGo3Ty1qalM0dU8xTk5vQkJQbGI4MWhKVDl6ZDZzYlRaSUxQdlFUMGhVUi1uU0tfdkhhSEZjclJuME4zajhybEdKTVhzZENMVEJWYXNKOQ?oc=5",
-   "source": "文科省・大学ジャーナル・人事",
-   "lang": "ja",
-   "date": "2026-12-04T05:14+09:00"
-  },
-  {
-   "category": "work",
-   "title": "OJTの属人化を解消する支援サービス6選！ 指導のばらつきを抑えて再現性ある育成体制に - HRプロ",
-   "summary": "OJTの属人化を解消する支援サービス6選！ 指導のばらつきを抑えて再現性ある育成体制に HRプロ",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81U3F4MmctZzNoQWw4TWRjWnR0eUx6QXRDTG5LN1JoX0pOTUhYUEltekliUC0welVHYWZlUk8zdjMtbkYtSFRnQW13V2ozb2xhQ3p2QkFBSE1HaUtrNHlUUA?oc=5",
-   "source": "文科省・大学ジャーナル・人事",
-   "lang": "ja",
-   "date": "2026-12-04T04:50+09:00"
+   "category": "environment",
+   "title": "Texas PUC approves El Paso Electric’s $500M gas plant to serve Meta data center",
+   "summary": "テキサス州公益事業委員会は、Metaのデータセンターに電力を供給するエルパソ・エレクトリックの5億ドル規模のガス火力発電所計画を承認した。費用はMeta側が全額負担し、2027年に独立型電源として稼働予定。",
+   "link": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
+   "source": "Utility Dive",
+   "lang": "en",
+   "date": "2026-12-04T22:32+09:00",
+   "title_ja": "米テキサス州規制当局、Metaのデータセンター向けガス発電所を承認"
   },
   {
    "category": "security",
-   "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
-   "summary": "",
-   "link": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
-   "source": "IPA セキュリティ重要情報",
-   "lang": "ja",
-   "date": "2026-12-01T00:00+09:00"
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "summary": "PC周辺機器メーカーG.SKILLの公式サイトがハッキングされ、ソフトウェアのダウンロードリンクが改ざんされた。改ざんされたリンクからはWindows端末でバックドアとして機能するマルウェアが配布されていた。",
+   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "date": "2026-12-05T06:56+09:00",
+   "title_ja": "G.SKILLの公式サイトがハッキング被害、ソフト配布でマルウェア拡散"
   },
   {
    "category": "security",
-   "title": "Weekly Report: GeoServerに複数の脆弱性",
-   "summary": "GeoServerに複数の脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#1",
-   "source": "JPCERT/CC",
-   "lang": "ja",
-   "date": "2026-12-02T09:07+09:00"
+   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "summary": "セキュリティ研究者が、2024年以降ロシアやベラルーシの組織を標的としているバックドア「EAGERBEE」の新たなプラグインを発見した。52種類のコマンドを実行できるスパイ機能を備えているという。",
+   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "source": "The Hacker News",
+   "lang": "en",
+   "date": "2026-12-05T01:16+09:00",
+   "title_ja": "ロシアとベラルーシを狙うサイバー攻撃、バックドア「EAGERBEE」の拡張機能を発見"
   }
  ]
 }
