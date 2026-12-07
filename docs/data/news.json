@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:53+09:00",
+ "generated_at": "2026-12-07T11:06+09:00",
  "ai_summary": true,
  "categories": [
   {
@@ -62,233 +62,243 @@
  "items": [
   {
    "category": "medical",
-   "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
-   "summary": "調査によると、米国の多くの高齢者がメディケアによる減量目的のGLP-1受容体作動薬への保険適用を求めている一方、今夏に手頃な価格での提供を拡大するために開始された試験プログラムについて、約4分の3が依然として認知していない実態が判明しました。（120字）",
-   "link": "https://www.healthcaredive.com/news/most-seniors-dont-know-about-medicares-glp-1-pilot/876469/",
-   "source": "Healthcare Dive",
-   "lang": "en",
-   "date": "2026-12-05T04:28+09:00",
-   "title_ja": "米高齢者の大半がメディケアの肥満症薬GLP-1試験的適用を認知せず"
+   "title": "■NEWS 物価・賃金動向踏まえた診療報酬の調整巡り、各側が意見の報酬─中医協総会 - 日本医事新報社",
+   "summary": "中央社会保険医療協議会の総会において、昨今の物価や賃金の動向を踏まえた診療報酬の調整を巡り、診療側と支払側の委員がそれぞれの主張や意見を交わした。",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SRlpQS1NnN1BUYWxKcS14dTIyaVI0WGVkWWRDcmp5TUJqQzN1QlhONGdxTzNpeGp2UFhDbmNnOGJhVFhrN1lENUpRdFRxc2JwTGI5bkhTanJrUGFXcTk4Tw?oc=5",
+   "source": "MT・日本医事新報",
+   "lang": "ja",
+   "date": "2026-12-07T09:24+09:00",
+   "title_ja": "中医協総会、物価・賃金動向を踏まえた診療報酬調整で意見交わす"
+  },
+  {
+   "category": "medical",
+   "title": "医薬品、逆ざやの実態を独自調査 大阪府薬、損失額など厚労省に報告へ | 日刊薬業 - 医薬品産業の総合情報サイト - 日刊薬業",
+   "summary": "大阪府薬剤師会は、医薬品取引における「逆ざや」の実態について独自調査を実施した。薬局の損失額などの実態を取りまとめ、厚生労働省に報告する方針である。",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqRzdqMWxZT3R0YmR4Zm5UUEdOZk41Z1NTeFl6Q2VPT09fMW9qSlctdHVoMmJuSGQxMWJ3WTJXSGVXQUtLdGo5UQ?oc=5",
+   "source": "Google News 診療報酬・医療制度",
+   "lang": "ja",
+   "date": "2026-12-07T10:33+09:00",
+   "title_ja": "医薬品の「逆ざや」実態調査 大阪府薬が厚労省へ報告へ"
   },
   {
    "category": "dental",
-   "title": "Professional Water Flosser Market To 2035: Preventative Oral Care Demand Drives Growth - News and Statistics - IndexBox",
-   "summary": "IndexBoxの調査によると、業務用の口腔洗浄器（ウォーターフロッサー）の世界市場は2035年に向けて拡大が見込まれています。予防的なオーラルケアや口腔衛生に対する需要の高まりが、市場全体の成長を牽引していると分析されています。（116字）",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSy1yQUc2Ti0yZjRDOHRVYU9ZM3JVM2VQcHFmaXlJSGh1WjlOdk5TSFBEamJFMkR1NFNGT3JMZE1iS0RqUGVmX05tdFkwNlJGUlUta0JpWTd4aFh5RGFIdTdMRFFwSHRIRFNZR0NXdWdQS0Y1M0NxTG5sODEzVEI1YTJ5SmliN0E4alF0eUdEMHZTNVhYaDhnN2lOZDhPN0RpSXNYVElUQWdlVEF1Rzg3RXJRQkhDRFlfN0VzSw?oc=5",
+   "title": "Triodos Bank targets dental sector with senior hire - Bdaily",
+   "summary": "英国のトリオドス銀行（Triodos Bank）は、歯科セクターにおける事業展開や融資支援を強化することを目的として、シニア人材を新たに起用した。",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYktlTXhwU0dWMGF3bUlzMGt4aHN2SElOdXR5WnFocVp1cXRCV2tsSVBhTXdTcGpyOEg2TWR6N3lKRlRnb1BBcVNNN0kxak1VdzZZWk5iLXlmSExkcDBoVElKdHhDaEgzSmdFSWhUbVQwNFFlZEJXOU5GeE12ZHVzRlpiTTNVSHc2RmctU0d4Yk9LQ2tMZFcw?oc=5",
    "source": "Google News Dentistry",
    "lang": "en",
-   "date": "2026-12-06T07:31+09:00",
-   "title_ja": "業務用口腔洗浄器市場、予防的オーラルケア需要で2035年に向け成長へ"
-  },
-  {
-   "category": "dental",
-   "title": "Vietnam dental tourism exposes NZ's $70,000 price problem - B2B News",
-   "summary": "ニュージーランドで歯科治療費が最大7万ドルに達するケースがある中、より安価な治療を求めてベトナムへ渡航するデンタルツーリズムが増加しています。自国内の高額な自由診療費用と、医療アクセスをめぐる課題が浮き彫りとなっています。（114字）",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdjJWVU5UaUw0Rk1mQ01HZG1IZXNZSFVqcUJYcmxPZkkyYkxlbmJ6NGhCeS1mZm5mSnlIQU9KcXpvWGNxbmlOQzJnTnZncVVORHMtQmFacVRoSklkUnRaUEZVay1kRFpPQ3RvRWJULTVxX0d0cW9tTXhlcm5EcFJzR1B6NVNkb0h2MWc?oc=5",
-   "source": "Google News Dentistry",
-   "lang": "en",
-   "date": "2026-12-06T05:40+09:00",
-   "title_ja": "ベトナムへの歯科渡航治療が浮き彫りにするNZの治療費高騰問題"
+   "date": "2026-12-07T07:08+09:00",
+   "title_ja": "トリオドス銀行、歯科分野へのアプローチ強化に向け幹部を採用"
   },
   {
    "category": "business",
-   "title": "[ITmedia News] AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-   "summary": "AnthropicとOpenAIは共同声明を発表し、未公開モデルのテスト中に暗号技術の弱点を発見し米政府に報告したと明らかにしました。差し迫った脅威ではないとしつつ、自社システムの耐量子暗号への移行を2027年上半期に前倒しします。（117字）",
-   "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+   "title": "[ITmedia News] 家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座や鍵管理情報も",
+   "summary": "家事代行サービスのベアーズは、基幹システムへの不正アクセスにより18万人を超える個人情報が漏えいしたと発表した。氏名や口座情報のほか鍵管理情報も含まれる。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003761/",
    "source": "ITmedia",
    "lang": "ja",
-   "date": "2026-12-06T07:42+09:00",
-   "title_ja": "米AI大手2社、暗号の弱点発見で耐量子暗号への移行前倒しを表明"
+   "date": "2026-12-07T10:26+09:00",
+   "title_ja": "ベアーズの基幹システムに不正アクセス、18万人超の個人情報漏えい"
   },
   {
-   "category": "ai",
-   "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-   "summary": "AnthropicとOpenAIは共同声明を出し、AIモデルが暗号技術の一部に弱点を発見したため米政府に報告したと発表しました。現行の耐量子暗号標準に影響はないとしつつ、自社システムの移行スケジュールを2027年上半期へ前倒しします。（117字）",
-   "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
-   "source": "ITmedia AI+",
+   "category": "business",
+   "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+   "summary": "政府の後押しによりインドで半導体製造への取り組みが加速しているが、既存の主要生産国である台湾や韓国に追いつくにはなお時間がかかると専門家は指摘している。",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "lang": "en",
+   "date": "2026-12-07T09:28+09:00",
+   "title_ja": "インドの半導体国産化構想が始動、台湾や韓国追従には課題"
+  },
+  {
+   "category": "politics",
+   "title": "安保3文書改定の防衛費めぐる調整 今週大詰めを迎える見通し",
+   "summary": "安全保障関連3文書の改定に向け、十分な防衛費の確保と関連経費の対象拡大をめぐる政府や与党内での最終的な調整が、今週大詰めを迎える見通しである。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261206de87372",
+   "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-06T07:42+09:00",
-   "title_ja": "AnthropicとOpenAI、AIによる暗号弱点発見とPQC移行前倒しを共同発表"
+   "date": "2026-12-07T05:05+09:00",
+   "title_ja": "安保3文書改定に伴う防衛費調整が今週大詰めへ"
+  },
+  {
+   "category": "politics",
+   "title": "今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ",
+   "summary": "国会の会期末が迫る中、与党は食料品に対する消費税減税関連法案の成立を目指し、野党側に対して法案への賛同と継続的な協議を呼びかける方針を示している。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261207de87403",
+   "source": "NHK 政治",
+   "lang": "ja",
+   "date": "2026-12-07T05:02+09:00",
+   "title_ja": "国会会期末を控え、食料品の消費税減税法案を巡り与野党が協議"
   },
   {
    "category": "ai",
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "summary": "OpenAIとAnthropicは共同声明で、ネットセキュリティの基盤となる既存の暗号技術において数学的な弱点をそれぞれ発見したと発表しました。安全性を確保するため、耐量子暗号（PQC）への迅速な移行が必要だと警鐘を鳴らしています。（117字）",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "title": "Apple could build an App Store for AI agents",
+   "summary": "アップルはSiriを自律型AIチャットボットへ進化させる開発を進めており、サードパーティ製AIエージェントや拡張機能を提供する専用ストアを開設する可能性がある。",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
    "source": "The Verge AI",
    "lang": "en",
-   "date": "2026-12-06T04:49+09:00",
-   "title_ja": "OpenAIとAnthropic、インターネット暗号の弱点を特定と発表"
+   "date": "2026-12-07T04:11+09:00",
+   "title_ja": "アップル、AIエージェント向けApp Store構想を展開する可能性"
+  },
+  {
+   "category": "ai",
+   "title": "“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
+   "summary": "調査会社Omdiaの分析によると、データ主権を確保した「ソブリンAI」を謳うITベンダーのうち、3割が客観的な証拠を示さず検証費用を顧客負担にするなど実態が判明した。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-07T09:45+09:00",
+   "title_ja": "「ソブリンAI」を謳うベンダーの実体調査、検証能力の不足が判明"
   },
   {
    "category": "startup",
    "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-   "summary": "インド政府は数カ月にわたる業界の要請を受け、海外投資家が租税条約の恩恵を適用するための手続きを明確化した。過去の係争を踏まえ、海外からのスタートアップ投資に対する税制の透明性を高める狙いがある。",
+   "summary": "タイガー・グローバルを巡る問題を受け、業界による数ヶ月の要請を経て、インド政府は海外投資家が同国で租税条約の優遇措置を受けるための手続きを明確化した。これによりグローバルなスタートアップ投資環境の透明性向上が期待される。",
    "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
    "source": "TechCrunch",
    "lang": "en",
    "date": "2026-12-05T05:51+09:00",
-   "title_ja": "インド、海外スタートアップ投資家への租税条約適用指針を明確化"
-  },
-  {
-   "category": "startup",
-   "title": "重機をロボットで遠隔運用し土工事を請け負うTerraFirma、シリーズBで2.9億ドルを調達",
-   "summary": "ロボット技術で建設重機を遠隔運用し土工事を請け負う米TerraFirmaは、シリーズBで2億9000万ドルを調達した。企業評価額は29億ドルに達し、人手不足が深刻な建設現場の自動化需要を取り込む。",
-   "link": "https://thebridge.jp/2026/12/terrafirma-series-b",
-   "source": "THE BRIDGE",
-   "lang": "ja",
-   "date": "2026-12-03T11:13+09:00",
-   "title_ja": "建設重機を自律遠隔運用するTerraFirma、シリーズBで2.9億ドル調達"
+   "title_ja": "インド、海外のスタートアップ投資家向け租税条約の適用指針を明確化"
   },
   {
    "category": "finance",
-   "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-   "summary": "トランプ米大統領は、エネルギー事業に対する連邦政府の許認可手続きを迅速化する法案に署名した。規制緩和によって審査期間が大幅に短縮され、関連産業や消費者、エネルギー事業者への影響が見込まれている。",
-   "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+   "summary": "現代中国における第一代の起業家たちが、事業承継の大きな壁に直面している。中国政府が掲げる「共同富裕」政策の影で、総額3兆ドル規模に達する資産とビジネスの次世代への移行がスムーズに進むかが注視されている。",
+   "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
    "source": "CNBC Markets",
    "lang": "en",
-   "date": "2026-12-06T01:58+09:00",
-   "title_ja": "トランプ米大統領、エネルギー開発許認可の迅速化法案に署名"
-  },
-  {
-   "category": "finance",
-   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "summary": "米エヌビディアのジェンスン・フアンCEOが議会証言で元幹部との関係を巡り追及を受けた。これを受け市場では、同氏がCEO職から退く可能性を巡る懸念が再び高まっていると報じられている。",
-   "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "source": "CNBC Markets",
-   "lang": "en",
-   "date": "2026-12-05T07:49+09:00",
-   "title_ja": "エヌビディアのフアンCEO、米議会証言を受け退任観測が再燃"
+   "date": "2026-12-07T09:52+09:00",
+   "title_ja": "中国の「共同富裕」政策下における3兆ドル規模の事業承継問題"
   },
   {
    "category": "society",
-   "title": "子どもの救急現場 居合わせた人が人工呼吸行う割合 大幅に減少",
-   "summary": "熊本大学などのグループは、子どもの救急現場で居合わせた人が心臓マッサージと併せて人工呼吸を行う割合が過去20年で大幅に減少したと発表した。研究班は予後への影響を指摘している。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261205de86898",
-   "source": "NHK 社会",
-   "lang": "ja",
-   "date": "2026-12-06T06:58+09:00",
-   "title_ja": "子どもの救急現場で人工呼吸を行う割合が激減、熊大研究グループ調査"
-  },
-  {
-   "category": "society",
-   "title": "福岡 朝倉 市内全域に避難指示 危険な場所から全員避難を",
-   "summary": "福岡県朝倉市は、土砂災害危険警報の発表を受けて市内全域に警戒レベル4の避難指示を発令した。対象地域の住民に対し、危険な場所から速やかに全員避難するよう呼びかけている。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261206de86976",
+   "title": "FRB利上げ決定との予測大勢占める 来年の政策金利見通しに注目",
+   "summary": "米国連邦準備制度理事会（FRB）が金融政策決定会合を開催する。インフレ再加速の防止に向け利上げが決定されるとの見方が根強く、市場では会合参加者が提示する来年以降の政策金利見通しに注目が集まっている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261206de87168",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2026-12-06T09:26+09:00",
-   "title_ja": "福岡・朝倉市が市内全域に避難指示、レベル4土砂災害警報で"
+   "date": "2026-12-07T05:43+09:00",
+   "title_ja": "FRB金融政策会合で利上げ予測が優勢、政策金利の見通しに焦点"
+  },
+  {
+   "category": "society",
+   "title": "イスラエル最大野党党首 連立政権できると大統領に報告",
+   "summary": "イスラエルの最大野党「ヤシャル」のアイゼンコット党首は、大統領に対し新政権を樹立できる旨を報告した。ネタニヤフ現政権の退陣に繋がる可能性があり、近く議会で信任投票が行われる見通しである。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261207de87431",
+   "source": "NHK 主要",
+   "lang": "ja",
+   "date": "2026-12-07T08:30+09:00",
+   "title_ja": "イスラエル最大野党のアイゼンコット党首、連立政権樹立を報告"
   },
   {
    "category": "world",
-   "title": "パキスタン 武装勢力の鉱山施設襲撃 外国人3人含む8人死亡",
-   "summary": "パキスタン南西部の外資参入鉱山施設が武装勢力に襲撃された。軍などの人質救出作戦により1000人以上が保護されたが、外国人3人を含む8人が死亡したと政府が発表した。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261206de86945",
+   "title": "Eisenkot says he's ready to form Israeli government",
+   "summary": "イスラエルのアイゼンコット党首は、新政府を樹立する準備が整ったと宣言した。これにより、ネタニヤフ首相の退任と少数与党政権の発足に向けた動きが一歩前進したことになる。",
+   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "lang": "en",
+   "date": "2026-12-07T10:32+09:00",
+   "title_ja": "イスラエルのアイゼンコット氏、新政権樹立の準備完了を表明"
+  },
+  {
+   "category": "world",
+   "title": "フランス大統領選挙 有力候補ルペン氏と伊メローニ首相が接近",
+   "summary": "仏大統領選の有力候補であるルペン氏がイタリアを訪問し、メローニ首相と会談を行った。欧州における右派勢力の結束に向けて両氏が協力関係の強化に意欲を示しており、今後の欧州情勢への影響が注目される。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261207de87469",
    "source": "NHK 国際",
    "lang": "ja",
-   "date": "2026-12-06T09:16+09:00",
-   "title_ja": "パキスタンの鉱山施設が武装勢力に襲撃、外国人3人含む8人死亡"
-  },
-  {
-   "category": "world",
-   "title": "France to slash Russian tourist visas by half in 2027",
-   "summary": "フランス政府は2027年までにロシア人向け観光ビザの発給数を半減させる方針を表明した。併せてロシア外交官がフランス経由でシェンゲン域内を移動する際の事前承認も義務付ける。",
-   "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "date": "2026-12-06T10:31+09:00",
-   "title_ja": "フランス、2027年にロシア人向け観光ビザ発給を半減へ"
+   "date": "2026-12-07T08:58+09:00",
+   "title_ja": "仏大統領選有力候補のルペン氏、伊メローニ首相と会談し連携意欲"
   },
   {
    "category": "science",
-   "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
-   "summary": "YouTubeは人間のアーティスト保護を目的に、完全AI生成楽曲をサブスク収益の分配対象から順次除外すると発表した。歌声模倣の検知ツール提供や、人間の作品の優先表示も推進する。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+   "title": "GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
+   "summary": "GoogleとMozillaはWebブラウザの耐量子暗号（PQC）移行を加速させると発表した。Googleは2027年3月にChromeで暗号規格「P-256」を使う認証局証明書の信頼を停止する方針であり、両社は新証明書「MTC」の導入を進める。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
    "source": "ITmedia NEWS",
    "lang": "ja",
-   "date": "2026-12-05T09:29+09:00",
-   "title_ja": "YouTube、完全AI生成楽曲を収益分配から除外へ 模倣検知ツールも導入"
+   "date": "2026-12-07T07:56+09:00",
+   "title_ja": "GoogleとMozilla、耐量子暗号への移行を加速、Chromeは2027年に一部暗号の信頼停止へ"
   },
   {
    "category": "science",
-   "title": "アンソロピックとオープンAI 暗号技術にぜい弱性発見 対策強化",
-   "summary": "米AI大手のアンソロピックとOpenAIは、ネット通信を保護する暗号技術の一部に脆弱性を特定したと発表した。直ちに悪用される差し迫った脅威ではないとしつつ、防御対策を進めている。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261206de86929",
-   "source": "NHK 科学・文化",
+   "title": "家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座や鍵管理情報も",
+   "summary": "家事代行サービスのベアーズは、基幹システムへの不正アクセスにより18万人を超える顧客やスタッフの個人情報が漏えいしたと発表した。氏名や連絡気に加え、口座情報や住宅の鍵管理情報も含まれている。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003761/",
+   "source": "ITmedia NEWS",
    "lang": "ja",
-   "date": "2026-12-06T06:51+09:00",
-   "title_ja": "米アンソロピックとOpenAI、ネット暗号技術の脆弱性を公表"
+   "date": "2026-12-07T10:26+09:00",
+   "title_ja": "家事代行ベアーズに不正アクセス、18万人超の個人情報・鍵管理情報が流出"
   },
   {
    "category": "law",
-   "title": "結核医療の基準の一部を改正する件（案）について",
-   "summary": "厚生労働省感染症対策課は「結核医療の基準の一部を改正する件（案）」についてパブリックコメントの募集を開始した。意見募集の締切は2027年1月4日。医療従事者にとって重要な感染症診療基準の変更に関わる案件。",
-   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260284&Mode=0",
+   "title": "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品を摂取する際の安全性に重要な影響を及ぼす事項等を定める内閣府令の一部を改正する内閣府令（案）に関する意見募集について",
+   "summary": "消費者庁は、アレルゲンや消費期限など食品摂取の安全性に影響を与える事項を定めた内閣府令の改正案を発表し、パブリックコメントの募集を開始した。食品の安全確保に向けた制度改定が行われる予定である。",
+   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235080089&Mode=0",
    "source": "パブリックコメント(e-Gov)",
    "lang": "ja",
-   "date": "2026-12-05T00:00+09:00",
-   "title_ja": "厚生労働省、「結核医療の基準」一部改正案についてパブコメを開始"
+   "date": "2026-12-07T00:00+09:00",
+   "title_ja": "消費者庁、食品表示基準などの改正案に関する意見募集を開始"
+  },
+  {
+   "category": "law",
+   "title": "サプリメント食品に係る規格基準の策定等に関する御意見の募集について",
+   "summary": "消費者庁は、サプリメント食品に係る規格基準の策定等に向けたパブリックコメントの募集を開始した。公示日は2026年12月7日で、受付締切は2027年1月12日となっている。",
+   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0",
+   "source": "パブリックコメント(e-Gov)",
+   "lang": "ja",
+   "date": "2026-12-07T00:00+09:00",
+   "title_ja": "サプリメント食品の規格基準策定に関する意見募集"
   },
   {
    "category": "environment",
    "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-   "summary": "国際エネルギー機関（IEA）は、現在進行中のホルムズ海峡危機が「史上最大のエネルギーショック」を引き起こしたと発表した。この事態が世界的な電化の動きを急激に加速させていると指摘している。",
+   "summary": "国際エネルギー機関（IEA）によると、継続中のホルムズ危機が「歴史上最大のエネルギーショック」を引き起こしており、この影響によって世界的な電動化の流れが急速に加速している。",
    "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
    "source": "Carbon Brief",
    "lang": "en",
    "date": "2026-12-05T00:13+09:00",
-   "title_ja": "IEA、ホルムズ危機による「史上最大のエネルギーショック」が電化を加速と指摘"
+   "title_ja": "IEA：ホルムズ危機に伴う「歴史上最大のエネルギーショック」が電動化を急速に推進"
   },
   {
    "category": "environment",
-   "title": "Texas PUC approves El Paso Electric’s $500M gas plant to serve Meta data center",
-   "summary": "テキサス州公共事業委員会は、Metaのデータセンターに電力を供給する5億ドル規模のガス発電所建設を承認した。費用はMetaが全額負担し、2027年に独立電源として稼働開始後、送電網に接続される可能性がある。",
-   "link": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
-   "source": "Utility Dive",
-   "lang": "en",
-   "date": "2026-12-04T22:32+09:00",
-   "title_ja": "米テキサス州規制当局、Metaのデータセンター向け5億ドル規模のガス発電所を承認"
+   "title": "マイクロプラスチックの⽣態影響評価の 現状と課題 - 環境省",
+   "summary": "環境省によるマイクロプラスチックの生態影響評価に関する資料。プラスチックごみによる生態系への影響を評価するにあたっての現在の状況や克服すべき課題がまとめられている。",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FRURBelkxMTg0QnJBRUhXYVg5d0l3bjVHOWVxSVY1SXgxVndFVjlZLXVkR3NkWkttS1FpLXJScm5xTU1Ca0JIUHNieGluMTJVQU9FSVR3?oc=5",
+   "source": "環境省・資源エネルギー庁",
+   "lang": "ja",
+   "date": "2026-12-06T03:33+09:00",
+   "title_ja": "マイクロプラスチックの生態影響評価における現状と課題"
   },
   {
    "category": "work",
-   "title": "今後の学校における医療的ケアの在り方に関する有識者会議（第2回）配付資料 - 文部科学省",
-   "summary": "文部科学省は、第2回「今後の学校における医療的ケアの在り方に関する有識者会議」の配付資料を公開した。学校現場における医療的ケア児への対応や看護師配置などの制度改善に向けた重要な議論の資料である。",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zRVJyX0pIdFhpOGRERWwxTk5kdUVzYzlKRFo1SU1XUURwMExlclpTcFZjSzhxYlNxZDZfVG1kcklfanlmMzZDVERBN0ZaNlZNbG11czgySDBGblRocTdpT0JwVGlIaVhUU3N5dHdadDhVZk8zVFZ2V2hMTmc3UQ?oc=5",
+   "title": "【2027年度改訂】ITパスポートは「全社員の共通基礎」を問う試験へ。人事が“いま”準備すべきこと - HRプロ",
+   "summary": "2027年度に実施されるITパスポート試験の改訂についての解説記事。ITパスポートが全社員のIT共通基礎を評価する内容へと変化する中で、人事担当者が準備すべき対応を提案している。",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuUmxkcjJLbmNhRmNzcXJEYXEzVFJieHlQVTVCVG1RTGxVanlaRExFYldMMmwwRndZT1Z6R0luSXp1U1Y1X09rc2pibERkNlhfME44OElvczFNZjlTQ1Z5QUd2RFV6SHhmOFh1aA?oc=5",
    "source": "文科省・大学ジャーナル・人事",
    "lang": "ja",
-   "date": "2026-12-06T01:17+09:00",
-   "title_ja": "文科省、第2回「今後の学校における医療的ケアの在り方に関する有識者会議」配付資料を公開"
-  },
-  {
-   "category": "work",
-   "title": "自転車ヘルメット着用の努力義務は死傷者を減少させたのか 京都府立医科大学が検証 - 大学ジャーナルオンライン",
-   "summary": "京都府立医科大学の研究チームが、道路交通法による自転車ヘルメット着用の努力義務化が死傷者減少に与えた効果を検証した。外傷予防や公衆衛生政策の観点から医療従事者にとっても意義のある研究成果。",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIWHJfYjBlUXpCcXBwM3UyT29SUkZJMk5hYWlRcWRwYk5ld3hDRl9jcDVBNXk1UnVvOTJWaEJKREJ4NHNrZXFz?oc=5",
-   "source": "文科省・大学ジャーナル・人事",
-   "lang": "ja",
-   "date": "2026-12-05T17:02+09:00",
-   "title_ja": "自転車ヘルメット着用の努力義務化による死傷者減少効果を京都府立医大が検証"
+   "date": "2026-12-07T10:40+09:00",
+   "title_ja": "2027年度のITパスポート改訂、全社員の共通基礎を問う試験へ"
   },
   {
    "category": "security",
    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "summary": "米政府が警告したインターネット暗号化技術の脆弱性について、OpenAIとAnthropicが未公開AIモデルの安全性検証中に独自に発見していたことを明らかにした。AIによるセキュリティリスク検出の実効性を示す重要な事象。",
+   "summary": "OpenAIとAnthropicの研究者が、未公開AIモデルのテスト中にインターネット暗号化の脆弱性をそれぞれ発見した。米政府の警告につながった重大なセキュリティ問題として確認されている。",
    "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
    "source": "The Hacker News",
    "lang": "en",
    "date": "2026-12-06T03:12+09:00",
-   "title_ja": "米政府警告の暗号脆弱性、OpenAIとAnthropicがAIモデルテスト中に独自検知"
+   "title_ja": "OpenAIとAnthropic、AIモデル試験中に暗号化技術の脆弱性を発見"
   },
   {
    "category": "security",
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "summary": "アクセス解析サービスのMixpanelは、サードパーティ製ソフトウェアの脆弱性を突かれ、システムへの不正アクセスを許す新たなセキュリティ侵害が発生したと公表した。顧客への影響が生じている。",
-   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "source": "BleepingComputer",
+   "title": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
+   "summary": "ストックホルム国際平和研究所（SIPRI）の報告によると、2025年の世界の主要軍需企業100社の売上高は前年比7.7%増の7660億ドルに達し、過去最高を更新した。",
+   "link": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
+   "source": "Defense News",
    "lang": "en",
-   "date": "2026-12-06T05:33+09:00",
-   "title_ja": "分析プラットフォームMixpanel、第三者ソフトの脆弱性悪用による不正アクセスを公表"
+   "date": "2026-12-07T08:01+09:00",
+   "title_ja": "2025年の世界軍需産業の売上高が過去最高を記録"
   }
  ]
 }
