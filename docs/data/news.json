@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T11:06+09:00",
+ "generated_at": "2026-12-08T15:58+09:00",
  "ai_summary": true,
  "categories": [
   {
@@ -62,243 +62,223 @@
  "items": [
   {
    "category": "medical",
-   "title": "■NEWS 物価・賃金動向踏まえた診療報酬の調整巡り、各側が意見の報酬─中医協総会 - 日本医事新報社",
-   "summary": "中央社会保険医療協議会の総会において、昨今の物価や賃金の動向を踏まえた診療報酬の調整を巡り、診療側と支払側の委員がそれぞれの主張や意見を交わした。",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SRlpQS1NnN1BUYWxKcS14dTIyaVI0WGVkWWRDcmp5TUJqQzN1QlhONGdxTzNpeGp2UFhDbmNnOGJhVFhrN1lENUpRdFRxc2JwTGI5bkhTanJrUGFXcTk4Tw?oc=5",
-   "source": "MT・日本医事新報",
+   "title": "【医療と介護の自己負担】1年の合計が「56万円」超なら戻る。75歳以上の一般区分、非課税世帯は31万円（2026年8月〜） - LIMO | くらしとお金の経済メディア",
+   "summary": "2026年8月から医療と介護の年間自己負担合計額の上限が見直される。75歳以上の一般区分で56万円、非課税世帯で31万円を超えた場合に超過分が払い戻される制度となっている。",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zVXdtTjRPN0hiWWpwRTZBZXRFdy10aTZQdjJYU0hWVzlFRm9JUEJDZlNsNGVTSEtqNldlSFJKVDBpVDFvYnBTYlp4Ym4?oc=5",
+   "source": "Google News 診療報酬・医療制度",
    "lang": "ja",
-   "date": "2026-12-07T09:24+09:00",
-   "title_ja": "中医協総会、物価・賃金動向を踏まえた診療報酬調整で意見交わす"
+   "date": "2026-12-08T14:20+09:00",
+   "title_ja": "2026年8月からの医療・介護自己負担額上限制度の見直し"
   },
   {
    "category": "medical",
-   "title": "医薬品、逆ざやの実態を独自調査 大阪府薬、損失額など厚労省に報告へ | 日刊薬業 - 医薬品産業の総合情報サイト - 日刊薬業",
-   "summary": "大阪府薬剤師会は、医薬品取引における「逆ざや」の実態について独自調査を実施した。薬局の損失額などの実態を取りまとめ、厚生労働省に報告する方針である。",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqRzdqMWxZT3R0YmR4Zm5UUEdOZk41Z1NTeFl6Q2VPT09fMW9qSlctdHVoMmJuSGQxMWJ3WTJXSGVXQUtLdGo5UQ?oc=5",
-   "source": "Google News 診療報酬・医療制度",
-   "lang": "ja",
-   "date": "2026-12-07T10:33+09:00",
-   "title_ja": "医薬品の「逆ざや」実態調査 大阪府薬が厚労省へ報告へ"
-  },
-  {
-   "category": "dental",
-   "title": "Triodos Bank targets dental sector with senior hire - Bdaily",
-   "summary": "英国のトリオドス銀行（Triodos Bank）は、歯科セクターにおける事業展開や融資支援を強化することを目的として、シニア人材を新たに起用した。",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYktlTXhwU0dWMGF3bUlzMGt4aHN2SElOdXR5WnFocVp1cXRCV2tsSVBhTXdTcGpyOEg2TWR6N3lKRlRnb1BBcVNNN0kxak1VdzZZWk5iLXlmSExkcDBoVElKdHhDaEgzSmdFSWhUbVQwNFFlZEJXOU5GeE12ZHVzRlpiTTNVSHc2RmctU0d4Yk9LQ2tMZFcw?oc=5",
-   "source": "Google News Dentistry",
+   "title": "STAT+: Public health leaders approve new definition for measles-associated deaths",
+   "summary": "公衆衛生団体が麻疹に関連する死亡の新たな基準を採択した。この標準化により、麻疹が及ぼす健康影響や社会的インパクトの正確な把握と理解の向上が期待されている。",
+   "link": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
+   "source": "STAT",
    "lang": "en",
-   "date": "2026-12-07T07:08+09:00",
-   "title_ja": "トリオドス銀行、歯科分野へのアプローチ強化に向け幹部を採用"
+   "date": "2026-12-08T10:10+09:00",
+   "title_ja": "公衆衛生グループが麻疹関連死亡の新たな定義を承認"
   },
   {
    "category": "business",
-   "title": "[ITmedia News] 家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座や鍵管理情報も",
-   "summary": "家事代行サービスのベアーズは、基幹システムへの不正アクセスにより18万人を超える個人情報が漏えいしたと発表した。氏名や口座情報のほか鍵管理情報も含まれる。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003761/",
-   "source": "ITmedia",
+   "title": "藤井総務相“郵政と郵便の合併検討望ましい 必要な対応行う”",
+   "summary": "郵便事業の赤字が続く中、藤井総務大臣は郵政民営化委員会で進められている日本郵政と日本郵便の合併検討について、総務省として推進することが望ましいとの認識を示した。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261208de88306",
+   "source": "NHK 経済",
    "lang": "ja",
-   "date": "2026-12-07T10:26+09:00",
-   "title_ja": "ベアーズの基幹システムに不正アクセス、18万人超の個人情報漏えい"
+   "date": "2026-12-08T14:31+09:00",
+   "title_ja": "藤井総務相、日本郵政と日本郵便の合併検討を支持"
   },
   {
    "category": "business",
-   "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-   "summary": "政府の後押しによりインドで半導体製造への取り組みが加速しているが、既存の主要生産国である台湾や韓国に追いつくにはなお時間がかかると専門家は指摘している。",
-   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "lang": "en",
-   "date": "2026-12-07T09:28+09:00",
-   "title_ja": "インドの半導体国産化構想が始動、台湾や韓国追従には課題"
+   "title": "政府実施のサイバー攻撃演習 過去最多1000超の事業者参加へ",
+   "summary": "相次ぐ不正アクセスや情報漏えいを受け、政府が10日に実施するサイバー攻撃を想定した机上演習に、過去最多となる1000を超える事業者が参加することとなった。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261208de88280",
+   "source": "NHK 経済",
+   "lang": "ja",
+   "date": "2026-12-08T13:58+09:00",
+   "title_ja": "政府のサイバー攻撃演習に過去最多の1000超事業者が参加へ"
   },
   {
    "category": "politics",
-   "title": "安保3文書改定の防衛費めぐる調整 今週大詰めを迎える見通し",
-   "summary": "安全保障関連3文書の改定に向け、十分な防衛費の確保と関連経費の対象拡大をめぐる政府や与党内での最終的な調整が、今週大詰めを迎える見通しである。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261206de87372",
+   "title": "“新築マンションの短期売買抑制を” 自民 税制調査会会合",
+   "summary": "来年度の税制改正に向け、自民党の税制調査会は新築マンションの投機目的による短期売買を抑制する税制措置について議論し、取引の抑制を求める声や配慮を求める意見が出された。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261208de88293",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-07T05:05+09:00",
-   "title_ja": "安保3文書改定に伴う防衛費調整が今週大詰めへ"
+   "date": "2026-12-08T13:51+09:00",
+   "title_ja": "自民税調、新築マンションの短期投機売買を抑制する税制措置を議論"
   },
   {
    "category": "politics",
-   "title": "今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ",
-   "summary": "国会の会期末が迫る中、与党は食料品に対する消費税減税関連法案の成立を目指し、野党側に対して法案への賛同と継続的な協議を呼びかける方針を示している。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261207de87403",
+   "title": "自民 萩生田幹事長代行 消費税減税法案 野党や無所属働きかけ",
+   "summary": "自民党の萩生田幹事長代行は、食料品の消費税減税関連法案をめぐり、参議院や委員会で与党が少数派となっている状況を踏まえ、野党や無所属議員に働きかける考えを示した。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261208de88202",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-07T05:02+09:00",
-   "title_ja": "国会会期末を控え、食料品の消費税減税法案を巡り与野党が協議"
+   "date": "2026-12-08T12:57+09:00",
+   "title_ja": "自民・萩生田氏、食料品消費税減税法案で野党へ働きかける意向"
   },
   {
    "category": "ai",
-   "title": "Apple could build an App Store for AI agents",
-   "summary": "アップルはSiriを自律型AIチャットボットへ進化させる開発を進めており、サードパーティ製AIエージェントや拡張機能を提供する専用ストアを開設する可能性がある。",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-   "source": "The Verge AI",
-   "lang": "en",
-   "date": "2026-12-07T04:11+09:00",
-   "title_ja": "アップル、AIエージェント向けApp Store構想を展開する可能性"
-  },
-  {
-   "category": "ai",
-   "title": "“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
-   "summary": "調査会社Omdiaの分析によると、データ主権を確保した「ソブリンAI」を謳うITベンダーのうち、3割が客観的な証拠を示さず検証費用を顧客負担にするなど実態が判明した。",
-   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
+   "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+   "summary": "Anthropicのダリオ・アモデイCEOは、検証可能であれば世界規模でのAI開発一時停止に賛成する意向を示しつつ、現実的な対応として法規制や対中規制による開発減速を提案した。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-12-07T09:45+09:00",
-   "title_ja": "「ソブリンAI」を謳うベンダーの実体調査、検証能力の不足が判明"
+   "date": "2026-12-08T12:19+09:00",
+   "title_ja": "AnthropicのCEO、世界的なAI開発一時停止に条件付き賛成を表明"
+  },
+  {
+   "category": "ai",
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "summary": "OpenAI、Nvidia、Microsoft、Notionの4社は、プラットフォームを越えてAIエージェント同士を接続・連携させるための新たな標準規格を導入・採用する方針を発表した。",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "source": "The Verge AI",
+   "lang": "en",
+   "date": "2026-12-08T03:26+09:00",
+   "title_ja": "米IT大手4社がAIエージェントの連携標準策定で提携"
   },
   {
    "category": "startup",
-   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-   "summary": "タイガー・グローバルを巡る問題を受け、業界による数ヶ月の要請を経て、インド政府は海外投資家が同国で租税条約の優遇措置を受けるための手続きを明確化した。これによりグローバルなスタートアップ投資環境の透明性向上が期待される。",
-   "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "summary": "AIを用いたアプリ構築を手がけるスタートアップ企業Anythingが事業を停止し、利用顧客に対して競合サービスであるReplitへの移行を推奨していることが判明した。",
+   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
    "source": "TechCrunch",
    "lang": "en",
-   "date": "2026-12-05T05:51+09:00",
-   "title_ja": "インド、海外のスタートアップ投資家向け租税条約の適用指針を明確化"
+   "date": "2026-12-07T06:42+09:00",
+   "title_ja": "AIアプリ構築のAnythingが評価額1億ドル到達から1年でサービス終了"
   },
   {
    "category": "finance",
-   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-   "summary": "現代中国における第一代の起業家たちが、事業承継の大きな壁に直面している。中国政府が掲げる「共同富裕」政策の影で、総額3兆ドル規模に達する資産とビジネスの次世代への移行がスムーズに進むかが注視されている。",
-   "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+   "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」について公表しました。",
+   "summary": "バーゼル銀行監督委員会は、各種技術的改訂に関する市中協議文書を公表した。国際的な金融規制の基準策定に向けた手続きの一環として各種改訂の協議が行われている。",
+   "link": "https://www.fsa.go.jp/inter/bis/20261207/20261207.html",
+   "source": "金融庁",
+   "lang": "ja",
+   "date": "2026-12-08T02:00+09:00",
+   "title_ja": "バーゼル銀行監督委員会、技術的改訂に関する市中協議文書を公表"
+  },
+  {
+   "category": "finance",
+   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+   "summary": "米連邦準備制度理事会（FRB）にとって今後の利上げ決定自体は比較的容易な判断にとどまり、むしろその後に直面する政策判断や経済舵取りの方が困難になる見通しである。",
+   "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
    "source": "CNBC Markets",
    "lang": "en",
-   "date": "2026-12-07T09:52+09:00",
-   "title_ja": "中国の「共同富裕」政策下における3兆ドル規模の事業承継問題"
+   "date": "2026-12-08T05:42+09:00",
+   "title_ja": "米FRBの利上げ判断とその後の困難な政策運営"
   },
   {
    "category": "society",
-   "title": "FRB利上げ決定との予測大勢占める 来年の政策金利見通しに注目",
-   "summary": "米国連邦準備制度理事会（FRB）が金融政策決定会合を開催する。インフレ再加速の防止に向け利上げが決定されるとの見方が根強く、市場では会合参加者が提示する来年以降の政策金利見通しに注目が集まっている。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261206de87168",
-   "source": "NHK 主要",
+   "title": "東京メトロ 自動運転実証試験 実現すれば運転士乗務なく運行も",
+   "summary": "東京メトロは、運転士免許を持たない係員のみでの運行を目指し、導入に向けた自動運転の実証試験の様子を公開した。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261208de88251",
+   "source": "NHK 社会",
    "lang": "ja",
-   "date": "2026-12-07T05:43+09:00",
-   "title_ja": "FRB金融政策会合で利上げ予測が優勢、政策金利の見通しに焦点"
-  },
-  {
-   "category": "society",
-   "title": "イスラエル最大野党党首 連立政権できると大統領に報告",
-   "summary": "イスラエルの最大野党「ヤシャル」のアイゼンコット党首は、大統領に対し新政権を樹立できる旨を報告した。ネタニヤフ現政権の退陣に繋がる可能性があり、近く議会で信任投票が行われる見通しである。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261207de87431",
-   "source": "NHK 主要",
-   "lang": "ja",
-   "date": "2026-12-07T08:30+09:00",
-   "title_ja": "イスラエル最大野党のアイゼンコット党首、連立政権樹立を報告"
+   "date": "2026-12-08T14:08+09:00",
+   "title_ja": "東京メトロが自動運転の実証試験を公開、運転士不要の運行を目指す"
   },
   {
    "category": "world",
-   "title": "Eisenkot says he's ready to form Israeli government",
-   "summary": "イスラエルのアイゼンコット党首は、新政府を樹立する準備が整ったと宣言した。これにより、ネタニヤフ首相の退任と少数与党政権の発足に向けた動きが一歩前進したことになる。",
-   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "lang": "en",
-   "date": "2026-12-07T10:32+09:00",
-   "title_ja": "イスラエルのアイゼンコット氏、新政権樹立の準備完了を表明"
-  },
-  {
-   "category": "world",
-   "title": "フランス大統領選挙 有力候補ルペン氏と伊メローニ首相が接近",
-   "summary": "仏大統領選の有力候補であるルペン氏がイタリアを訪問し、メローニ首相と会談を行った。欧州における右派勢力の結束に向けて両氏が協力関係の強化に意欲を示しており、今後の欧州情勢への影響が注目される。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261207de87469",
+   "title": "中国海警局の船2隻 沖縄 尖閣諸島沖で日本領海に再び侵入",
+   "summary": "8日朝、沖縄県尖閣諸島沖の日本領海へ中国海警局の船2隻が侵入し、海上保安本部は領海からの退去警告と監視を続けている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261208de88275",
    "source": "NHK 国際",
    "lang": "ja",
-   "date": "2026-12-07T08:58+09:00",
-   "title_ja": "仏大統領選有力候補のルペン氏、伊メローニ首相と会談し連携意欲"
+   "date": "2026-12-08T13:45+09:00",
+   "title_ja": "中国海警局の船2隻が尖閣諸島沖の日本領海へ侵入"
+  },
+  {
+   "category": "world",
+   "title": "Two years after Assad, optimism gives way to realism in Syria",
+   "summary": "アサド政権の崩壊から2年が経過したシリアでは、治安は一定の安定を見せるものの、市民の生活状況は政権下当時よりも困難になっていると多くの住民が指摘している。",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "lang": "en",
+   "date": "2026-12-08T14:53+09:00",
+   "title_ja": "アサド政権終息から2年、シリアで広がる現実主義と生活の苦境"
   },
   {
    "category": "science",
-   "title": "GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
-   "summary": "GoogleとMozillaはWebブラウザの耐量子暗号（PQC）移行を加速させると発表した。Googleは2027年3月にChromeで暗号規格「P-256」を使う認証局証明書の信頼を停止する方針であり、両社は新証明書「MTC」の導入を進める。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
-   "source": "ITmedia NEWS",
-   "lang": "ja",
-   "date": "2026-12-07T07:56+09:00",
-   "title_ja": "GoogleとMozilla、耐量子暗号への移行を加速、Chromeは2027年に一部暗号の信頼停止へ"
+   "title": "Findings upend long-held ideas about how brain’s key gateway works",
+   "summary": "研究により血液脳関門を通過するための新たな規則が明かされ、中枢神経系疾患に対する治療薬を効果的に届ける新手法の開発につながる可能性が示された。",
+   "link": "https://www.science.org/content/article/new-findings-upend-long-held-ideas-about-how-body-s-gateway-brain-actually-works",
+   "source": "Science News",
+   "lang": "en",
+   "date": "2026-12-08T15:51+09:00",
+   "title_ja": "血液脳関門の仕組みに関する新発見が従来の定説を覆す"
   },
   {
    "category": "science",
-   "title": "家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座や鍵管理情報も",
-   "summary": "家事代行サービスのベアーズは、基幹システムへの不正アクセスにより18万人を超える顧客やスタッフの個人情報が漏えいしたと発表した。氏名や連絡気に加え、口座情報や住宅の鍵管理情報も含まれている。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003761/",
+   "title": "「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
+   "summary": "「3COINS」などを展開するパルの通販サイト「PAL CLOSET」が不正アクセスを受け、退会者を含む会員情報約960万件が外部へ流出した。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/",
    "source": "ITmedia NEWS",
    "lang": "ja",
-   "date": "2026-12-07T10:26+09:00",
-   "title_ja": "家事代行ベアーズに不正アクセス、18万人超の個人情報・鍵管理情報が流出"
+   "date": "2026-12-08T13:20+09:00",
+   "title_ja": "パルグループ公式通販サイトに不正アクセス、約960万件の情報流出"
   },
   {
    "category": "law",
    "title": "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品を摂取する際の安全性に重要な影響を及ぼす事項等を定める内閣府令の一部を改正する内閣府令（案）に関する意見募集について",
-   "summary": "消費者庁は、アレルゲンや消費期限など食品摂取の安全性に影響を与える事項を定めた内閣府令の改正案を発表し、パブリックコメントの募集を開始した。食品の安全確保に向けた制度改定が行われる予定である。",
+   "summary": "消費者庁は、アレルゲンや消費期限、加熱要否など食品の安全性に関わる重要事項を定めた内閣府令の改正案についてパブリックコメントの募集を開始した。",
    "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235080089&Mode=0",
    "source": "パブリックコメント(e-Gov)",
    "lang": "ja",
    "date": "2026-12-07T00:00+09:00",
-   "title_ja": "消費者庁、食品表示基準などの改正案に関する意見募集を開始"
+   "title_ja": "アレルゲンや消費期限等の食品表示基準改正案に関する意見募集が開始"
   },
   {
    "category": "law",
    "title": "サプリメント食品に係る規格基準の策定等に関する御意見の募集について",
-   "summary": "消費者庁は、サプリメント食品に係る規格基準の策定等に向けたパブリックコメントの募集を開始した。公示日は2026年12月7日で、受付締切は2027年1月12日となっている。",
+   "summary": "消費者庁は、サプリメント形状の食品にかかる安全性の規格基準策定に向け、広く意見を募るパブリックコメントの実施を発表した。",
    "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0",
    "source": "パブリックコメント(e-Gov)",
    "lang": "ja",
    "date": "2026-12-07T00:00+09:00",
-   "title_ja": "サプリメント食品の規格基準策定に関する意見募集"
+   "title_ja": "サプリメントの規格基準策定に向けた意見募集を消費者庁が公開"
   },
   {
    "category": "environment",
-   "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
-   "summary": "国際エネルギー機関（IEA）によると、継続中のホルムズ危機が「歴史上最大のエネルギーショック」を引き起こしており、この影響によって世界的な電動化の流れが急速に加速している。",
-   "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+   "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
+   "summary": "サンゴ礁に囲まれた低小な熱帯環礁において、現在安全とされる土地の3分の1以上が、海面上昇の影響により2100年までに居住に適さない状態になる可能性があることが、新たな研究予測で示された。",
+   "link": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
    "source": "Carbon Brief",
    "lang": "en",
-   "date": "2026-12-05T00:13+09:00",
-   "title_ja": "IEA：ホルムズ危機に伴う「歴史上最大のエネルギーショック」が電動化を急速に推進"
+   "date": "2026-12-08T05:00+09:00",
+   "title_ja": "海面上昇により熱帯の環礁の3分の1以上が2100年までに危険領域へ"
   },
   {
    "category": "environment",
-   "title": "マイクロプラスチックの⽣態影響評価の 現状と課題 - 環境省",
-   "summary": "環境省によるマイクロプラスチックの生態影響評価に関する資料。プラスチックごみによる生態系への影響を評価するにあたっての現在の状況や克服すべき課題がまとめられている。",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FRURBelkxMTg0QnJBRUhXYVg5d0l3bjVHOWVxSVY1SXgxVndFVjlZLXVkR3NkWkttS1FpLXJScm5xTU1Ca0JIUHNieGluMTJVQU9FSVR3?oc=5",
-   "source": "環境省・資源エネルギー庁",
-   "lang": "ja",
-   "date": "2026-12-06T03:33+09:00",
-   "title_ja": "マイクロプラスチックの生態影響評価における現状と課題"
-  },
-  {
-   "category": "work",
-   "title": "【2027年度改訂】ITパスポートは「全社員の共通基礎」を問う試験へ。人事が“いま”準備すべきこと - HRプロ",
-   "summary": "2027年度に実施されるITパスポート試験の改訂についての解説記事。ITパスポートが全社員のIT共通基礎を評価する内容へと変化する中で、人事担当者が準備すべき対応を提案している。",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuUmxkcjJLbmNhRmNzcXJEYXEzVFJieHlQVTVCVG1RTGxVanlaRExFYldMMmwwRndZT1Z6R0luSXp1U1Y1X09rc2pibERkNlhfME44OElvczFNZjlTQ1Z5QUd2RFV6SHhmOFh1aA?oc=5",
-   "source": "文科省・大学ジャーナル・人事",
-   "lang": "ja",
-   "date": "2026-12-07T10:40+09:00",
-   "title_ja": "2027年度のITパスポート改訂、全社員の共通基礎を問う試験へ"
+   "title": "Texas has a plan to commercialize advanced nuclear",
+   "summary": "テキサス州の先進原子力エネルギー事務局は、開発資金として当初の助成枠3.5億ドルを大幅に上回る総額16.6億ドルの申請を受理した。同州では先進核燃料技術の商業化計画が活発化している。",
+   "link": "https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/",
+   "source": "Utility Dive",
+   "lang": "en",
+   "date": "2026-12-08T01:15+09:00",
+   "title_ja": "米テキサス州が先進原子力発電の商業化に向け計画を推進"
   },
   {
    "category": "security",
-   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "summary": "OpenAIとAnthropicの研究者が、未公開AIモデルのテスト中にインターネット暗号化の脆弱性をそれぞれ発見した。米政府の警告につながった重大なセキュリティ問題として確認されている。",
-   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "summary": "大規模言語モデル（LLM）を活用した攻撃者がApereo CASサーバーに侵入し、約9,000件の多要素認証（MFA）秘密情報を窃取した。AIを利用した攻撃の手法は迅速化かつ高度化している。",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
    "source": "The Hacker News",
    "lang": "en",
-   "date": "2026-12-06T03:12+09:00",
-   "title_ja": "OpenAIとAnthropic、AIモデル試験中に暗号化技術の脆弱性を発見"
+   "date": "2026-12-08T02:50+09:00",
+   "title_ja": "AI支援のハッカーがサーバーに侵入しMFA秘密情報を大量窃取"
   },
   {
    "category": "security",
-   "title": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
-   "summary": "ストックホルム国際平和研究所（SIPRI）の報告によると、2025年の世界の主要軍需企業100社の売上高は前年比7.7%増の7660億ドルに達し、過去最高を更新した。",
-   "link": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
-   "source": "Defense News",
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "summary": "全米退職者協会（AARP）は、人工知能（AI）の急速な変化に伴うセキュリティ保護強化のため、一部のオンラインシステムをオフラインにした。これにより会員アカウントやサービスへのアクセスに影響が出ている。",
+   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "source": "BleepingComputer",
    "lang": "en",
-   "date": "2026-12-07T08:01+09:00",
-   "title_ja": "2025年の世界軍需産業の売上高が過去最高を記録"
+   "date": "2026-12-08T10:25+09:00",
+   "title_ja": "米AARPがAI関連のセキュリティ懸念によりシステムを一時停止"
   }
  ]
 }
