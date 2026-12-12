@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T19:36+09:00",
- "ai_summary": false,
+ "generated_at": "2026-12-12T19:45+09:00",
+ "ai_summary": true,
  "categories": [
   {
    "id": "medical",
@@ -62,255 +62,203 @@
  "items": [
   {
    "category": "medical",
-   "title": "【薬価収載情報】抗てんかん薬「エキスコプリ」など16製品（11月13日収載） - 日本医事新報社",
-   "summary": "【薬価収載情報】抗てんかん薬「エキスコプリ」など16製品（11月13日収載） 日本医事新報社",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40Q0ZrbjBaeGxBcndfdlF1a2RvV1RQRDhVeWc2S0tZSzJreGJZcVY5NHBJUG5KSXQxZDVsVV9rVnR0MnAwUmk4akVQcDhRYTh1S1Etd240QlRuclRJazFyTQ?oc=5",
-   "source": "MT・日本医事新報",
-   "lang": "ja",
-   "date": "2026-12-11T18:01+09:00"
+   "title": "Half of state Medicaid programs expect budget deficits in 2027: KFF",
+   "summary": "KFFの報告によると、米国の州メディケイド加入者数は来年減少すると予測されているものの支出は増加を続けており、約半数の州で予算不足に直面することが確実視されている。(83文字)",
+   "link": "https://www.healthcaredive.com/news/half-of-state-medicaid-programs-expect-budget-deficits-in-2027-kff/877094/",
+   "source": "Healthcare Dive",
+   "lang": "en",
+   "date": "2026-12-12T01:10+09:00",
+   "title_ja": "米メディケイドの半数が2027年に財政赤字を予測、KFF報告"
   },
   {
    "category": "medical",
-   "title": "第34回キャリアコンサルタント登録制度等に関する検討会（会議資料）",
-   "summary": "",
-   "link": "https://www.mhlw.go.jp/stf/newpage_78020.html",
-   "source": "厚生労働省",
-   "lang": "ja",
-   "date": "2026-12-11T17:30+09:00"
+   "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
+   "summary": "多発性骨髄腫の専門家たちは、かつて達成不可能と考えられていた「治癒」という概念の再定義に取り組んでいる。研究者らは、治癒という目標が長年望み夢見てきた到達点であると述べている。(87文字)",
+   "link": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
+   "source": "STAT",
+   "lang": "en",
+   "date": "2026-12-12T18:30+09:00",
+   "title_ja": "多発性骨髄腫の研究者が挑む「治癒」の新たな定義"
   },
   {
    "category": "dental",
-   "title": "歯科衛生士がオンラインで集う場、第6回Quint DH Cafe開催 - クインテッセンス出版",
-   "summary": "歯科衛生士がオンラインで集う場、第6回Quint DH Cafe開催 クインテッセンス出版",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkUm93R3UzbUo2WEpJUG9zaWtyMTQxLXhqZnIxR0V5MUlBSVBMSjB5eFRZbFc4ZElDWXZGR0tVb2lkRUZCM0VNUWJqWWxrXzZ2bFhyQlZUSVJaQQ?oc=5",
-   "source": "歯科専門(クインテッセンス・デンタルプラザ)",
-   "lang": "ja",
-   "date": "2026-12-11T15:39+09:00"
-  },
-  {
-   "category": "dental",
-   "title": "インプラント「All-on-4」を検討中なら必見！失敗しないために知っておきたい「1日で噛める」の罠 - ライブドアニュース",
-   "summary": "インプラント「All-on-4」を検討中なら必見！失敗しないために知っておきたい「1日で噛める」の罠 ライブドアニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MUEJuVlFFcXhtWkdBOEFtZzFoYk9oc0NMXy0xRzhxMlpIQ01pSll4U0pOMHRyVjhWaGFCaVJQNmRxTnJmZV9lM0hNY1kwdVhlMVkwT2RvVkl5aXFpNC1Z?oc=5",
-   "source": "Google News 歯科業界",
-   "lang": "ja",
-   "date": "2026-12-11T18:00+09:00"
+   "title": "Adoption of AI diagnostic tools in dentistry rose 67% in a year, Henry Schein One reports - Oral Health Group",
+   "summary": "ヘンリー・シャイン・ワンの報告によると、歯科分野におけるAI診断ツールの導入率が過去1年間で67％増加した。歯科臨床における人工知能の急速な普及とデジタル化の進展を示している。(86文字)",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNUxwVloxZGZqald3ZHlwQXNIYW5oNUdfeUx2TG5oVDVlWkVTaVlZdnZneWRBcnlITzh1REpPa0RJM2ljazdKZzJLSExLSnQtVVM3ZjR4VHBsTkJPRXVTX2tZdC12OUc4bVJKVmpsMkliRF9OWW5uRTUxZDN2LXVDWWhUZFJUbWN0bGJBTDB1QW9SUmVBTDRsbmhEME9fMFlTM2h6MTRveVByOGdKQmQta3hGZkhaRFdRemZ0Sk55RXFSMzdaQTJYUlhtYi16VTBnZC1zV1ZfWkkwbEdPSDNPZA?oc=5",
+   "source": "Google News Dentistry",
+   "lang": "en",
+   "date": "2026-12-12T17:13+09:00",
+   "title_ja": "歯科におけるAI診断ツールの導入率が1年で67％増加、Henry Schein One報告"
   },
   {
    "category": "business",
-   "title": "[ITmedia News] 「楽天証券離れ」止まらず？ 松井証券への国内株移管、12月は20倍の見込み",
-   "summary": "松井証券は12月11日、楽天証券からの12月の国内株移管額が、1?10月の単月平均の20倍に及ぶ見込みと、ITmedia NEWSの取材に対し明らかにした。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003971/",
-   "source": "ITmedia",
-   "lang": "ja",
-   "date": "2026-12-11T19:03+09:00"
-  },
-  {
-   "category": "business",
-   "title": "サントリー システム障害はサイバー攻撃 きょうは出荷できず",
-   "summary": "10日からグループの商品の出荷管理システムで障害が発生しているサントリーホールディングスは、システム障害がサイバー攻撃によるものだと明らかにしました。この影響で、11日は酒類や清涼飲料の出荷作業ができ…",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261211de89948",
+   "title": "サイバー攻撃で出荷停止のサントリー 代替システムで出荷再開",
+   "summary": "サントリーホールディングスは、サイバー攻撃に伴うシステム障害の影響で一時停止していた酒類や清涼飲料の出荷について、代替システムを構築し12日朝から出荷を再開したと発表した。(86文字)",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261212de90540",
    "source": "NHK 経済",
    "lang": "ja",
-   "date": "2026-12-11T19:15+09:00"
+   "date": "2026-12-12T11:46+09:00",
+   "title_ja": "サントリー、サイバー攻撃による出荷停止から代替システムで再開"
+  },
+  {
+   "category": "business",
+   "title": "防衛費5年間で66.3兆円 3文書改定に向け検討急ぐ 政府与党",
+   "summary": "高市首相は安全保障関連3文書の改定にあたり、来年度からの5年間の防衛費を約66兆3000億円とし、関連経費を合わせ2031年度にGDP比約3％とする方針を表明した。政府与党が検討を進めている。(94文字)",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261212de90493",
+   "source": "NHK 経済",
+   "lang": "ja",
+   "date": "2026-12-12T17:20+09:00",
+   "title_ja": "防衛費が5年間で66.3兆円へ、政府与党が安全保障3文書改定を検討"
   },
   {
    "category": "politics",
-   "title": "高市首相“安保3文書 改定作業を加速”有識者会議の報告受けて",
-   "summary": "高市総理大臣は11日夜、総理大臣官邸で安全保障関連の3文書の改定に向けた政府の有識者会議に出席し、報告書を受け取りました。 このあと高市総理大臣は「安全保障環境の変化を踏まえ、総合的な国力を強化する具…",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261211de90193",
+   "title": "国会の会期延長 消費税減税法案 本会議採決の行方が焦点に",
+   "summary": "国会の会期延長が決まり、参議院本会議で委員会にて否決された食料品の消費税減税関連法案の採決が行われる。与党側が法案成立を目指す一方、野党側との採決の行方が焦点となる。(82文字)",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261212de90494",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-11T18:57+09:00"
+   "date": "2026-12-12T05:29+09:00",
+   "title_ja": "国会会期延長、食料品の消費税減税法案をめぐり本会議採決へ"
   },
   {
    "category": "politics",
-   "title": "同じ日に注射の男女４人がＭＲＳＡ感染、うち１人死亡…香取おみがわ医療センターで院内感染か - 読売新聞",
-   "summary": "同じ日に注射の男女４人がＭＲＳＡ感染、うち１人死亡…香取おみがわ医療センターで院内感染か 読売新聞 【速報】院内感染で1人死亡 香取おみがわ医療センター 関節腔内注射、3人治療中（千葉日報オンライン） Yahoo!ニュース 千葉 香取 病院でMRSA感染 注射受けた患者1人死亡 NHKニュース 香取おみがわ医療センター 注射で4人が細菌感染し1人死亡 敗血症性ショック 感染経路は調査中 千葉県 TBS NEWS DIG 注射受け感染症６…",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wQ0k1d1R1MFBMRGhPTENxV1VxSHREXzVnZ01YRkhMRzNUTTlFaUw1OU5aZ2tHLWZqS1otQ2JWeS1CdjN2ZXo3U2dFejZzZ194ZWdBaVoyOW1wcnplalFiN2xPWXU1dw?oc=5",
+   "title": "日米関係「悪い」日本４７％で過去最多、同盟国軽視のトランプ氏に不満か…日米共同世論調査 - 読売新聞",
+   "summary": "読売新聞による日米共同世論調査で、日米関係を「悪い」と答えた日本人が47％に達し過去最多となった。同盟国を軽視する姿勢を見せるトランプ氏への不満が背景にあるとされる。(83文字)",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zaThqcEE5d29EQVB1aXZQSzY5eVppcWxNSXJyTEpNX2xvNFNMa1NIOFFGZEEyTXJENlpLZm1yQ2NBN2k4NTI1SWl5SDkxcVVQVTBGWExaLW1UZGlZZkpEejE0WnVHcF9SeXpDVnZpbERVTU5Va1E?oc=5",
    "source": "Google News 政治",
    "lang": "ja",
-   "date": "2026-12-11T18:10+09:00"
+   "date": "2026-12-12T18:19+09:00",
+   "title_ja": "日米共同世論調査、日米関係「悪い」が日本で47％と過去最多に"
   },
   {
    "category": "ai",
-   "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
-   "summary": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+   "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+   "summary": "OpenAIは最上位モデル「GPT-6.3 Astra」を発表した。動画や音声の直接理解に対応し、1日以上の自律稼働モードを導入。料金枠内で前世代比約3倍利用可能となり、API料金据え置きで専門業務やコーディング性能を向上させた。(111文字)",
+   "link": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-12-11T19:05+09:00"
+   "date": "2026-12-12T09:26+09:00",
+   "title_ja": "OpenAIが「GPT-6.3 Astra」発表、動画・音声を直接理解"
   },
   {
    "category": "ai",
-   "title": "Four not-quite-breakthroughs that will shape 2027",
-   "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your a…",
-   "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-   "source": "MIT Technology Review",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "summary": "OpenAIは、音声や動画を初めてネイティブに認識可能となった新たな主力AIモデル「GPT-6.3 Astra」の提供を開始した。従来のツール分割処理から直接理解する方式へと進化した。(89文字)",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "source": "The Verge AI",
    "lang": "en",
-   "date": "2026-12-11T19:00+09:00"
+   "date": "2026-12-12T04:00+09:00",
+   "title_ja": "OpenAI、動画と音声をネイティブに理解する「GPT-6.3 Astra」を発表"
   },
   {
    "category": "startup",
-   "title": "仕事を先回りして進めるAIエージェント「Claude Duet」、研究プレビューを終え150か国超で提供",
-   "summary": "Anthropic は現地時間10日、仕事向けの AI エージェント「Claude Duet」が研究プレビューを終えたと発表した。待機リストはなくなり、150を超える国で Pro、Max、Ultra、Team の各プラン […]",
-   "link": "https://thebridge.jp/2026/12/claude-duet-general-availability",
-   "source": "THE BRIDGE",
-   "lang": "ja",
-   "date": "2026-12-11T10:20+09:00"
-  },
-  {
-   "category": "startup",
-   "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-   "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
-   "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+   "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+   "summary": "投資銀行などの資産運用会社向けにAIを活用した財務分析ツールを提供するフィンテック企業のRogoが、シリーズEで4億ドルを調達した。前回の大型調達からわずか8カ月で企業評価額は37億5000万ドルに達した。",
+   "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
    "source": "TechCrunch",
    "lang": "en",
-   "date": "2026-12-11T07:56+09:00"
+   "date": "2026-12-11T06:09+09:00",
+   "title_ja": "AI金融フィンテックのRogo、評価額37.5億ドルに到達"
   },
   {
    "category": "finance",
-   "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
-   "summary": "",
-   "link": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
-   "source": "金融庁",
-   "lang": "ja",
-   "date": "2026-12-12T00:00+09:00"
-  },
-  {
-   "category": "finance",
-   "title": "円相場 値下がり 一時1ドル＝161円台後半に - NHKニュース",
-   "summary": "円相場 値下がり 一時1ドル＝161円台後半に NHKニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TcVpNdlFrYmpBbHFLZlR0Ym1fektmM1UtdzI0eEhyM3lGTEhpd1pMTlViOUdNQUpyM1Jzak94MWNGb2xlc2Q3MWRHVUF6M1FRZGRpRlp6allPamlXNjJ3?oc=5",
-   "source": "Google News 市況",
-   "lang": "ja",
-   "date": "2026-12-11T18:22+09:00"
+   "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+   "summary": "米連邦準備制度理事会（FRB）のグールズビー総裁は、インフレが悪化しているとの懸念を示した。特にサービス分野のインフレや、AI開発・設備増強に関連する品目の価格動向を懸念材料として挙げている。ウォーラー理事も追加利上げを主張した。",
+   "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "source": "CNBC Markets",
+   "lang": "en",
+   "date": "2026-12-12T04:52+09:00",
+   "title_ja": "米FRBのグールズビー総裁、インフレ悪化に懸念表明"
   },
   {
    "category": "society",
-   "title": "陸自隊員死亡 むちでたたく行為などは数日間繰り返されたか",
-   "summary": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で、死亡した隊員に対しむちや竹刀でたたくなどの行為は数日間にまたがって繰り返されていた疑いがあることが捜…",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261211de90148",
-   "source": "NHK 社会",
-   "lang": "ja",
-   "date": "2026-12-11T19:27+09:00"
-  },
-  {
-   "category": "society",
-   "title": "東京大学を「国際卓越研究大学」に認定せず 文科省が結果公表",
-   "summary": "文部科学省は東京大学について、国が重点的に支援する「国際卓越研究大学」への認定を行わないとする有識者会議の審査結果を公表しました。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261211de90236",
+   "title": "セルビア 防衛産業工場で大規模な爆発 死傷者多数か",
+   "summary": "セルビアにある防衛産業の工場で大規模な爆発事故が発生した。現地メディアの報道によると、死者が確認されているほか、およそ700人に上る負傷者が出ていると伝えられており、被害の全容把握が進められている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261212de90673",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2026-12-11T19:10+09:00"
+   "date": "2026-12-12T19:18+09:00",
+   "title_ja": "セルビアの防衛産業工場で大規模爆発、負傷者約700人か"
+  },
+  {
+   "category": "society",
+   "title": "国連事務総長の後任が決まらない いったいなぜ？",
+   "summary": "国連のグテーレス事務総長の任期満了まで残り1カ月を切るなか、安全保障理事会で後任を選出するための投票が延期される状況が続いている。国際協調が揺らぐなか、選出プロセスの停滞が国連の運営体制に与える影響が懸念されている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261212de90526",
+   "source": "NHK 主要",
+   "lang": "ja",
+   "date": "2026-12-12T19:24+09:00",
+   "title_ja": "国連事務総長の後任選びが難航、安保理で投票延期続く"
   },
   {
    "category": "world",
-   "title": "イスラエル新政権始動 連立拡大し政権運営安定できるか",
-   "summary": "イスラエルのアイゼンコット新首相は11日、初めての閣議を開きました。パレスチナのガザ地区をめぐる和平計画の実施などに取り組む姿勢を強調していますが、議会で過半数を確保しないなかでの政権発足となったため…",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261211de90393",
+   "title": "米議会上院 新たなつなぎ予算可決 政府機関の一部閉鎖回避へ",
+   "summary": "米議会上院は、連邦政府の当面の活動資金を確保するための新たなつなぎ予算案を可決した。これにより、政府資金が枯渇して一部の政府機関が閉鎖に追い込まれる事態は回避される見通しとなった。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261212de90612",
    "source": "NHK 国際",
    "lang": "ja",
-   "date": "2026-12-11T19:19+09:00"
+   "date": "2026-12-12T16:46+09:00",
+   "title_ja": "米上院がつなぎ予算案を可決、政府機関の一部閉鎖を回避へ"
   },
   {
    "category": "world",
-   "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-   "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "summary": "欧州格安航空大手のライアンエアーとジェットツーでデータ侵害が発生し、合計約57万5000人の乗客情報が影響を受けた。ライアンエアーで約50万人、ジェットツーで約7万5000人の個人データが対象となった。",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "lang": "en",
-   "date": "2026-12-11T18:53+09:00"
+   "date": "2026-12-12T16:37+09:00",
+   "title_ja": "欧州航空大手2社でデータ侵害、乗客57万人に影響"
   },
   {
    "category": "science",
-   "title": "インフルエンザ8道県で1医療機関あたり30人超 増加続く",
-   "summary": "12月6日までの1週間に全国から報告されたインフルエンザの患者数は1医療機関あたり22.63人と前の週の1.4倍あまりに増えました。 8つの道と県で30人以上となっていて、各自治体は警報を出すなどし…",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261211de90251",
-   "source": "NHK 科学・文化",
-   "lang": "ja",
-   "date": "2026-12-11T18:03+09:00"
-  },
-  {
-   "category": "science",
-   "title": "「楽天証券離れ」止まらず？ 松井証券への国内株移管、12月は20倍の見込み",
-   "summary": "松井証券は12月11日、楽天証券からの12月の国内株移管額が、1?10月の単月平均の20倍に及ぶ見込みと、ITmedia NEWSの取材に対し明らかにした。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003971/",
+   "title": "“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと",
+   "summary": "楽天証券は、テスト環境への不正アクセスにより顧客情報が漏えいした問題で初の記者会見を開いた。検証環境に本番データが存在していた経緯や原因を説明し、セキュリティ管理態勢の不備について経営陣が陳謝した。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/",
    "source": "ITmedia NEWS",
    "lang": "ja",
-   "date": "2026-12-11T19:03+09:00"
+   "date": "2026-12-11T21:33+09:00",
+   "title_ja": "楽天証券が情報漏洩で初会見、テスト環境に本番データ流用"
   },
   {
-   "category": "law",
-   "title": "「犯罪被害者等給付金の支給等による犯罪被害者等の支援に関する法律施行令の一部を改正する政令案」に対する意見の募集について",
-   "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/10 00:00 カテゴリー：警察 問合せ先（所管省庁・部局名等）：警察庁犯罪被害者等施策推進課 電話：03-3581-0141（内線2828）",
-   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=120260030&Mode=0",
-   "source": "パブリックコメント(e-Gov)",
-   "lang": "ja",
-   "date": "2026-12-11T00:00+09:00"
-  },
-  {
-   "category": "law",
-   "title": "山下貴司法務大臣が次期駐日欧州連合代表部大使による表敬訪問を受けました。 - 法務省",
-   "summary": "山下貴司法務大臣が次期駐日欧州連合代表部大使による表敬訪問を受けました。 法務省",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zWjV0VmhUeGdaaGFCWDRpTHRreWliZDVUTjhDWkF3bkdYb1gxbDhqSlJPVVZYVnY5bzhMYWl6ZUthRndvUm9oZl9ENTMyTkpPYWVqYzJsZlJZeDV3ekpoNklKOA?oc=5",
-   "source": "国税庁・法務省・個人情報保護委員会",
-   "lang": "ja",
-   "date": "2026-12-11T17:25+09:00"
-  },
-  {
-   "category": "environment",
-   "title": "「デコ活」 - env.go.jp",
-   "summary": "「デコ活」 env.go.jp",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDlxS2RFUUVuYmxDUHRyZUpBbnNXQUdUM1kySHk0aTF6NnRkSUFiLU9pUzUxSWVBQk1CVm1JRUVQc25KWm96SW1Fc3N2NU9JUy1vTTRiSm1RZFRxMElHck9EbzN4OU95X2ZfcjFKakk0YnJEXzd1aUhUUTRXWjVPQ0FMSFZxek5FbkNiRmpJRDJuTHFKZXdnWHl0N2lmRGNZcjh6Rg?oc=5",
-   "source": "環境省・資源エネルギー庁",
-   "lang": "ja",
-   "date": "2026-12-11T16:54+09:00"
-  },
-  {
-   "category": "environment",
-   "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-   "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean…",
-   "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-   "source": "The Guardian Environment",
+   "category": "science",
+   "title": "Federal research spending at U.S. universities rose last year despite Trump. Surprised?",
+   "summary": "米国の大学における連邦政府からの研究開発支出額は昨年増加したものの、関係省庁による新規助成金の交付が抑制されていることから、今年は減少に転じる可能性が指摘されている。学術研究の持続性に影響を与える懸念がある。",
+   "link": "https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised",
+   "source": "Science News",
    "lang": "en",
-   "date": "2026-12-11T18:37+09:00"
+   "date": "2026-12-12T19:42+09:00",
+   "title_ja": "米大学の連邦研究開発費、昨年は増加も今後は減少懸念"
   },
   {
-   "category": "work",
-   "title": "実務から研究・教育の道へ - 文部科学省",
-   "summary": "実務から研究・教育の道へ 文部科学省",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QaVR4TlFONTl3Y2NWTjd1T0hpVDdMRW5XMlhxX2ZYV0FPc29xQmhQU1d3MnFFU3M4eTR2VGJjUDk2MzJMOUJEN2haOEJnU1pWNmNZeGQ0VzVwT2tIcGd5QTF6aDFEM3FxZWZ4cGNENEVMb3B6dFZtTw?oc=5",
-   "source": "文科省・大学ジャーナル・人事",
-   "lang": "ja",
-   "date": "2026-12-11T18:34+09:00"
-  },
-  {
-   "category": "work",
-   "title": "中央教育審議会大学分科会法科大学院等特別委員会（第１２６回） インナー会議議事次第 １ - 文部科学省",
-   "summary": "中央教育審議会大学分科会法科大学院等特別委員会（第１２６回） インナー会議議事次第 １ 文部科学省",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UNVdqY0N0Rm5TaXJZZzRIZURFUzJYUFpyR1dYWExqS1cxRF9NRXN5OVR0WW5IWkZEaHAwNk9Qemw2aElTRDBuOGc0djQ4ZmJIX0JtT2sxeXJaTFdjZU91cmhDZXNBR2V4V1dNUXpKZlp4Z2lORzIwNg?oc=5",
-   "source": "文科省・大学ジャーナル・人事",
-   "lang": "ja",
-   "date": "2026-12-11T18:34+09:00"
+   "category": "environment",
+   "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
+   "summary": "テキサス州の送電網運用者が公表したデータセンター計画の監査によると、計画されているデータセンターの多くは契約上の最終利用顧客が存在しない。送電網から供給される電力に大きく依存する投機的な建設計画であることが浮き彫りとなっている。（115字）",
+   "link": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
+   "source": "Utility Dive",
+   "lang": "en",
+   "date": "2026-12-11T23:07+09:00",
+   "title_ja": "テキサス州で計画されるデータセンターの大半に契約済みの最終利用顧客が存在せず"
   },
   {
    "category": "security",
-   "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
-   "summary": "",
-   "link": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-   "source": "IPA セキュリティ重要情報",
-   "lang": "ja",
-   "date": "2026-12-11T00:00+09:00"
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "summary": "ライアンエアーは、利用しているサードパーティの決済サービスプロバイダーであるAPEXXにおいてデータ侵害が発生し、約50万人の乗客の個人情報が流出したことを公表した。決済事業者のセキュリティ侵害による大規模な情報流出事案となる。（117字）",
+   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "date": "2026-12-12T05:16+09:00",
+   "title_ja": "ライアンエアーの決済代行業者でデータ侵害、乗客50万人に影響"
   },
   {
    "category": "security",
-   "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
-   "summary": "",
-   "link": "https://www.jpcert.or.jp/at/2026/at260039.html",
-   "source": "JPCERT/CC",
-   "lang": "ja",
-   "date": "2026-12-11T13:30+09:00"
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "summary": "攻撃者がARTEX AIフレームワークを使用し、クラシックASP.NETの脆弱性を経由して侵入したサーバー上で、マシンキーやデータベース資格情報などを探索したとマイクロソフトが公表した。パッチ適用後もアクセスを維持する狙いがあるとされる。（120字）",
+   "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "source": "The Hacker News",
+   "lang": "en",
+   "date": "2026-12-12T19:10+09:00",
+   "title_ja": "NemesIISハッカーがARTEX AIを悪用、パッチ後もアクセス維持狙いASP.NETキーを探索"
   }
  ]
 }
