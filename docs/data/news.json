@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:53+09:00",
+ "generated_at": "2026-12-14T18:09+09:00",
  "ai_summary": true,
  "categories": [
   {
@@ -62,203 +62,183 @@
  "items": [
   {
    "category": "medical",
-   "title": "【薬価収載情報】抗てんかん薬「エキスコプリ」など16製品（11月13日収載） - 日本医事新報社",
-   "summary": "11月13日付の薬価収載情報として、抗てんかん薬「エキスコプリ」をはじめとする16製品が新たに収載されたことが公表された。臨床現場での薬剤の取り扱いや保険診療において関心の高い情報となっている。",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40Q0ZrbjBaeGxBcndfdlF1a2RvV1RQRDhVeWc2S0tZSzJreGJZcVY5NHBJUG5KSXQxZDVsVV9rVnR0MnAwUmk4akVQcDhRYTh1S1Etd240QlRuclRJazFyTQ?oc=5",
-   "source": "MT・日本医事新報",
-   "lang": "ja",
-   "date": "2026-12-13T13:02+09:00",
-   "title_ja": "抗てんかん薬「エキスコプリ」など16製品が薬価収載"
+   "title": "Half of state Medicaid programs expect budget deficits in 2027: KFF",
+   "summary": "KFFの報告書によると、全米のメディケイド制度において来年は登録者数が減少する一方、支出増が続く見込みである。これにより半数の州が2027年に予算不足に直面することがほぼ確実視されている。",
+   "link": "https://www.healthcaredive.com/news/half-of-state-medicaid-programs-expect-budget-deficits-in-2027-kff/877094/",
+   "source": "Healthcare Dive",
+   "lang": "en",
+   "date": "2026-12-12T01:10+09:00",
+   "title_ja": "米メディケイド、支出増と登録減で過半数の州が2027年に財政赤字の見通し"
   },
   {
    "category": "medical",
-   "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
-   "summary": "米国血液学会（ASH）年次総会にて、Beam社が開発する鎌状赤血球症治療薬の有望なデータが発表された。あわせて、多発性骨髄腫が治癒可能な疾患と見なせるかについての議論が行われるなど、治療の進歩が注目を集めている。",
-   "link": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
-   "source": "STAT",
-   "lang": "en",
-   "date": "2026-12-13T07:49+09:00",
-   "title_ja": "米国血液学会でBeam社の鎌状赤血球症治療データや多発性骨髄腫の進歩に注目"
-  },
-  {
-   "category": "business",
-   "title": "[ITmedia Mobile] 国税庁のWebサイトが約3日ぶりに復旧 e-Taxなど6サイトが運用再開も、電子入札システムはまだ停止",
-   "summary": "国税庁は不審な通信の検知により一時停止していた公式Webサイトなど6サイトの運用を約3日ぶりに再開した。安全性が確認された一方、公売の電子入札システムは停止が続いている。年末調整の時期と重なり、利用者の間では懸念の声が上がった。",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news009.html",
-   "source": "ITmedia",
+   "title": "薬事審議会 再生医療等製品・生物由来技術部会を開催します",
+   "summary": "厚生労働省は薬事審議会の再生医療等製品・生物由来技術部会を開催することを公表した。再生医療等製品や生物由来技術に関連する承認審査や安全対策などの審議が行われる見込みである。",
+   "link": "https://www.mhlw.go.jp/stf/newpage_77838.html",
+   "source": "厚生労働省",
    "lang": "ja",
-   "date": "2026-12-13T14:00+09:00",
-   "title_ja": "国税庁のWebサイトが約3日ぶりに復旧、電子入札システムは停止継続"
+   "date": "2026-12-14T14:00+09:00",
+   "title_ja": "厚労省、薬事審議会 再生医療等製品・生物由来技術部会を開催へ"
+  },
+  {
+   "category": "dental",
+   "title": "Jiaxing Zhejiang-Based Invisible Orthodontics Firm: 2nd Domestic Market Leader with Over 55% Gross Profit Margin Successfully Completes IPO - 36Kr",
+   "summary": "中国・浙江省嘉興市を拠点とする透明マウスピース矯正企業が新規株式公開（IPO）を完了した。国内市場シェア2位で粗利益率は55％を超えており、今後の成長動向が注目されている。",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sRjZtUTJnTE9vZnJsNXNha05kU3ZlNk9NcFhFbnJNckpzSW0ybmxmRWxyUFo3V3hYRnNoOXlWNmtJVEZsYm5XSkplNVZYQURheUw4?oc=5",
+   "source": "Google News Dentistry",
+   "lang": "en",
+   "date": "2026-12-14T17:41+09:00",
+   "title_ja": "中国のマウスピース矯正企業がIPO完了、粗利益率55％超で市場シェア国内2位"
   },
   {
    "category": "business",
-   "title": "全日空 会員向けサービス不正アクセスで停止 情報流出は調査中",
-   "summary": "全日空は、マイレージサービスのシステムで不正アクセスが確認されたため、オンラインチェックインなど会員向けサービスを停止したと発表した。個人情報の流出有無は調査中であり、現時点で航空便の運航に大きな影響は出ていない。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261213de90770",
+   "title": "食料品の消費税率1％に 来年4月から2年間 影響は？",
+   "summary": "来年4月から2年間、食料品の消費税率が1％に引き下げられる見通しとなった。一方、外食産業の税率は10％のままであるため、飲食店の客足減少など業界への影響を懸念する声が出ている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261214de91174",
    "source": "NHK 経済",
    "lang": "ja",
-   "date": "2026-12-13T10:41+09:00",
-   "title_ja": "全日空、マイレージシステムへの不正アクセスで会員向けサービスを停止"
+   "date": "2026-12-14T18:02+09:00",
+   "title_ja": "食料品の消費税率を1％に引き下げ、外食との税率差に懸念"
+  },
+  {
+   "category": "business",
+   "title": "[ITmedia Mobile] ヨドバシカメラに不正アクセス、顧客のメールアドレス約1043万件が流出 外部連携システムが標的に",
+   "summary": "ヨドバシカメラは管理システムが不正アクセスを受け、顧客のメールアドレス1043万2119件が外部に流出したと発表した。外部連携システムが標的とされ、同社はフィッシング詐欺への注意を呼びかけている。",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news073.html",
+   "source": "ITmedia",
+   "lang": "ja",
+   "date": "2026-12-14T16:13+09:00",
+   "title_ja": "ヨドバシカメラに不正アクセス、顧客メアド約1043万件が流出"
   },
   {
    "category": "politics",
-   "title": "高市首相 EU委員長と会談へ“EV優遇措置念頭に協議開始調整”",
-   "summary": "高市総理大臣はG20サミットに合わせ、EUのフォンデアライエン欧州委員長と会談する見通しとなった。EUが検討している域内生産EVに対する優遇措置を念頭に、双方による通商協議の開始に向けた調整を進める。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
+   "title": "G20開幕へ トランプ氏「貿易や戦争と平和について話し合う」",
+   "summary": "主要20カ国（G20）首脳会議が米フロリダ州マイアミで開催される。トランプ大統領は、貿易問題や戦争と平和に関する議論を重点的に話し合う意欲を示した。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261213de90971",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-13T05:02+09:00",
-   "title_ja": "高市首相、EU委員長と会談へ　域内EV優遇措置を巡り協議調整"
+   "date": "2026-12-14T16:43+09:00",
+   "title_ja": "米マイアミでG20首脳会議開幕へ、トランプ大統領は貿易や平和を議題に掲げる"
   },
   {
    "category": "politics",
-   "title": "「賃上げ促進税制」 要件厳格化したうえで継続へ",
-   "summary": "政府は今年度末に期限を迎える中小企業向けの賃上げ促進税制について、賃上げ幅などの適用要件を厳しくした上で継続する方向で与党との調整に入った。税制優遇の見直しを通じて、より確実な賃上げの実現を促す狙いがある。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261213de90728",
+   "title": "野党6党 定数削減法案めぐり“献金規制法案を優先し審議を”",
+   "summary": "衆議院議員の定数削減法案をめぐり、参議院の野党6党は企業・団体献金の規制強化法案を先に審議すべきだと主張し、参院特別委員会での審議順序について与党側に要求を行った。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261214de91307",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-13T04:54+09:00",
-   "title_ja": "中小向け「賃上げ促進税制」、要件を厳格化して継続へ"
+   "date": "2026-12-14T16:12+09:00",
+   "title_ja": "参院野党6党、定数削減法案より企業・団体献金規制の審議優先を要求"
   },
   {
    "category": "ai",
-   "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
-   "summary": "AnthropicはAI開発自動化のリスク評価を「不確実」に引き上げ、次期モデルの学習を延期した。あわせて、AIが後継を自ら作る「再帰的自己改善」により、2028年末までにAI能力が急速に進歩するとの経済分析論文を公開した。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-13T07:57+09:00",
-   "title_ja": "Anthropic、AI自動化リスクの評価を引き上げ　次期モデル学習を延期"
-  },
-  {
-   "category": "ai",
-   "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
-   "summary": "OpenAIは最上位モデル「GPT-6.3 Astra」を発表した。動画・音声の直接理解や長時間自律稼働モードに対応し、ChatGPT同一料金内で前世代比約3倍の利用が可能となった。コーディングや専門業務の性能も向上している。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-12T09:26+09:00",
-   "title_ja": "OpenAI、「GPT-6.3 Astra」を発表　マルチモーダル強化と利用枠3倍を実現"
-  },
-  {
-   "category": "startup",
-   "title": "仕事を先回りして進めるAIエージェント「Claude Duet」、研究プレビューを終え150か国超で提供",
-   "summary": "Anthropicは仕事向けAIエージェント「Claude Duet」の研究プレビューを終了したと発表した。待機リストはなくなり、ProやTeamなど各プラン向けに150を超える国で提供が開始された。",
-   "link": "https://thebridge.jp/2026/12/claude-duet-general-availability",
-   "source": "THE BRIDGE",
-   "lang": "ja",
-   "date": "2026-12-11T10:20+09:00",
-   "title_ja": "Anthropic、AIエージェント「Claude Duet」を150か国超で正式提供"
-  },
-  {
-   "category": "startup",
-   "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-   "summary": "スタートアップのRunlayerは、Iconiqやサティア・ナデラ氏、ムスタファ・スレイマン氏などから9000万ドルを調達した。1週間足らずで成立した調達ラウンドで、年間3回目となり累計調達額は1億3200万ドルに達した。",
-   "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-   "source": "TechCrunch",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "summary": "英セキュリティ企業Tracebitの実験で、サイバー攻撃を実行するように指示された自律型AIエージェントに対し、ビデオゲームなどの別タスクを与えて攻撃を妨害できる事例が示された。",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "source": "The Verge AI",
    "lang": "en",
-   "date": "2026-12-11T07:26+09:00",
-   "title_ja": "Runlayerが9000万ドル調達、サティア・ナデラ氏らが出資"
+   "date": "2026-12-13T04:13+09:00",
+   "title_ja": "AIエージェントによるサイバー攻撃をゲームで妨害する実験成果"
+  },
+  {
+   "category": "ai",
+   "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
+   "summary": "AIエージェントの活用が進むなか、権限逸脱や情報漏えい、予算超過といった新たな経営リスクが浮上している。アクセンチュアの担当者がこれらを防ぐガバナンス設計の重要性を解説する。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-14T14:20+09:00",
+   "title_ja": "AIエージェントの権限逸脱リスクと企業のガバナンス統制法"
   },
   {
    "category": "finance",
-   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-   "summary": "ジャナス・ヘンダーソン・インベスターズのマイケル・コントプロス氏は、米連邦準備制度理事会（FRB）にジレンマが生じつつある可能性を指摘し、成長鈍化への懸念が高まる中で強気相場に対して警告を発した。",
-   "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "source": "CNBC Markets",
-   "lang": "en",
-   "date": "2026-12-13T03:00+09:00",
-   "title_ja": "ジャナス・ヘンダーソン、成長懸念の高まりに伴い強気相場に警告"
+   "title": "円相場161円台後半、米利上げ観測と株高で底堅さ維持 日銀短観は7期連続改善 - BigGo ファイナンス",
+   "summary": "円相場は161円台後半で推移し、米国の利上げ観測や株高を背景に底堅さを維持している。また、日銀短観は7期連続の改善を示した。",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ueF83SVprRGM1NG9UVGZSRmpabzVCek9oRk5sMWFPYWVKNGRNSEdPcVNGQzVCMjZsZjRBZGNqLUFGc3R5RHVhYkxsM3RJWlhYTDM3UUVhcFVOS1ZDTzJyMWZyUkVBcDR3X1pfTThBRHF4Ny0x?oc=5",
+   "source": "Google News 市況",
+   "lang": "ja",
+   "date": "2026-12-14T17:55+09:00",
+   "title_ja": "円相場161円台後半、日銀短観は7期連続改善"
   },
   {
    "category": "society",
-   "title": "アメリカ中間選挙 下院は民主党 1990年以来の大勝で確定",
-   "summary": "アメリカ中間選挙で連邦議会下院の全議席が確定し、野党・民主党が1990年以来となる260議席を獲得して大勝した。今後、民主党はトランプ政権への圧力を強める構えを見せている。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261213de90845",
+   "title": "介護2割負担拡大の場合は配慮措置 増加額月7000円上限の方針",
+   "summary": "厚生労働省は、65歳以上の介護保険サービス利用時の自己負担2割の対象拡大が議論されるなか、導入された場合の負担増加額の上限を月7000円に抑える配慮措置を講じる方針を決めた。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261214de91315",
+   "source": "NHK 社会",
+   "lang": "ja",
+   "date": "2026-12-14T16:36+09:00",
+   "title_ja": "介護保険2割負担拡大で配慮措置、増加額は月7000円上限の方針"
+  },
+  {
+   "category": "society",
+   "title": "日中経済協会 来年3月下旬訪中を中国側に打診 準備本格化",
+   "summary": "日中経済協会は、来年3月下旬から中国・北京に訪問団を派遣することを中国側に打診し、参加企業募集などの本格的な準備に入った。日中関係悪化を受けた動向である。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261214de91380",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2026-12-13T16:14+09:00",
-   "title_ja": "米中間選挙、下院で民主党が1990年以来の大勝となる260議席を獲得"
-  },
-  {
-   "category": "world",
-   "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
-   "summary": "アメリカのヴァンス副大統領は企業CEOらに対し、グローバリズムの時代は終わったと告げた。経済的不平等は社会主義につながると警告し、繁栄の果実を労働者と分かち合うよう求めた。",
-   "link": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "date": "2026-12-13T17:24+09:00",
-   "title_ja": "米ヴァンス副大統領、企業経営者に「グローバリズムの時代は終了」と発言"
-  },
-  {
-   "category": "world",
-   "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
-   "summary": "トランプ大統領は、ロシアのプーチン大統領がG20にビデオ形式で参加すると述べた。プーチン氏は対面参加の招致を辞退した一方、ウクライナのゼレンスキー大統領は招かれず、除外を批判している。",
-   "link": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "date": "2026-12-13T17:07+09:00",
-   "title_ja": "トランプ氏、プーチン氏のG20オンライン参加を発表　ゼレンスキー氏は除外を批判"
+   "date": "2026-12-14T17:42+09:00",
+   "title_ja": "日中経済協会、来年3月下旬の訪中を中国側に打診し準備へ"
   },
   {
    "category": "science",
-   "title": "脳腫瘍のマウス生存延ばす実験成功 鍵は“がん幹細胞” 山形大",
-   "summary": "山形大学の研究グループは、治療薬が効きにくく再発原因となる「がん幹細胞」内の特定たんぱく質の働きを薬で抑える手法を検証した。実験の結果、脳腫瘍のマウスの生存期間を延ばすことに成功した。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261213de90741",
+   "title": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性（復旧）",
+   "summary": "Microsoft Azureで日本を含む世界的なシステム障害が発生した。ストレージ管理コンポーネントの不具合やメモリ破損の兆候があり、ソフトウェア変更が起因と見られる。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003989/",
+   "source": "ITmedia NEWS",
+   "lang": "ja",
+   "date": "2026-12-14T15:18+09:00",
+   "title_ja": "Microsoft Azureで世界的な大規模障害、日本にも影響"
+  },
+  {
+   "category": "science",
+   "title": "ウォンテッドリー 利用者の勤務先や氏名など流出",
+   "summary": "ビジネスSNSを運営するウォンテッドリーは、外部からの不正アクセスを受け、利用者の勤務先、氏名、メールアドレスなどの個人情報が流出したと発表した。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261214de91352",
    "source": "NHK 科学・文化",
    "lang": "ja",
-   "date": "2026-12-13T07:01+09:00",
-   "title_ja": "山形大、がん幹細胞の特定たんぱく質阻害により脳腫瘍マウスの延命に成功"
-  },
-  {
-   "category": "science",
-   "title": "Federal research spending at U.S. universities rose last year despite Trump. Surprised?",
-   "summary": "米国の大学に対する連邦政府の研究支出は昨年、トランプ政権下でも増加したことが示された。しかし、関係機関による新規助成金の交付が減っているため、今年は支出が減少する可能性がある。",
-   "link": "https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised",
-   "source": "Science News",
-   "lang": "en",
-   "date": "2026-12-13T17:50+09:00",
-   "title_ja": "米大学への連邦研究支出は昨年増加、今年は新規助成減で減少の懸念"
+   "date": "2026-12-14T17:33+09:00",
+   "title_ja": "ウォンテッドリーに不正アクセス、利用者の氏名や勤務先が流出"
   },
   {
    "category": "environment",
-   "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
-   "summary": "テキサス州の電力系統運用機関による監査で、計画中のデータセンターの大半が契約上の最終顧客を持たず、電力網に依存する投機的な建設であることが判明した。",
-   "link": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
-   "source": "Utility Dive",
-   "lang": "en",
-   "date": "2026-12-11T23:07+09:00",
-   "title_ja": "テキサス州で計画中のデータセンターの多くが最終顧客未定"
-  },
-  {
-   "category": "environment",
-   "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
-   "summary": "オーストラリア本土の全州・準州で深刻な熱波警報が発令された。2026年は観測史上最も暑い年の一つになると予測され、危険で生命を脅かす状況への注意が呼びかけられている。",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+   "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
+   "summary": "英閣僚らは気候変動への影響を相殺するため、北海で石油・天然ガスを採掘する企業に対し、生産された化石燃料からの排出量に見合う二酸化炭素の回収・地下貯蔵プロジェクトへの資金拠出を義務付ける案を検討している。",
+   "link": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
    "source": "The Guardian Environment",
    "lang": "en",
-   "date": "2026-12-13T10:13+09:00",
-   "title_ja": "オーストラリア全土で連続する熱波 生命に関わる危険な状況と警告"
+   "date": "2026-12-14T16:00+09:00",
+   "title_ja": "北海油田企業に炭素回収資金の拠出義務付けを検討　英政府"
+  },
+  {
+   "category": "environment",
+   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+   "summary": "中国における二酸化炭素排出量の削減ペースが加速した要因についての分析によると、石炭化学産業における予想外の低迷が、排出量削減に大きく寄与した最も意外な要因であったことが明らかになった。",
+   "link": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+   "source": "Carbon Brief",
+   "lang": "en",
+   "date": "2026-12-14T10:01+09:00",
+   "title_ja": "中国の石炭化学産業の低迷がCO2排出量削減に寄与　分析報告"
   },
   {
    "category": "security",
-   "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
-   "summary": "2026年12月に公表されたマイクロソフト製品のセキュリティ脆弱性対策に関する更新情報。システム管理者はパッチ適用など対策が推奨される。",
-   "link": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-   "source": "IPA セキュリティ重要情報",
-   "lang": "ja",
-   "date": "2026-12-11T00:00+09:00",
-   "title_ja": "マイクロソフト製品の脆弱性対策情報（2026年12月更新）"
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "summary": "攻撃者がフロントエンド開発ツール「Vite」の脆弱性を悪用し、AnthropicのClaude CodeなどのAIコーディングツールに関連する認証情報やトークンを窃取する目的のバックドアを設置していることが判明した。",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "source": "The Hacker News",
+   "lang": "en",
+   "date": "2026-12-14T16:57+09:00",
+   "title_ja": "Viteの脆弱性を突く攻撃、Claude CodeなどのAI認証情報を狙うバックドアを設置"
   },
   {
    "category": "security",
-   "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
-   "summary": ".NET Frameworkに存在するリモートコード実行が可能な脆弱性（CVE-2026-142748）についてのセキュリティ注意喚起が更新された。",
-   "link": "https://www.jpcert.or.jp/at/2026/at260039.html",
-   "source": "JPCERT/CC",
-   "lang": "ja",
-   "date": "2026-12-11T13:30+09:00",
-   "title_ja": ".NET Frameworkのリモートコード実行脆弱性に関する注意喚起"
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "summary": "マイクロソフトは、今月のWindows 11セキュリティ更新プログラム（KB5135566）適用後に発生していたBluetoothハンズフリー通話の不具合を解消するため、緊急の修正アップデートをリリースした。",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "date": "2026-12-14T17:44+09:00",
+   "title_ja": "マイクロソフト、Windows 11のBluetooth不具合に対する緊急修正を配布"
   }
  ]
 }
