@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:25+09:00",
+ "generated_at": "2026-12-17T10:35+09:00",
  "ai_summary": true,
  "categories": [
   {
@@ -62,263 +62,203 @@
  "items": [
   {
    "category": "medical",
-   "title": "■NEWS おたふくかぜワクチン、RSウイルス抗体製剤が27年度から定期接種化 - 日本医事新報社",
-   "summary": "厚生労働省などの検討において、おたふくかぜワクチンおよびRSウイルス抗体製剤について、2027年度から予防接種法に基づく定期接種へと位置付ける方針が固められた。",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zQUxtdW8yUlFjNEpUaXVGUG5BLTBDamZycGhMRGdMNmpCZnpYM2QzektRMFQzTWtaakRGWGNNZWxiMTA4dnp2ZkZRZmZJX2tnVnFYTk9mRWtwbGk2QnhDNA?oc=5",
-   "source": "MT・日本医事新報",
-   "lang": "ja",
-   "date": "2026-12-16T17:13+09:00",
-   "title_ja": "おたふくかぜワクチンとRSウイルス抗体製剤、2027年度から定期接種化へ"
-  },
-  {
-   "category": "medical",
-   "title": "NEWS 「急性期総合体制加算」における薬局との特別な関係の取り扱いを明確化─2026年度改定疑義解釈 - 日本医事新報社",
-   "summary": "2026年度診療報酬改定の疑義解釈において、医療機関における「急性期総合体制加算」の要件である、保険薬局との「特別な関係」に関する明確な取り扱いルールが示された。",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16enpTSjZlWFdYYUtZM3hLYjhnOWo1aGwzZE5wZ0tjb3hiYXFVN1MweFE0OWtWSnQ0ZnAtV2Roc2diMUhKTE1LY1hxS3l3SnFUT09nMHJYU2ZqQS1IcDIxSw?oc=5",
-   "source": "MT・日本医事新報",
-   "lang": "ja",
-   "date": "2026-12-16T16:03+09:00",
-   "title_ja": "診療報酬改定疑義解釈で「急性期総合体制加算」と薬局の特別関係の扱いが明確化"
+   "title": "Tampa General takes another legal swing at Eli Lilly’s 340B conditions",
+   "summary": "米タンパ総合病院は、イーライリリーが340Bプログラムの薬価割引適用の条件として求める請求データ共有義務付けに対し訴訟を起こした。割引の見返りに対して過度なデータアクセスを要求していると主張している。",
+   "link": "https://www.healthcaredive.com/news/tampa-general-eli-lilly-340b-lawsuit/886049/",
+   "source": "Healthcare Dive",
+   "lang": "en",
+   "date": "2026-12-17T01:39+09:00",
+   "title_ja": "米タンパ総合病院、イーライリリーの340B薬価割引条件を巡り再提訴"
   },
   {
    "category": "dental",
-   "title": "Saliva Ejectors Market Forecast Points Higher Toward 2035 on Rising Dental Procedure Volumes and Single-Use Protocols - News and Statistics - IndexBox",
-   "summary": "歯科処置件数の増加や使い捨てプロトコルの普及を受け、サリバエジェクター（唾液吸引管）のグローバル市場規模が2035年に向けて拡大する見通しであることが示された。",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMDhyb0dTWFpia3hSQ3l2YU42SHg5aF9ETzRMVVhRa3BUdHR5M3dLc25FTzcwYkdKX3BWRWhrbmFYSERDaVRKZ0lENHNzYmpqY3I1YUpuWW5Sd3ZZM1dvRGJHQmhCLWl2QTNyOWR2SlI2MnhGT2dDYThneG15bnVvSS00OHlmU0lhX01fVWNMVVNyTkNJakdTbGxNazVGUEU5NHZScU1ESGtzRzdhMGNUX0FjV3RONk5XUV81eERnN2dIM0h5ZGNjMXNkTUNLcTNmMUtzWDQwMG05enFVU3Uxb2U1SXVLdw?oc=5",
-   "source": "Google News Dentistry",
-   "lang": "en",
-   "date": "2026-12-16T17:51+09:00",
-   "title_ja": "唾液吸引管（サリバエジェクター）市場、2035年に向けて拡大予測"
-  },
-  {
-   "category": "dental",
-   "title": "Temporary Dental Cements Market Advances Toward 2035 as Restorative Procedures Sustain Repeat Demand - IndexBox",
-   "summary": "歯科における修復処置の需要が安定して推移していることを背景に、仮着用セメント（仮封用セメント）のグローバル市場が2035年にかけて順調に成長するとの予測が発表された。",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWDMzOFhPT21na1pEZDdIOS0yQXU1RjFjMFhZWHpjUTdUU2VDbURaZ0ItWm93eGVITDhUMGNTY0NNUUJtamxLMmxSMVRiYUx5blVDQVhNcjlzWW9ocXh6eUQyVHZ1clVfSllRelo0bkJnVlZmN0RfR1prZGUxMTNUSF9rMUtiN1R1amZvZnA1Z3d4Rk84bnRkTW90UlBaZzNTdGpPOVFuWkRmbUd2OUFFbWxWSXBMa3hxN2Jid0FEQnFOQkhnV1RpVXpn?oc=5",
-   "source": "Google News Dentistry",
-   "lang": "en",
-   "date": "2026-12-16T17:46+09:00",
-   "title_ja": "仮着用セメント市場、修復処置の demand に支えられ2035年まで成長見込み"
-  },
-  {
-   "category": "business",
-   "title": "11月の外国人旅行者は362万人余 韓国などが全体押し上げ",
-   "summary": "11月の訪日外国人旅行者数は前年同期比3％増の362万人余りとなり、11月として過去最高を記録した。中国からの客足は減少したものの韓国等からの増加が全体を押し上げた。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261216de92540",
-   "source": "NHK 経済",
+   "title": "大粒子歯科用代用骨の世界市場規模：2026年は365百万米ドルに達する見込み｜QYResearch - note",
+   "summary": "QYResearchの調査によると、大粒子歯科用代用骨の世界市場規模は2026年に3億6500万米ドルに達する見込みである。歯科インプラントや骨再生治療の普及に伴い、市場の成長が予測されている。",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FTTgzMHBOd1FIUnd1YkNHWmRpXzVfMEszZVlENEtQRnhXY1hFaXNOQVVPaVZzNWE3U29mT2VXaTV2d2pHUzRaSkxUdVFrMXRxUnNIbEJkVQ?oc=5",
+   "source": "Google News 歯科業界",
    "lang": "ja",
-   "date": "2026-12-16T18:07+09:00",
-   "title_ja": "11月の訪日外国人旅行者数は362万人で同月過去最高、韓国などが全体を牽引"
+   "date": "2026-12-17T10:00+09:00",
+   "title_ja": "大粒子歯科用代用骨の世界市場、2026年に3億6500万米ドル規模へ"
   },
   {
    "category": "business",
-   "title": "UK inflation rate remains at 3.6%",
-   "summary": "英国国家統計局が発表した最新データによると、ディーゼルやガソリンなどの燃料価格下落が食品や衣料品の値上がり分を相殺し、英国のインフレ率は3.6%で横ばいとなった。",
-   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "summary": "米国の複数の州が、OpenAIやAnthropic、Googleを提訴した。AIモデルがもたらす損害に対する企業の賠償責任など、安全対策の義務付けを求めており、大手AI開発企業に対する規制強化を迫る動きとなっている。",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "lang": "en",
-   "date": "2026-12-16T18:11+09:00",
-   "title_ja": "英国のインフレ率は3.6%で横ばい、燃料価格下落が食品・衣料の値上がりを相殺"
+   "date": "2026-12-17T10:19+09:00",
+   "title_ja": "米複数州、OpenAIやGoogleなどを「極めて危険」なAI提供で提訴"
+  },
+  {
+   "category": "business",
+   "title": "[ITmedia News] Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+   "summary": "Metaは動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、提供を開始した。Video 2は最大30秒の音声付き動画を生成可能で、人物などの一貫性を保てる。API提供も行われる。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+   "source": "ITmedia",
+   "lang": "ja",
+   "date": "2026-12-17T10:20+09:00",
+   "title_ja": "Meta、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を公開"
   },
   {
    "category": "politics",
-   "title": "自民 税制改正詰めの議論 法人事業税の地方再分配で意見交わす",
-   "summary": "来年度の税制改正大綱とりまとめに向け、自民党税制調査会は会合を開き、焦点となっている法人事業税の地方への再分配割合などをめぐって議員間で詰めの議論を行った。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261216de92481",
+   "title": "東京と地方の税収格差 高市首相と小池知事が会談 調整大詰め",
+   "summary": "高市総理大臣と東京都の小池知事が会談し、来年度税制改正の焦点である東京と地方の税収格差是正について協議する。法人事業税の地方再配分割合などを巡り、最終調整が行われている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261217de92770",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-16T16:33+09:00",
-   "title_ja": "自民党税調、税制改正に向け法人事業税の地方再分配割合を巡り議論"
+   "date": "2026-12-17T10:28+09:00",
+   "title_ja": "税収格差是正をめぐり高市首相と小池都知事が会談、税制改正の調整大詰め"
   },
   {
    "category": "politics",
-   "title": "小沢氏に近い立民参院議員5人が離党届提出 新党設立へ調整",
-   "summary": "立憲民主党の羽田次郎氏ら、小沢一郎衆議院議員に近い参議院議員5人が党に離党届を提出した。離党した5人は今後、新たな新党の設立に向けた調整を具体化させる方針である。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261216de92610",
+   "title": "野党 陸自“私的訓練”事件で情報共有のあり方などただす方針",
+   "summary": "陸上自衛隊員が私的訓練への参加後に死亡した事件を受け、野党は参議院委員会において小泉防衛大臣らを追及する方針を固めた。政府内における情報共有のあり方や安全管理体制が議論される。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261217de92769",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-16T18:01+09:00",
-   "title_ja": "立憲民主党の参院議員5人が離党届を提出、新党設立に向け調整へ"
+   "date": "2026-12-17T05:09+09:00",
+   "title_ja": "野党、陸自「私的訓練」死亡事件で情報共有のあり方を国会で追及へ"
   },
   {
    "category": "ai",
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "summary": "ニューヨーク・タイムズはGoogleと数年間のAIライセンス契約を結び、GoogleのAIモデル学習やコンテンツ要約表示用に記事データを提供することに合意した。",
-   "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "source": "The Verge AI",
-   "lang": "en",
-   "date": "2026-12-16T06:09+09:00",
-   "title_ja": "ニューヨーク・タイムズ、GoogleとAIコンテンツのライセンス契約を締結"
-  },
-  {
-   "category": "ai",
-   "title": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
-   "summary": "Gartnerの調査によると、業務でAIを利用する企業が92％に上る一方で、正式なAIガバナンス体制を構築済みの組織は41％にとどまっていることが明らかになった。",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+   "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+   "summary": "Metaは動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を公開した。Video 2は最大30秒の音声付き動画を生成可能で、一貫性を保った長編制作に対応する。APIやエージェントで利用可能となる。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-12-16T16:00+09:00",
-   "title_ja": "AI活用企業は9割超もガバナンス整備済は4割、Gartnerの調査で判明"
+   "date": "2026-12-17T10:20+09:00",
+   "title_ja": "Meta、動画生成「Muse Video 2」と画像生成「Muse Image 2」を発表"
+  },
+  {
+   "category": "ai",
+   "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+   "summary": "Googleはリアルタイム対話モデル「Gemini Live 1」と同社初の全二重モデル「Gemini Live Duplex 1」を発表した。発話と聞き取り、映像認識を同時に行える。アプリやAPIのβ版で順次提供される。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-17T09:05+09:00",
+   "title_ja": "Google、話しながら聞き映像も認識する全二重AI「Gemini Live Duplex 1」を発表"
   },
   {
    "category": "startup",
    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "summary": "OpenAIのモデル解釈や制御を支援する監査スタートアップのGoodfireが、21億ドルの評価額で2億ドルの資金調達を実施した。先進的AIモデルの理解と管理に向けた取り組みを推進する。",
+   "summary": "2024年に設立されたAIスタートアップのGoodfireは、評価額21億ドルで2億ドルの資金調達を実施した。同社はOpenAIに採用された数少ない企業の一つであり、開発される強力なAIモデルの動作理解と制御の支援を手掛けている。",
    "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
    "source": "TechCrunch",
    "lang": "en",
    "date": "2026-12-16T08:35+09:00",
-   "title_ja": "OpenAIの安全監査を担うGoodfire、評価額21億ドルで2億ドル調達"
+   "title_ja": "OpenAIの安全監査を担うGoodfire、評価額21億ドルで2億ドルを調達"
   },
   {
    "category": "startup",
    "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-   "summary": "AIエージェント向けデータベースを手掛けるスタートアップのClickHouseが、評価額250億ドルで5億ドルを調達した。同社の評価額は約1年で150億ドルから急速に拡大している。",
+   "summary": "AIエージェント向けデータベースを手掛けるClickHouseは、ゴールドマン・サックスなどから5億ドルを調達した。この調達により同社の評価額は約1年で150億ドルから250億ドルへと急拡大し、AIインフラ市場での存在感を高めている。",
    "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
    "source": "TechCrunch",
    "lang": "en",
    "date": "2026-12-15T04:20+09:00",
-   "title_ja": "ClickHouseがゴールドマン・サックス等から評価額250億ドルで5億ドル調達"
-  },
-  {
-   "category": "finance",
-   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-   "summary": "ニューヨーク連銀のウィリアムズ総裁は、インフレ率低下への確信を示しつつも、AI普及の経済的影響などを考慮し、中央銀行が今後も追加利上げを続ける必要性があると述べた。",
-   "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "source": "CNBC Markets",
-   "lang": "en",
-   "date": "2026-12-16T05:34+09:00",
-   "title_ja": "ニューヨーク連銀総裁、追加利上げの可能性を示唆　AIの影響に言及"
+   "title_ja": "AIエージェント向けデータベースのClickHouse、評価額250億ドルで5億ドルを調達"
   },
   {
    "category": "society",
-   "title": "【速報中】タイムズカー情報流出 特別損失55億円計上 退会者増",
-   "summary": "「タイムズカー」を運営するパーク24は、免許証画像など個人情報の流出事故を受け、決算で特別損失55億円を計上すると発表した。会員の退会増加や対応費用が響いている。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261216de92395",
-   "source": "NHK 主要",
-   "lang": "ja",
-   "date": "2026-12-16T17:15+09:00",
-   "title_ja": "タイムズカーで個人情報流出、特別損失55億円を計上へ"
-  },
-  {
-   "category": "society",
-   "title": "千葉県が鳥インフルエンザ対策で野生のカモにGPS装着",
-   "summary": "鳥インフルエンザの感染拡大を防止するため、千葉県は野生のカモにGPS装置を取り付けて行動経路を把握する調査を開始した。飛来ルート解析により防疫態勢の強化を目指す。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261216de92467",
+   "title": "羽田航空機衝突事故 旅客機は海保機視認できず 運安委検証結果",
+   "summary": "2024年に羽田空港で発生した航空機衝突事故について、国の運輸安全委員会が当時の状況を再現検証した結果を公表した。その結果、滑走路上に停止していた海上保安庁の航空機を、着陸しようとしていた旅客機から目視で確認できなかったことが判明した。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261217de92772",
    "source": "NHK 社会",
    "lang": "ja",
-   "date": "2026-12-16T17:01+09:00",
-   "title_ja": "千葉県、鳥インフルエンザ対策として野生のカモにGPSを装着"
+   "date": "2026-12-17T10:30+09:00",
+   "title_ja": "羽田空港衝突事故、旅客機から海保機を視認できず　運輸安全委員会が検証結果公表"
+  },
+  {
+   "category": "society",
+   "title": "民泊トラブル対応で観光庁が夜間・休日のコールセンター開設",
+   "summary": "騒音など民泊を巡るトラブルが後を絶たないことを受け、観光庁は東京都新宿区などを対象に夜間や休日の苦情を受け付けるコールセンターを開設した。近隣住民からの情報を直接把握することで、民泊の適切な運営管理やトラブル防止につなげる狙いがある。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261216de92740",
+   "source": "NHK 社会",
+   "lang": "ja",
+   "date": "2026-12-17T04:00+09:00",
+   "title_ja": "観光庁、民泊トラブルに対応する夜間・休日のコールセンターを開設"
   },
   {
    "category": "world",
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "summary": "マイアミで開催されたG20サミットが閉幕した。主宰したトランプ米大統領はウクライナ問題でロシア側は和平を望んでいると主張した一方、AI規制等の議論では大きな進展がなかった。",
-   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "title": "アメリカ 民主党の議員グループ AI規制で“10の原則”公表",
+   "summary": "米民主党の議員グループは、AI開発における安全性審査の義務付けなどを盛り込んだ規制のあり方として「10の原則」を公表した。民主党が多数派となる1月からの新議会において、この原則を基礎とした法規制の導入を目指す方針が示されている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261217de92797",
+   "source": "NHK 国際",
+   "lang": "ja",
+   "date": "2026-12-17T09:21+09:00",
+   "title_ja": "米民主党議員グループ、安全性審査義務化などAI規制「10の原則」を公表"
+  },
+  {
+   "category": "world",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "summary": "シリア南部のゴラン高原において、イスラエル軍の砲撃が国連の拠点を直撃し、ネパール人の国連平和維持活動要員4人が死亡した。イスラエル軍は砲撃が誤って国連施設に着弾したと説明しているが、現地での軍事行動を巡り懸念が高まっている。",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "lang": "en",
-   "date": "2026-12-16T14:53+09:00",
-   "title_ja": "トランプ氏、G20サミットを閉幕「プーチン氏は合意望むがゼレンスキー氏は望まず」"
-  },
-  {
-   "category": "world",
-   "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-   "summary": "ウクライナでロシアによる大規模な攻撃が続く一方、和平交渉自体は停滞している。ただし、2日間で3,000人以上を対象とする過去最大規模の捕虜交換が実施されている。",
-   "link": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "date": "2026-12-16T18:11+09:00",
-   "title_ja": "ロシアがウクライナに攻撃を実施、過去最大規模の捕虜交換も進行"
+   "date": "2026-12-17T10:00+09:00",
+   "title_ja": "シリア南部でイスラエル軍の砲撃により国連平和維持要員4人が死亡"
   },
   {
    "category": "science",
-   "title": "「年賀状離れ」加速か 2027年は企業の約7割が「出さない」 個人情報リスク懸念も",
-   "summary": "東京商工リサーチの調査によると、2027年に年賀状を投函する企業は32.6％にとどまる見通しだ。出さない理由として「必要性を感じない」が過半数を占めた。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004073/",
-   "source": "ITmedia NEWS",
+   "title": "がん遺伝子パネル検査 早い段階の実施を国に提言 患者団体",
+   "summary": "がん患者の遺伝子を調べて最適な治療薬を選択する「がん遺伝子パネル検査」について、患者団体などが早期の検査実施を国に提言した。検査までに時間がかかり治療が間に合わない事例を防ぐため、従来よりも早い治療段階での適用拡大を求めている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261216de92707",
+   "source": "NHK 科学・文化",
    "lang": "ja",
-   "date": "2026-12-16T12:08+09:00",
-   "title_ja": "企業の「年賀状離れ」が加速、2027年には約7割が出さない方針"
+   "date": "2026-12-16T21:00+09:00",
+   "title_ja": "がん遺伝子パネル検査の早期実施を国に提言　患者団体が要望"
   },
   {
    "category": "science",
-   "title": "In China, a neuroscientist is on a quest to spot dyslexia early",
-   "summary": "中国の脳科学者李海譚氏が、中国語における読書障害（ディスレクシア）の発現メカニズムの違いを解析し、影響を受ける子供たちを早期発見・支援する研究を進めている。",
-   "link": "https://www.science.org/content/article/china-neuroscientist-quest-spot-dyslexia-early",
-   "source": "Science News",
-   "lang": "en",
-   "date": "2026-12-16T18:18+09:00",
-   "title_ja": "中国の脳科学者、中国語におけるディスレクシアの早期発見研究を推進"
-  },
-  {
-   "category": "law",
-   "title": "産業競争力強化法施行規則の一部を改正する命令（案）等に対する意見公募について",
-   "summary": "中小企業庁は「産業競争力強化法施行規則の一部を改正する命令案」等についてのパブリックコメント公募を開始した。公示日は2026年12月16日で、受付は翌年1月まで。 blend",
-   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=640230106&Mode=0",
-   "source": "パブリックコメント(e-Gov)",
+   "title": "文科省 科研費 過去最高の約3900億円計上で調整 来年度予算案",
+   "summary": "文部科学省は、国の公募型研究費である科学研究費助成事業（科研費）について、来年度予算案で過去最高となる約3900億円を計上する方向で調整に入った。学術研究の基盤強化や若手研究者の支援拡大を後押しする狙いがあるとみられる。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261216de92713",
+   "source": "NHK 科学・文化",
    "lang": "ja",
-   "date": "2026-12-16T00:00+09:00",
-   "title_ja": "産業競争力強化法施行規則の改正案に関する意見公募（パブリックコメント）が開始"
-  },
-  {
-   "category": "law",
-   "title": "「電気通信事業法第27条の３等の運用に関するガイドライン」の改正案に対する意見募集",
-   "summary": "総務省は、「電気通信事業法第27条の３等の運用に関するガイドライン」の改正案を公開し、意見募集を行っている。受付期間は2026年12月16日から2027年1月19日までとなっている。",
-   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210813&Mode=0",
-   "source": "パブリックコメント(e-Gov)",
-   "lang": "ja",
-   "date": "2026-12-16T00:00+09:00",
-   "title_ja": "「電気通信事業法第27条の３等の運用に関するガイドライン」の改正案に対する意見募集"
+   "date": "2026-12-16T20:51+09:00",
+   "title_ja": "文部科学省、来年度科研費に過去最高の約3900億円計上で調整"
   },
   {
    "category": "environment",
-   "title": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-   "summary": "英国の国会議員らは、気候変動やサイバー攻撃の脅威に伴い食料安全保障へのリスクが増大しているにもかかわらず、英国政府が深刻な供給混乱に対処する計画を策定していないとして強い懸念を示している。",
-   "link": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
+   "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+   "summary": "英気象庁（Met Office）は、2026年の英国内の平均気温が約10.25度に達し、前年の記録を更新して1884年の観測開始以来最も暖かい年になる見通しだと予測した。科学者らは異例の高温傾向について警告を発している。",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
    "source": "The Guardian Environment",
    "lang": "en",
-   "date": "2026-12-16T16:00+09:00",
-   "title_ja": "英議員ら、英国政府に食料供給混乱への対策計画がないことに「強い懸念」"
+   "date": "2026-12-17T09:01+09:00",
+   "title_ja": "英国の2026年は観測史上最も暑い年になる見込み、英気象庁が予測"
   },
   {
    "category": "environment",
-   "title": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
-   "summary": "中国の航空当局は、国際航行の温室効果ガス排出枠組み「CORSIA」に2027〜2029年に参加することを表明した。これにより国際航空分野における排出削減の取り組みへの影響が注目されている。",
-   "link": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
+   "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+   "summary": "気候変動の影響により、世界のサンゴ礁が今後6カ月間にわたって大規模な白化現象に直面し、壊滅的な被害が生じる見込みであると報じられた。海洋環境の悪化による生態系への深刻な影響が懸念されている。",
+   "link": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
    "source": "Carbon Brief",
    "lang": "en",
-   "date": "2026-12-16T02:10+09:00",
-   "title_ja": "解説：中国が「CORSIA」に加盟する理由と航空排出への影響"
-  },
-  {
-   "category": "work",
-   "title": "HR総研：ウェルビーイングとAI時代の働き方に関するアンケート 結果報告【AI時代の働き方編】 - HRプロ",
-   "summary": "HR総研が実施したアンケート調査結果によると、AI時代における働き方やウェルビーイングへの取り組みの実態が明らかになった。労働環境の変化に対する企業の対応状況が報告されている。",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUSzdVaVR0d2RQeUdwV2NfSU1fTVdiQTdERmZ0bEd4WkNhb2dzaHNDcnlLNm5STDR2WGM4ZWRIaHIyV2JMTHlQY0xkb0pLOU9oT2M4MjJ6TF9HekdoQ0hieUl3?oc=5",
-   "source": "文科省・大学ジャーナル・人事",
-   "lang": "ja",
-   "date": "2026-12-16T16:05+09:00",
-   "title_ja": "HR総研：ウェルビーイングとAI時代の働き方に関するアンケート 結果報告【AI時代の働き方編】"
+   "date": "2026-12-17T08:01+09:00",
+   "title_ja": "気候変動により今後半年間で壊滅的なサンゴの大規模白化が発生する恐れ"
   },
   {
    "category": "security",
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "summary": "米サイバーセキュリティ・インフラセキュリティ庁（CISA）は、ランサムウェア攻撃グループがVMware Toolsの認証回避の脆弱性を悪用した攻撃を開始したとして注意を呼びかけた。",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "date": "2026-12-16T17:29+09:00",
-   "title_ja": "CISA：ランサムウェア集団がVMwareの認証回避の脆弱性を悪用"
-  },
-  {
-   "category": "security",
-   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "summary": "イランに関連するとみられるハッカー集団が、Rust言語で作成されたUEFIワイパー「RandReaper」を用いてイスラエルの防衛関連企業を攻撃し、ディスクデータを破壊していることが判明した。",
-   "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "summary": "Linuxカーネルに「Dirty Wrap」と呼ばれる新たな脆弱性が公開された。非特権のローカルユーザーが主要ディストリビューション上でroot権限を取得できるほか、Dockerコンテナからホストへ脱出可能であることも報告されている。",
+   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
    "source": "The Hacker News",
    "lang": "en",
-   "date": "2026-12-16T16:14+09:00",
-   "title_ja": "新たなUEFIワイパー「RandReaper」がイスラエル防衛関連企業を標的にディスクデータを破壊"
+   "date": "2026-12-17T04:26+09:00",
+   "title_ja": "Linuxカーネルに新脆弱性「Dirty Wrap」が発見、一般権限からroot昇格が可能に"
+  },
+  {
+   "category": "security",
+   "title": "トナミインターネットサービス「CORALNET」、IIJへのサイバー攻撃でメールアドレス・パスワード漏洩の恐れ 利用者に変更を推奨 - 合同会社ロケットボーイズ",
+   "summary": "トナミインターネットサービス「CORALNET」において、IIJに対するサイバー攻撃の影響でメールアドレスやパスワードが漏洩した恐れがあることが公表された。同サービスは利用者に対してパスワードの変更を推奨している。",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWx1UWswT3ItMnhUenNrNEhPYTI3MFUzVUc2bWh2Vk1BN1VkdklXdFBfeHRydlZuZ2FQNGI5NVlTRmNjUFpyRS01WVI2UXl6ZTN1dlRLREk2SGFSZF9QNjY2Z2poeEFSX2ZvRzlBU0JacHplb2ctbnFfQ0pHVzJ5ck9GVVhrVERlX2NLS1Z5OXdYZ1pyWEhrbDYzRQ?oc=5",
+   "source": "Google News 災害・防衛",
+   "lang": "ja",
+   "date": "2026-12-17T10:30+09:00",
+   "title_ja": "CORALNET、IIJへのサイバー攻撃でパスワード漏洩の恐れと利用者へ注意喚起"
   }
  ]
 }
