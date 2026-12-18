@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:55+09:00",
+ "generated_at": "2026-12-19T08:57+09:00",
  "ai_summary": true,
  "categories": [
   {
@@ -62,213 +62,183 @@
  "items": [
   {
    "category": "medical",
-   "title": "【中医協総会】追加引き上げは両論併記‐診療報酬加減算で意見書 - 薬事日報",
-   "summary": "中医協総会において、診療報酬の加減算をめぐる追加引き上げについて意見が分かれ、両論併記の形で意見書がまとめられた。",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpUXhyRGxudHd5bFBEQVBnNVBjRWUwbHNmc20teGJYLUtJQ3VfSDVOZWI5MV9pdUxlX1BEaGI0cXFvR01iSGVOdWJVbG5YRGF0Wjkw?oc=5",
+   "title": "OTC類似薬が2027年3月から25%特別負担に！医療とセルフケアの境界線はどこに引くべき？｜青島周一 - Howl.link",
+   "summary": "OTC類似薬に対する2027年3月からの25％特別負担導入を巡り、公的医療保険の給付範囲とセルフケアの境界線をどこに引くべきかについて論じられています。保険財政の持続性と患者負担の観点から今後の医療現場に影響を与える変更です。",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9FeDIxNkJjR2NvV0hZNHlWQzU4R3JaOTcwRjR5ZmRxNXoxLUEwcHJfNnl6b3pjbmxHdEdJ?oc=5",
    "source": "Google News 診療報酬・医療制度",
    "lang": "ja",
-   "date": "2026-12-18T08:32+09:00",
-   "title_ja": "中医協総会、診療報酬加減算の追加引き上げは両論併記で意見書提出へ"
-  },
-  {
-   "category": "medical",
-   "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
-   "summary": "米FDAはノボ・ノルディスクの次世代肥満症治療薬を承認した。アミリンホルモンを標的とした初の肥満症治療薬となる。",
-   "link": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
-   "source": "STAT",
-   "lang": "en",
-   "date": "2026-12-18T07:22+09:00",
-   "title_ja": "FDA、ノボ・ノルディスクの次世代肥満症治療薬を承認"
+   "date": "2026-12-19T07:34+09:00",
+   "title_ja": "OTC類似薬が2027年3月から25％特別負担に、医療とセルフケアの境界線"
   },
   {
    "category": "business",
-   "title": "11月の消費者物価指数 去年の同じ月に比べて2.6％上昇",
-   "summary": "11月の全国消費者物価指数（生鮮食品除く）は前年同月比2.6％上昇し、前月の2.2％から0.4ポイント伸びが拡大した。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
+   "title": "日銀 ことし3回目の利上げ 今後の利上げは難しい判断",
+   "summary": "日銀は物価の上振れリスクに対応するため今年3回目の利上げを決定し、今後も利上げを進める方針を示しました。為替市場の円安による物価上昇が懸念される一方、景気への影響を踏まえた今後の追加利上げ判断は難しい状況です。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261218de94093",
    "source": "NHK 経済",
    "lang": "ja",
-   "date": "2026-12-18T08:44+09:00",
-   "title_ja": "11月の消費者物価指数は生鮮食品除き2.6％上昇、伸び加速"
+   "date": "2026-12-19T05:06+09:00",
+   "title_ja": "日銀が今年3回目の利上げ決定、今後の追加判断は難航か"
   },
   {
    "category": "business",
-   "title": "ダウ平均株価 1057ドル上昇 半導体などハイテク株に買い",
-   "summary": "ニューヨーク株式市場で米中による半導体分野の協力推進への期待からハイテク株を中心に買いが広がり、ダウ平均は1057ドル上昇した。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261218de93445",
+   "title": "菓子メーカー「カバヤ食品」に不正アクセス 製品出荷など停止",
+   "summary": "菓子メーカーのカバヤ食品は、社内サーバーが外部から不正アクセスを受けた影響により、製品の出荷業務などを停止していると発表しました。現在システムへの影響調査や復旧作業が進められています。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261218de94095",
    "source": "NHK 経済",
    "lang": "ja",
-   "date": "2026-12-18T06:58+09:00",
-   "title_ja": "ダウ平均が1057ドル大幅上昇、米中半導体協力への期待感から"
+   "date": "2026-12-19T00:05+09:00",
+   "title_ja": "カバヤ食品に外部から不正アクセス、製品出荷業務などが停止"
   },
   {
    "category": "politics",
-   "title": "薬価改定 革新的新薬を高く設定できるよう見直しへ詰めの調整",
-   "summary": "政府は来年度の薬価改定に向けて、製薬企業の日本回避を防ぐため革新的な新薬の価格を高く設定できるよう制度見直しの調整に入った。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261217de93401",
+   "title": "政府 安保3文書決定 理解得ながら防衛力整備の考え",
+   "summary": "政府は、来年度からの5年間で防衛費を66兆3000億円程度とすることを盛り込んだ新たな安全保障関連3文書を決定しました。必要な追加財源の着実な確保を含め、国民の理解を得ながら防衛力の整備を進める考えを示しています。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261219de94110",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-18T05:20+09:00",
-   "title_ja": "政府、革新的新薬の価格を高く設定できる制度見直しへ詰め"
+   "date": "2026-12-19T04:50+09:00",
+   "title_ja": "政府、新安保3文書を決定 防衛費5年で66兆円規模へ"
   },
   {
    "category": "politics",
-   "title": "政府 安全保障関連3文書 きょう閣議決定へ",
-   "summary": "政府は安全保障関連3文書を閣議決定する方針を固めた。焦点の非核三原則は政策方針として堅持すると記載される見込み。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261217de93388",
-   "source": "NHK 政治",
+   "title": "「適切な医療提供あれば死ななかった」ウィシュマさん入管死で国に賠償命令 体重20キロ減で餓死状態も…届かなかった命のSOS【報道特集】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+   "summary": "名古屋入管でスリランカ人女性のウィシュマさんが衰弱死した事件を巡る訴訟で、裁判所は適切な医療提供があれば死亡を防げたとして国の責任を認め賠償を命じました。この判決を受け、入管行政や収容体制のあり方に注目が集まっています。",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QdlBzbXh6WWhOSlFrUldwUmRrbGlkT0VNM3JQekVGSFJ2NEtmZnNwNzZIb0lSc2FMcGxMOXRuNE9oMFNNamMtYTVjNVY5bjAzM3FMa2NPcFB0VXJwWjBralZPM0Q5bGtSWnlLUEJfakFWUkFhRGFlLVVKWFBDNjQ?oc=5",
+   "source": "Google News 政治",
    "lang": "ja",
-   "date": "2026-12-18T05:15+09:00",
-   "title_ja": "政府、非核三原則堅持を明記した安保関連3文書を閣議決定へ"
+   "date": "2026-12-19T06:35+09:00",
+   "title_ja": "ウィシュマさん入管死訴訟、国に賠償命令「適切な医療があれば防げた」"
   },
   {
    "category": "ai",
-   "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
-   "summary": "三菱電機は2026年10月、AIエージェント基盤に関して国際規格「ISO/IEC 42001」の認証を製造業先行で取得した狙いを明かした。",
-   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
+   "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+   "summary": "Googleが新AIモデル「Gemini Helium」を発表しました。「Gemini 4 Hydrogen」の後継として出力トークン数を抑えつつ複雑なタスクや並列処理を高速化しています。料金は据え置きで無料版アプリでも利用可能です。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-12-18T08:00+09:00",
-   "title_ja": "三菱電機、AIマネジメント国際規格「ISO/IEC 42001」認証を取得"
+   "date": "2026-12-19T07:33+09:00",
+   "title_ja": "Google、高速・低コストの新AIモデル「Gemini Helium」発表"
   },
   {
    "category": "ai",
-   "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
-   "summary": "AIが職場やウェアラブル機器へ浸透した2026年の動きを、日本語入力や動画編集などの具体的な利用体験を通じて振り返る。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+   "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で",
+   "summary": "WordやExcelなどのOffice向けCopilotやエージェント作成機能において、「GPT-6.3 Astra」が従量課金で選択できるようになりました。高度なAIモデルを活用した業務自動化や文書作成が可能になります。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-12-18T08:00+09:00",
-   "title_ja": "AIエージェントの普及と生活の変化、2026年のトレンド総括"
+   "date": "2026-12-18T16:33+09:00",
+   "title_ja": "マイクロソフト、Copilot各サービスで「GPT-6.3 Astra」が選択可能に"
   },
   {
    "category": "startup",
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "summary": "2024年に設立されたGoodfireは、評価額21億ドルで2億ドルを調達した。同社はOpenAIによって選ばれた安全性監査企業の一社であり、OpenAIが開発する強力なAIモデルの動作をより正確に理解し制御するための支援を行っている。",
-   "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "summary": "インドのディープテック新興企業が資金調達の難航に直面している。2026年に初回投資を獲得したインドのディープテック企業の数は53％減少しており、国の技術的野心とベンチャーキャピタルのリスク許容度との間で乖離が生じている。",
+   "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
    "source": "TechCrunch",
    "lang": "en",
-   "date": "2026-12-16T08:35+09:00",
-   "title_ja": "OpenAIの安全性監査を担うGoodfireが2億ドルを調達、評価額21億ドルに"
-  },
-  {
-   "category": "startup",
-   "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-   "summary": "カリフォルニア大学バークレー校の天文学教授が、研究者向けの新しい出版基盤を立ち上げた。AI研究機関による無断参照を懸念することなく、研究者が迅速かつ大量に学術論文を発表・保護できるように支援する機能を備えている。",
-   "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-17T05:40+09:00",
-   "title_ja": "UCバークレー校教授、AI時代の論文保護と公開を支援する基盤を公開"
-  },
-  {
-   "category": "finance",
-   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "summary": "シカゴ連銀のグールズビー総裁は、AIが危険なインフレ要因となる恐れがあると警告した。エネルギー価格や関税に伴う物価上昇の兆候は弱まり始めている一方で、AI関連の需要がインフレの新たな脅威となり得ると指摘している。",
-   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "source": "CNBC Markets",
-   "lang": "en",
-   "date": "2026-12-18T04:40+09:00",
-   "title_ja": "シカゴ連銀総裁、AIがもたらすインフレ圧力への警戒を呼びかけ"
+   "date": "2026-12-18T10:02+09:00",
+   "title_ja": "インドのディープテック企業が直面する資金調達難、投資減少が明らかに"
   },
   {
    "category": "society",
-   "title": "東京と地方の税収格差是正へ きょう税制改正大綱決定",
-   "summary": "来年度の税制改正で最大の焦点だった東京と地方の税収格差是正に向け、自民・維新両党は法人事業税の地方再配分割合を約30％から約52％に引き上げる方針を確定させた。地方財政の基盤強化を目的とした大幅な制度変更となる。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+   "title": "トランプ大統領“来年キム総書記との会談予定されるだろう”",
+   "summary": "アメリカのトランプ大統領は韓国の李在明大統領との会談冒頭で、北朝鮮の金正恩総書記と極めて良好な関係にあると述べ、来年中に対面での首脳会談が予定されるとの見通しを明らかにした。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261219de94165",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2026-12-18T05:13+09:00",
-   "title_ja": "税制改正大綱決定へ、東京と地方の税収格差是正で法人事業税の再配分割合引き上げ"
+   "date": "2026-12-19T08:33+09:00",
+   "title_ja": "トランプ米大統領、来年の金正恩総書記との首脳会談開催を示唆"
   },
   {
    "category": "society",
-   "title": "米商務長官 公聴会出席 エヌビディア先端半導体う回輸出疑惑で",
-   "summary": "エヌビディア製の先端半導体が中国へ迂回輸出された疑いを受け、ラトニック米商務長官が上院公聴会に出席した。エヌビディアCEOとの関係性や対中規制の執行体制について議員から厳しい追及が行われた。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261217de93386",
+   "title": "後発地震注意情報発表 気象庁と防災庁“日頃の備え確認を”",
+   "summary": "気象庁と防災庁は記者会見を開き、北海道・三陸沖後発地震注意情報を午前0時15分に発表したと公表した。巨大地震発生の可能性が相対的に高まっているとして、日頃からの備えを再確認するよう呼びかけている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261219de94102",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2026-12-18T07:55+09:00",
-   "title_ja": "米商務長官、先端半導体の対中迂回輸出疑惑めぐり上院公聴会に出席"
+   "date": "2026-12-19T07:23+09:00",
+   "title_ja": "気象庁と防災庁が北海道・三陸沖後発地震注意情報を発表、日頃の備え確認を喚起"
   },
   {
    "category": "world",
-   "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-   "summary": "カナダの首相がインタビューにおいて、AIを活用したサイバー攻撃によって都市機能などが完全に停止する事態が起こり得ると警告した。重要インフラの防衛をはじめ、高度化するサイバー脅威への迅速な準備を呼びかけている。",
-   "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "date": "2026-12-18T08:28+09:00",
-   "title_ja": "カナダ首相、AIを用いたサイバー攻撃への備えを強く要請"
-  },
-  {
-   "category": "world",
-   "title": "イスラエル新首相 22日にトランプ大統領と会談へ",
-   "summary": "イスラエルのアイゼンコット新首相が12月22日にトランプ米大統領と会談する見通しとなった。中東情勢の緊迫が続く中、イランへの今後の対応方針について両首脳がどのような合意に達するかが最大の焦点となっている。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261218de93428",
+   "title": "ウクライナ ゼレンスキー大統領 “3回の停戦は間をあけず”",
+   "summary": "ウクライナのゼレンスキー大統領は、ロシアと合意したクリスマスや新年に合わせた一時停戦について、3回の停戦を間をあけずに継続し、その後の延長も目指す意向を仲介役のアメリカへ伝えたことを明らかにした。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261219de94145",
    "source": "NHK 国際",
    "lang": "ja",
-   "date": "2026-12-18T04:46+09:00",
-   "title_ja": "イスラエル新首相、22日にトランプ米大統領と首脳会談へ"
+   "date": "2026-12-19T05:31+09:00",
+   "title_ja": "ゼレンスキー大統領、年末年始の3回の一時停戦を間断なく継続・延長する意向を表明"
+  },
+  {
+   "category": "world",
+   "title": "プーチン大統領 ロシア軍兵士定員を増加 ことし5回目",
+   "summary": "ロシアのプーチン大統領は軍の兵士定員を約2000人増やし、155万2700人とする大統領令に署名した。兵士定員の増加は今年に入り5回目であり、NATOの拡大など安全保障環境の変化に対抗する狙いがあるとされる。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261219de94144",
+   "source": "NHK 国際",
+   "lang": "ja",
+   "date": "2026-12-19T05:18+09:00",
+   "title_ja": "プーチン大統領がロシア軍兵士の定員を増員、今年5回目の拡大"
   },
   {
    "category": "science",
-   "title": "SBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか",
-   "summary": "SBI系が提供する銀行アプリの脆弱性を突いた不正アクセスが発生した。脆弱性は10月に判明し8行では修正済みだったが、修正適用が遅れていた地方銀行など5行において、口座番号や認証トークンなどの顧客情報が漏えいした可能性がある。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004170/",
+   "title": "JR東日本 えきねっとでID使ったログイン停止 不正アクセスで",
+   "summary": "JR東日本は、新幹線などの座席予約サイト「えきねっと」において、会員IDによるログインを一時停止したと発表した。不正アクセスを受けた影響によるもので、安全確保のための対応措置を進めている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261218de93975",
+   "source": "NHK 科学・文化",
+   "lang": "ja",
+   "date": "2026-12-18T23:02+09:00",
+   "title_ja": "JR東日本、「えきねっと」で不正アクセス検知を受けIDログインを一時停止"
+  },
+  {
+   "category": "science",
+   "title": "国産AIモデルに新顔、Noetraが初のLLM開発 去年公開の米中オープンモデルと同等以上の性能に",
+   "summary": "ソニーやホンダらが出資するNoetraは、最大2260億パラメータを持つ初の国産LLMを開発した。米中のオープンモデルと同等以上の性能を有しており、国内の法人や団体を対象に、非商用目的に限り無償提供される。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
    "source": "ITmedia NEWS",
    "lang": "ja",
-   "date": "2026-12-18T07:58+09:00",
-   "title_ja": "SBI系銀行アプリに不正アクセス、脆弱性修正が遅れた5行で情報漏えいか"
-  },
-  {
-   "category": "science",
-   "title": "New brain-stimulation approach could create richer visual experiences for blind people",
-   "summary": "サルを対象とした脳刺激実験により、失明した人に豊かな視覚体験をもたらす新たな手法が示された。幻視を誘発する技術の検証が進んだことで、視覚障害者の視覚再生に向けた初のヒト臨床試験への道が開かれつつある。",
-   "link": "https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people",
-   "source": "Science News",
-   "lang": "en",
-   "date": "2026-12-18T08:46+09:00",
-   "title_ja": "新たな脳刺激アプローチ、視覚障害者に豊かな視覚体験を提供する可能性"
+   "date": "2026-12-18T19:39+09:00",
+   "title_ja": "Noetra、最大2260億パラメータの国産大規模言語モデルを開発し無償提供へ"
   },
   {
    "category": "environment",
-   "title": "Illinois accuses Bayer of fraud over sales of insecticide-coated seeds",
-   "summary": "米イリノイ州は、バイエル社がネオニコチノイド系殺虫剤で処理した種子の販売やマーケティングで詐欺行為を行ったとして提訴した。この化学物質はミツバチなどの受粉媒介者や人体に有害であると指摘されている。",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/illinois-bayer-insecticide-seeds-neonicotinoid-lawsuit",
+   "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+   "summary": "ニューヨーク州をはじめとする複数の州は、2.8ギガワット規模の洋上風力発電プロジェクトを巡り、連邦政府を提訴した。同政権がエネルギー企業と進める総額12.2億ドルの事業中止合意の適法性を争っている。",
+   "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
+   "source": "Utility Dive",
+   "lang": "en",
+   "date": "2026-12-19T01:12+09:00",
+   "title_ja": "ニューヨーク州など米複数州、洋上風力発電計画を巡りトランプ政権を提訴"
+  },
+  {
+   "category": "environment",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "summary": "ラテンアメリカでエルニーニョ現象に伴う異常気象が発生し、ペルーで地滑りにより20人以上が死亡した。また、パラグアイでも洪水により3万世帯以上が避難を余儀なくされるなど、各地で深刻な被害が出ている。",
+   "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
    "source": "The Guardian Environment",
    "lang": "en",
-   "date": "2026-12-18T04:24+09:00",
-   "title_ja": "イリノイ州、殺虫剤被覆種子の販売をめぐりバイエルを詐欺罪で提訴"
+   "date": "2026-12-19T04:23+09:00",
+   "title_ja": "中南米でエルニーニョによる被害拡大、ペルーで地滑りにより21人死亡"
   },
   {
-   "category": "environment",
-   "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
-   "summary": "英国政治家アンディ・バーナム氏が掲げる新たな「10年計画」について解説。同計画では気候変動への取り組みを国家安全保障の問題と位置付け、エネルギーおよび自然環境政策の方向性を示している。",
-   "link": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
-   "source": "Carbon Brief",
+   "category": "security",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "summary": "米国の大手臨床検査企業クエスト・ダイアグノスティクスは、サイバー攻撃によるデータ侵害により、約245万人分の個人情報および医療情報が流出したことを確認した。10月に発覚した侵害の影響の大きさが判明した。",
+   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "BleepingComputer",
    "lang": "en",
-   "date": "2026-12-18T02:56+09:00",
-   "title_ja": "英国アンディ・バーナム氏の「10年計画」が気候やエネルギーに与える影響"
+   "date": "2026-12-19T07:41+09:00",
+   "title_ja": "米大手臨床検査クエスト・ダイアグノスティクスで245万人分の医療情報が流出"
   },
   {
    "category": "security",
-   "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
-   "summary": "Webサーバーなどで広く使われるIISとASP.NETに関連する重大な脆弱性「NemesIIS」（CVE-2026-142748）について、改修や対応策の徹底を改めて周知している。",
-   "link": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
-   "source": "IPA セキュリティ重要情報",
+   "title": "「国家安全保障戦略」・「国家防衛戦略」・「防衛力整備計画」（令和８年１２月１８日閣議決定） - 防衛省",
+   "summary": "政府は「国家安全保障戦略」「国家防衛戦略」「防衛力整備計画」の3文書を閣議決定した。国際情勢の急激な変化に対応し、日本の防衛体制や防衛力の抜本的強化に向けた基本方針が示されている。",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52MFI5N0VtdENUWWN5STg0VU84UGVtZ3ZpUXhJdlJLeGYzNnlCWE5iOHNPNjhmSmpuZG5FYURxUlFzbzhqbXBQM0o4dEZidWRvMDJhV01mZGVZRWRYV1lyZDdXdzN4SVNYNVE?oc=5",
+   "source": "防衛省・内閣府防災",
    "lang": "ja",
-   "date": "2026-12-17T00:00+09:00",
-   "title_ja": "IISおよびASP.NETの脆弱性「NemesIIS」に関する対応の周知"
-  },
-  {
-   "category": "security",
-   "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)",
-   "summary": "Cisco Secure Firewall ASAおよびSecure FTDにおいて、ヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）が確認されたとして注意喚起が発令された。",
-   "link": "https://www.jpcert.or.jp/at/2026/at260040.html",
-   "source": "JPCERT/CC",
-   "lang": "ja",
-   "date": "2026-12-17T15:50+09:00",
-   "title_ja": "Cisco Secure Firewallにおけるバッファーオーバーフロー脆弱性の注意喚起"
+   "date": "2026-12-19T07:45+09:00",
+   "title_ja": "政府、国家安全保障戦略など安保3文書の改定を閣議決定"
   }
  ]
 }
