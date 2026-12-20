@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T08:24+09:00",
- "ai_summary": true,
+ "generated_at": "2026-12-21T08:52+09:00",
+ "ai_summary": false,
  "categories": [
   {
    "id": "medical",
@@ -62,213 +62,255 @@
  "items": [
   {
    "category": "medical",
-   "title": "介護職の賃金格差8万円超 処遇改善と保険料負担増のジレンマ - 朝日新聞",
-   "summary": "介護職における賃金格差が8万円を超えている。介護職員の処遇改善を進める一方で、介護保険料などの負担増をどう抑えるかというジレンマが生じている。",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hY1JfazhVMF8yRUFQbVpORkZhWlpqb2I0VElkdXQzU1RxdUdiajVGQ1pDTHliRndpcXcyYWJ4OHBXTkxfbU80RlZTNEVIZm5ZVVpwZlhBQVk0SkZJMGk5Mm55Vml2bXM?oc=5",
-   "source": "Google News 診療報酬・医療制度",
+   "title": "2026年11月アンケート：「『2040年日本の医療』への提言」［読者の声］ - 日本医事新報社",
+   "summary": "2026年11月アンケート：「『2040年日本の医療』への提言」［読者の声］ 日本医事新報社",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DSi1FTktwV0NENnhkV0VGUUMxUmNURUMxS3JmM1J3alg0bUdON0xNZEZaT2FIWThPU0hBVFRmZDZ1dTgwc055UFp4NU1qeWJQTUtGSkFIb1BRZnF3TElxTA?oc=5",
+   "source": "MT・日本医事新報",
    "lang": "ja",
-   "date": "2026-12-20T06:00+09:00",
-   "title_ja": "介護職の賃金格差が8万円超、処遇改善と保険料負担増の課題"
+   "date": "2026-12-20T13:00+09:00"
   },
   {
    "category": "medical",
-   "title": "Healthcare costs are expected to become more volatile in 2027",
-   "summary": "2027年にかけて医療費の変動性が一層高まる見込みである。雇用主は従業員のニーズを満たしつつ、適切な負担感を維持した福利厚生プランの見直しを迫られている。",
-   "link": "https://www.healthcaredive.com/news/healthcare-costs-are-expected-to-become-more-volatile-in-2027/886165/",
-   "source": "Healthcare Dive",
-   "lang": "en",
-   "date": "2026-12-19T03:00+09:00",
-   "title_ja": "2027年に向けて医療費の変動性が高まる予測、雇用主に対応求められる"
+   "title": "家庭用冷蔵庫の部品の自主回収のお知らせ（第１報）",
+   "summary": "",
+   "link": "https://www.mhlw.go.jp/stf/newpage_77696.html",
+   "source": "厚生労働省",
+   "lang": "ja",
+   "date": "2026-12-18T18:30+09:00"
   },
   {
    "category": "dental",
-   "title": "Enamel Shade Composite Restoratives Market Demand Rises on Aesthetic Dentistry, Forecast Higher by 2035 - IndexBox",
-   "summary": "審美歯科治療の需要増加に伴い、エナメルシェードのコンポジット修復材市場が拡大しており、2035年に向けて市場成長が予測されている。",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMFBLMFR3NmN1WHBuTVYyRkRDRE0tbmhkOFlQcHhXWF9vb3lPVmg1ZS1RdDFuRW5UZ0o3N3piOFNaTjlRQ0V1cW9jZTBPSlRGekc0RGNYWTVwOTljNm5oSWdiYkoyWTVKdXdwTjZwVVhtMGtHSmtmeHVUYUlUbDRaYXd1ZmdBS29ucnphRWJLZm45TGlmSW9NdkdFTEp1enJuWG1BY1ZpcVpKVGI0Tm93RXFjd0xjeVotVWwyWnpsYk5NbUprdEY3RHVHMUY?oc=5",
+   "title": "災害時でも歯科診療できるように 高知県須崎市が医療機器保管 県歯科医師会と協定 - 高知新聞",
+   "summary": "災害時でも歯科診療できるように 高知県須崎市が医療機器保管 県歯科医師会と協定 高知新聞",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNLVNwSHAwdEdVODlEdEdLQUd6bWZUNnIxT2dDZUpXd1JDQ0JfY2NGZUIyQ21YUEMwQVc0RmNIVVc0c1BHY0xRU3ZZbG54WTVuYkNiU2RQYlBNdmQ2SjZn?oc=5",
+   "source": "Google News 歯科業界",
+   "lang": "ja",
+   "date": "2026-12-21T06:42+09:00"
+  },
+  {
+   "category": "dental",
+   "title": "From bogs to better teeth? Cranberries show promise; researchers find unsweetened juice suppresses dental plaque bacteria - Chinook Observer",
+   "summary": "From bogs to better teeth? Cranberries show promise; researchers find unsweetened juice suppresses dental plaque bacteria Chinook Observer",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM0NlQnBnZ3h0dUZpRjk5RVl3RGg1WEwzaGhFbG15YWtUNlNKUEJyZlFNRm1DR2lLb2ZtQW5fMnN3ZEZJX3o1LWJOeE80ZzEyYW1pRVpEbk5zNThXRElZSkpzZ2RlTGZXM1JLbEpLYkIwbnZ1YWQwdF9Qb1lEM2pfV2RHVHBpOWtuZWJqV1ktOGpFQ2Z2S05pcG1TS1lnN0FvTWxqZVE3YXJoLVlJVnlTZ2l1RkwycDdTV0s3c1dwSzJsUFhjdktRRmZ0eTZmM0VfRnpRUjlCUld1UkxKZVozUTBDZkJaR1haRUZpWFpEUVc?oc=5",
    "source": "Google News Dentistry",
    "lang": "en",
-   "date": "2026-12-20T07:11+09:00",
-   "title_ja": "審美歯科需要でエナメル色修復材料の市場拡大、2035年予測"
+   "date": "2026-12-21T04:10+09:00"
   },
   {
    "category": "business",
-   "title": "[ITmedia News] Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
-   "summary": "AnthropicはClaudeの次期モデルでLLM事前学習の研究利用を制限し、公開モデルの研究開発能力も抑制すると発表した。安全対策を掲げるが、業界や米政府側からは反競争的な集中化を招くとの批判が出ている。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+   "title": "[ITmedia エンタープライズ] 2029年までに運用人件費の4割、再配分へ AI時代に台頭する「3つの専門職」",
+   "summary": "世界の大手企業でインフラ運用人件費の4割が、2029年までに従来型システムの稼働維持から移行するとIDCは予測する。移行先は、AIの運用に欠かせない「3つの専門職」だ。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news022.html",
    "source": "ITmedia",
    "lang": "ja",
-   "date": "2026-12-20T07:32+09:00",
-   "title_ja": "米Anthropic、「Claude」でのLLM研究制限方針に競争阻害の批判"
+   "date": "2026-12-21T08:00+09:00"
   },
   {
    "category": "business",
-   "title": "米商務省 AI関連日本企業3社などを輸出規制対象に追加",
-   "summary": "米商務省は、先端半導体の流出に関与したなどとして、AI関連事業を手がける日本企業3社を含む計47の法人や個人を輸出規制の対象に追加したと発表した。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261219de94380",
+   "title": "「新しい戦い方」対応へ 防衛大手がスタートアップと協業も",
+   "summary": "12月18日に閣議決定された安全保障関連の3文書に盛り込まれた、AIや無人機などを使った「新しい戦い方」への対応をめぐって、防衛関連の事業を手がける大手企業ではスタートアップ企業と協業するなどして技術…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261220de94721",
    "source": "NHK 経済",
    "lang": "ja",
-   "date": "2026-12-19T19:58+09:00",
-   "title_ja": "米商務省、先端半導体流出関与の疑いで日本企業3社などを輸出規制対象に追加"
+   "date": "2026-12-21T06:30+09:00"
   },
   {
    "category": "politics",
-   "title": "新たな安保3文書 アメリカ国務省が声明“前向きな一歩”",
-   "summary": "日本政府が新たな安全保障関連3文書を決定したことに対し、米国務省は日米同盟を強化する前向きな一歩であるとして歓迎する声明を発表した。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261220de94455",
+   "title": "首相動静 2026年12月18日～20日",
+   "summary": "（高市首相動静2026年12月20日） 終日、公邸で過ごす （高市首相動静2026年12月19日） 終日、公邸で過ごす （高市首相動静2026年12月18日） 08:12 徒歩で公邸発 08:13…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261221de94826",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-20T07:57+09:00",
-   "title_ja": "米政府、日本の新「安保3文書」決定を同盟強化の一歩として歓迎"
+   "date": "2026-12-21T08:08+09:00"
   },
   {
    "category": "politics",
-   "title": "福島第一原発廃炉を地元経済発展に 政策パッケージ作成へ 政府",
-   "summary": "政府は福島第一原子力発電所の廃炉作業を地元経済の発展へ結びつけるため、関係閣僚会議を近く開催し、新たな政策パッケージの策定に向けた議論を開始する方針を固めた。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261219de94414",
-   "source": "NHK 政治",
+   "title": "中国のゴルフ場、政権が「腐敗の温床」と矛先向け次々閉鎖…複数の党幹部がゴルフ理由に失脚 - 読売新聞",
+   "summary": "中国のゴルフ場、政権が「腐敗の温床」と矛先向け次々閉鎖…複数の党幹部がゴルフ理由に失脚 読売新聞",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fLWliSmttTDlpd2kzRGtDVDZ4a19FMzBjM0xScWpQOWp6dHluVDJOQ1RPTDk3NjBuOE5rcGxPa2kwTVg5UGoyS0h5QTRPZ0I0Q2lucWdwaks0dWRtZHBfT0dn?oc=5",
+   "source": "Google News 政治",
    "lang": "ja",
-   "date": "2026-12-20T07:27+09:00",
-   "title_ja": "政府、福島第一原発の廃炉を地元経済発展につなげる政策パッケージ策定へ"
+   "date": "2026-12-21T07:24+09:00"
   },
   {
    "category": "ai",
-   "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
-   "summary": "米Anthropicは「Claude Opus」でLLM事前学習に関する研究を制限し、公開モデルの研究能力も抑制すると発表。安全性確保が理由だが、米政府や業界から反競争的との批判が上がっている。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+   "title": "「AIツールを足しただけ」からどう脱却する？ PoC止まりを越えた企業の共通点",
+   "summary": "AIツールを導入したのに現場が変わらない企業と、成果を出した企業は何が違うのか。30分かかっていた手続き業務を2分に縮めた企業の事例を基に、PoC（実証実験）を越えるための業務プロセスの見直し方と、人とAIの役割分担の決め方を解説する。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-12-20T07:32+09:00",
-   "title_ja": "米Anthropic、「Claude」のLLM研究を制限へ　安全対策に独占懸念の批判も"
+   "date": "2026-12-21T08:00+09:00"
   },
   {
    "category": "ai",
-   "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
-   "summary": "OpenAIはリアルタイム映像認識と聞き取り・発話を同時に処理する「GPT-Live-1.2」を発表した。有料ユーザー向けに順次提供され、カメラや画面を共有しながらの自然な対話が可能になる。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-19T18:13+09:00",
-   "title_ja": "米OpenAI、映像・音声を同時処理する「GPT-Live-1.2」発表"
+   "title": "The Download: Changing Hollywood’s longevity narrative",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. P…",
+   "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "date": "2026-12-18T22:10+09:00"
   },
   {
    "category": "startup",
-   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-   "summary": "インドのディープテック新興企業が資金調達で苦戦している。同分野で初回投資を獲得したインドのスタートアップ数が2026年に53％減少したことが背景にあり、企業の意欲とベンチャーキャピタルのリスク選好の乖離が浮き彫りとなっている。",
-   "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "title": "AIエージェントが組織の壁を越えて適任者を発掘──SmartHR芹澤CEOらに聞く「タレントマネジメントAI」の狙い",
+   "summary": "人事労務 SaaS を展開する SmartHR は12月17日、従業員の経歴や人事評価などをもとに、人材の配置・育成に関する判断を支援する AI エージェント「タレントマネジメント AI」を発表した。「SmartHR」の […]",
+   "link": "https://thebridge.jp/2026/12/smarthr-ceo-serizawa-interview-talent-management-ai",
+   "source": "THE BRIDGE",
+   "lang": "ja",
+   "date": "2026-12-18T12:10+09:00"
+  },
+  {
+   "category": "startup",
+   "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+   "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+   "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
    "source": "TechCrunch",
    "lang": "en",
-   "date": "2026-12-18T10:02+09:00",
-   "title_ja": "インドのディープテック構想、VCのリスク選好と衝突"
+   "date": "2026-12-19T04:29+09:00"
+  },
+  {
+   "category": "finance",
+   "title": "金融審議会「ディスクロージャーワーキング・グループ」（第８回）議事次第について公表しました。",
+   "summary": "",
+   "link": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/shiryou/20261221.html",
+   "source": "金融庁",
+   "lang": "ja",
+   "date": "2026-12-19T04:00+09:00"
+  },
+  {
+   "category": "finance",
+   "title": "今日の為替市場ポイント:◆ユーロ編◆リスク選好的なユーロ買い・円売りはやや抑制される可能性(フィスコ) - Yahoo!ファイナンス",
+   "summary": "今日の為替市場ポイント:◆ユーロ編◆リスク選好的なユーロ買い・円売りはやや抑制される可能性(フィスコ) Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUxTOTh4S1EwSkkyZTRmcktleTk0dWs5Z3dzcU93UlBkMVJJbVhTSXJGT01reGVWVDZIdEJjeFRUMzVGS1dhNmI3bXN6cS1EYkMxZHY0X196STJFTng3T0lFMElFck5SbTJDSkVGX2R5OVFHOS1iRmJSZm1ERkhpRWN5bWFVNkE?oc=5",
+   "source": "Google News 市況",
+   "lang": "ja",
+   "date": "2026-12-21T08:34+09:00"
   },
   {
    "category": "society",
-   "title": "中国主導で設立「世界AI協力機構」運営開始",
-   "summary": "中国が主導して設立したAIの国際協力組織が正式に運営を開始した。中国の王毅外相は、AIの安全を保障するための枠組みなどを共同で構築していく必要性を訴え、国際的な連携を呼びかけた。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261220de94443",
+   "title": "横浜 港南区で住宅火災 1人が遺体で見つかる",
+   "summary": "横浜市港南区で住宅1棟が燃える火事があり、現場から1人が遺体で見つかりました。 この家の住人と連絡が取れていないということで、警察が身元の確認を進めています。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261221de94813",
+   "source": "NHK 社会",
+   "lang": "ja",
+   "date": "2026-12-21T07:10+09:00"
+  },
+  {
+   "category": "society",
+   "title": "雪 鉄道や空の便など交通機関の状況は 予防的通行止めも",
+   "summary": "前線を伴う低気圧の影響で、関東甲信の山沿いでは雪が強まり、20日は東京の都心など各地で初雪が観測されました。関東甲信の雪のピークは過ぎましたが、一部の交通機関に影響が出ています。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261221de94789",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2026-12-20T06:52+09:00",
-   "title_ja": "中国主導の「世界AI協力機構」が正式に運営開始"
+   "date": "2026-12-21T07:13+09:00"
   },
   {
    "category": "world",
-   "title": "黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難",
-   "summary": "ルーマニア沖の黒海において商船計3隻が無人機による攻撃を受け、乗組員1人が行方不明となっている。この事態を受け、ルーマニアの大統領はロシアによる攻撃であると断定し、強く非難する声明を出した。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261220de94441",
+   "title": "ウクライナ軍“クリミア橋 通行すべて停止” 新たな攻撃で",
+   "summary": "ウクライナ軍は、ロシアが一方的に併合したウクライナ南部のクリミアとロシアを結ぶ橋を新たに攻撃し、20日、鉄道部分の通行をできなくしたと発表しました。橋は先月の攻撃ですでに道路部分が崩落しており、ウクラ…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261221de94794",
    "source": "NHK 国際",
    "lang": "ja",
-   "date": "2026-12-20T06:11+09:00",
-   "title_ja": "黒海で無人機が商船3隻を攻撃、ルーマニア大統領がロシアを非難"
+   "date": "2026-12-21T04:33+09:00"
   },
   {
    "category": "world",
-   "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-   "summary": "バングラデシュで、失脚したシェイク・ハシナ前首相の支持者らによる抗議デモ隊と治安部隊が衝突した。治安部隊側の鎮圧活動により5人が死亡し、61人が負傷するなど治安悪化が続いている。",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-   "source": "Al Jazeera",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
    "lang": "en",
-   "date": "2026-12-20T07:00+09:00",
-   "title_ja": "バングラデシュ治安部隊、ハシナ前首相派の抗議デモで5人死亡・61人負傷"
+   "date": "2026-12-21T07:19+09:00"
   },
   {
    "category": "science",
-   "title": "「能動的サイバー防御」法改正を見据え有識者会議で議論開始へ",
-   "summary": "相次ぐ不正アクセスによる情報漏えいを受け、政府はサイバー攻撃を未然に防ぐ「能動的サイバー防御」の法改正を見据えた有識者会議を開始する。国内で完結する通信情報の取得などを巡り議論が進められる見通し。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261219de94198",
+   "title": "福島の除染土 秋田市の国の出先機関で再生利用の工事",
+   "summary": "東京電力福島第一原子力発電所の事故後に除染によって取り除かれた土の再生利用の工事が19日、秋田市の国の出先機関が入る合同庁舎で行われました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261219de94281",
    "source": "NHK 科学・文化",
    "lang": "ja",
-   "date": "2026-12-19T11:38+09:00",
-   "title_ja": "「能動的サイバー防御」の法改正に向け有識者会議が議論開始へ"
+   "date": "2026-12-19T15:16+09:00"
   },
   {
    "category": "science",
-   "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい 社内のデータ分析用システムに不正アクセス",
-   "summary": "家電量販店のノジマは、データ分析用システムへの不正アクセスにより、モバイル会員のメールアドレスや生年月日、住所など最大1848万件の情報が漏えいしたと発表した。ポイントカード番号なども含まれる。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
+   "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+   "summary": "Metaは、AIエージェント「Muse」の会話から抽出した興味・関心の情報をInstagramやFacebookと共有する新機能「Interests Connector」を発表した。早ければ2027年3月31日から広告にも活用する。新規ユーザーは初期設定で有効になっており、無効化しても取得済み情報の利用は続く可能性がある。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
    "source": "ITmedia NEWS",
    "lang": "ja",
-   "date": "2026-12-19T17:02+09:00",
-   "title_ja": "ノジマ、社内システムへの不正アクセスで会員情報最大1848万件漏えい"
+   "date": "2026-12-21T07:25+09:00"
   },
   {
    "category": "law",
    "title": "「デジタル空間における情報流通の諸課題への対処に関する検討会 権利侵害情報への対処の強化等に関する報告書（案）」についての意見募集",
-   "summary": "総務省は「デジタル空間における情報流通の諸課題への対処に関する検討会」による権利侵害情報への対処強化等に関する報告書案を公表し、2027年1月18日まで意見募集（パブリックコメント）を開始した。",
+   "summary": "案の公示日：2026/12/19 受付締切日時：2027/01/18 23:59 カテゴリー：電気通信 問合せ先（所管省庁・部局名等）：総務省情報流通行政局情報流通振興課制度企画室 TEL:03-5253-5209",
    "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210814&Mode=0",
    "source": "パブリックコメント(e-Gov)",
    "lang": "ja",
-   "date": "2026-12-19T00:00+09:00",
-   "title_ja": "総務省、ネット上の権利侵害情報対処に関する報告書案のパブコメ開始"
+   "date": "2026-12-19T00:00+09:00"
   },
   {
    "category": "law",
-   "title": "アレルギー疾患対策の推進に関する基本的な指針の一部を改正する件（案）に関する御意見の募集について",
-   "summary": "厚生労働省健康・生活衛生局がん・疾病対策課は、「アレルギー疾患対策の推進に関する基本的な指針の一部を改正する件（案）」について意見募集を開始した。公示日は2026年12月19日で、受付締切日時は2027年1月17日となっている。",
-   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260308&Mode=0",
-   "source": "パブリックコメント(e-Gov)",
+   "title": "- 確定申告書等作成コーナー",
+   "summary": "確定申告書等作成コーナー",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nbjdlRG5NR0YyMnBiYWlPRWZsbmc0cmF3Z0pmMHNyajk4MkdTNzVLQTFmck9PQWUtTW8wZ0Y1TW9BUDRISkFEdEJhODJtZmh5ZURKR0ppbk9tVnVzQzRz?oc=5",
+   "source": "国税庁・法務省・個人情報保護委員会",
    "lang": "ja",
-   "date": "2026-12-19T00:00+09:00",
-   "title_ja": "アレルギー疾患対策の推進に関する基本的な指針の改正案に対するパブリックコメント募集"
+   "date": "2026-12-20T21:02+09:00"
   },
   {
    "category": "environment",
-   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-   "summary": "エルニーニョ現象の影響により中南米で深刻な被害が発生している。ペルーでは地滑りによって20人以上が死亡したほか、エクアドルでも洪水により11人が死亡し、パラグアイでは3万世帯以上が避難を余儀なくされている。",
-   "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "title": "サイト名称 法人・団体名 岡崎市北山湿地 愛知県 岡崎市 - 環境省",
+   "summary": "サイト名称 法人・団体名 岡崎市北山湿地 愛知県 岡崎市 環境省",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWUxqYm82c05KUmpUTnhkSFJXT2FhUHlnNFhhQ0kwdUVyV3AzbnAxSjZmTWZuX1dlb2NDUTREelBKS1VPZXhBaHFPUXk4SFBaNHcxd2htek5jdFpwYjNueG81QzRXTVhidzBLTXpjYWMxOWRfX1NHbFlpV2RmSnpsUVN1ZGg1MGZCSm5vY1JzNG5wbTZWZUNaSHpQeXN0am1YSUtYMERKYlBjWEItZ0E?oc=5",
+   "source": "環境省・資源エネルギー庁",
+   "lang": "ja",
+   "date": "2026-12-21T02:37+09:00"
+  },
+  {
+   "category": "environment",
+   "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
+   "summary": "Can the giant sequoias prevail in an era of megafires? Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to reach astonishing heights – with some soaring taller than the Statue of…",
+   "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
    "source": "The Guardian Environment",
    "lang": "en",
-   "date": "2026-12-19T15:49+09:00",
-   "title_ja": "エルニーニョ現象により中南米で被害拡大、ペルーで地滑りにより20人以上死亡"
+   "date": "2026-12-20T21:00+09:00"
   },
   {
-   "category": "environment",
-   "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
-   "summary": "ニューヨーク州など複数の州が、トランプ政権による12.2億ドル規模の洋上風力買い戻し措置の適法性を争い提訴した。2.8ギガワット規模の事業中止を巡るもので、同州による政権への同様の訴訟は4件目となる。",
-   "link": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
-   "source": "Utility Dive",
-   "lang": "en",
-   "date": "2026-12-19T01:12+09:00",
-   "title_ja": "ニューヨーク州など米複数州、トランプ政権の洋上風力発電計画中止を巡り提訴"
+   "category": "work",
+   "title": "学生の心は動かせる！内定承諾率を向上させる「コミュニケーションの5原則」 - HRプロ",
+   "summary": "学生の心は動かせる！内定承諾率を向上させる「コミュニケーションの5原則」 HRプロ",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54d2RfOElQU3lYNHpjZk53OVhoeWZtWlR6RFN2UV9zT2dOTmJrSDNuZW91MWYwdUdzWlpxaXdyV1lOcFQ0Z0FhN2tINXcxTk8yeEVjUkNCYjlMRlBFQ1VkWGxwYzZpWjRRWkxQZkRZWQ?oc=5",
+   "source": "文科省・大学ジャーナル・人事",
+   "lang": "ja",
+   "date": "2026-12-21T08:10+09:00"
   },
   {
-   "category": "security",
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "summary": "攻撃者がOpenAI CodexやAnthropic Claude CodeのGitHub不具合報告に対し、マルウェアを導入するPowerShellコマンドを含んだ偽の修正策を投稿している。利用者を騙して実行させる手口が確認された。",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "date": "2026-12-20T00:26+09:00",
-   "title_ja": "OpenAIやAnthropicのGitHub不具合報告に偽の修正策、マルウェア感染を狙う攻撃が発生"
+   "category": "work",
+   "title": "【26卒就活動向データから紐解く】志望度が上がる・下がる夏インターンの特徴 - HRプロ",
+   "summary": "【26卒就活動向データから紐解く】志望度が上がる・下がる夏インターンの特徴 HRプロ",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkWDJ5SG0zMFZWb0N3bzBSRDd3MFNVRWlrY0h2anlVT1Z6dHV3Z3lBdVFscDBUbHEyWEFRNnVtWEQ3eDR2R3JYVndoY0xGbmd4SUhac1dUeWstWHEwWTFWVFFCTW1XXzZmRE12a19qbw?oc=5",
+   "source": "文科省・大学ジャーナル・人事",
+   "lang": "ja",
+   "date": "2026-12-21T08:06+09:00"
   },
   {
    "category": "security",
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "summary": "Google Project Zeroの研究者が、LinuxカーネルのTCPコードに存在する重大な脆弱性を、通常の単一TCP接続経由で誘発できる新たな手法を実証した。マルチパスTCPを使用せずともサーバーが影響を受けるリスクが示された。",
-   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "source": "The Hacker News",
-   "lang": "en",
-   "date": "2026-12-19T16:23+09:00",
-   "title_ja": "Google、単一の通常TCP接続でLinuxカーネルの致命的な脆弱性を誘発する新手法を発見"
+   "title": "Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)",
+   "summary": "",
+   "link": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html",
+   "source": "IPA セキュリティ重要情報",
+   "lang": "ja",
+   "date": "2026-12-18T00:00+09:00"
+  },
+  {
+   "category": "security",
+   "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)",
+   "summary": "",
+   "link": "https://www.jpcert.or.jp/at/2026/at260041.html",
+   "source": "JPCERT/CC",
+   "lang": "ja",
+   "date": "2026-12-18T15:31+09:00"
   }
  ]
 }
