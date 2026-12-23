@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:24+09:00",
+ "generated_at": "2026-12-23T09:42+09:00",
  "ai_summary": true,
  "categories": [
   {
@@ -62,183 +62,193 @@
  "items": [
   {
    "category": "medical",
-   "title": "NIH launches first long Covid drug trial for young people",
-   "summary": "米国立衛生研究所（NIH）は若年層を対象とする初のLong Covid治療薬治験を開始した。長年治験を求めてきた患者らの声に応えるもので、依存症治療薬による炎症抑制と疲労感の改善効果が期待されている。",
-   "link": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
+   "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
+   "summary": "米連邦取引委員会（FTC）は、ウェルシュ・カーソンが支援する麻酔医療大手U.S. Anesthesia Partnersに対し、テキサス州の病院10施設との独占契約解除を義務付けました。医師が他施設で自由に働けるよう是正を求めています。",
+   "link": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss",
    "source": "STAT",
    "lang": "en",
-   "date": "2026-12-22T02:53+09:00",
-   "title_ja": "米NIH、若年層を対象とした初の新型コロナ後遺症治療薬治験を開始"
+   "date": "2026-12-23T02:36+09:00",
+   "title_ja": "米FTC、麻酔医療大手USAPにテキサス州での事業縮小を命令"
   },
   {
-   "category": "dental",
-   "title": "「歯周病も糖尿病も1回の通院で同時に治療」…11診療科・12特殊外来を備えた明海大学病院が挑む“医科歯科連携”の総合力 - 文春オンライン",
-   "summary": "明海大学病院が11診療科・12特殊外来の総合力を生かし、医科歯科連携を推進している。通院1回で歯周病と糖尿病を同時に治療するなど、患者の利便性と全身疾患の総合的管理を目指す取り組みを行っている。",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzZXlFY1NOb0RjTlZzZk1NU0pJTk9fMzRaeEp1ZTl2TFNlUy15ZVRhOGRrYy1YYkNnOVVGMThGUFRENnBHQ1BYb09fWUN6VDJYem40ZVJvcHlFMDQ?oc=5",
-   "source": "Google News 歯科業界",
-   "lang": "ja",
-   "date": "2026-12-22T11:00+09:00",
-   "title_ja": "明海大病院、歯周病と糖尿病を同日治療する医科歯科連携を推進"
-  },
-  {
-   "category": "business",
-   "title": "2026年度の名目GDP 初の700兆円突破の見通し",
-   "summary": "政府は2026年度の日本の名目GDPが初めて700兆円を突破するとの経済見通しをまとめる方向で調整に入った。物価上昇を反映したもので、日本経済がデフレからインフレ基調へ移行しつつある状況を示す指標となる。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261221de95384",
-   "source": "NHK 経済",
-   "lang": "ja",
-   "date": "2026-12-22T06:39+09:00",
-   "title_ja": "2026年度の名目GDPが初の700兆円突破へ、政府試算"
-  },
-  {
-   "category": "business",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "summary": "米議会はAI向け先端半導体の輸出規制法案を可決した。エヌビディアを巡る事案を契機に、中国との技術競争において米国の優位性を維持する必要性が議員間で強く意識されたことによる措置である。",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
+   "category": "medical",
+   "title": "AHA, hospitals file emergency motion to stop 340B rebate model",
+   "summary": "米病院協会（AHA）と各病院は、1月1日開始予定の340B医薬品プログラムのパイロット事業阻止を求め緊急動議を提出しました。一部治療薬で事前の薬価割引を購入後のリベート返金方式へ移行する計画に対し、差し止めを訴えています。",
+   "link": "https://www.healthcaredive.com/news/aha-hospitals-file-emergency-motion-to-stop-340b-rebate-model/886571/",
+   "source": "Healthcare Dive",
    "lang": "en",
-   "date": "2026-12-22T10:35+09:00",
-   "title_ja": "米議会、エヌビディアの問題を受けAI半導体の輸出規制法案を可決"
+   "date": "2026-12-23T00:50+09:00",
+   "title_ja": "米病院協会ら、340B医薬品リベート制度阻止へ緊急動議を提出"
+  },
+  {
+   "category": "business",
+   "title": "[ITmedia News] ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
+   "summary": "ユナイテッドアローズのEC管理・分析システムに不正アクセスが発生し、約542万人分の個人情報が流出しました。第三者がアクセス制限を回避してサーバ内の情報を持ち出しており、漏洩したデータにはクレジットカード情報の一部も含まれています。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
+   "source": "ITmedia",
+   "lang": "ja",
+   "date": "2026-12-23T08:42+09:00",
+   "title_ja": "ユナイテッドアローズで約542万人の情報漏洩、不正アクセス発生"
+  },
+  {
+   "category": "business",
+   "title": "[ITmedia エンタープライズ] 富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
+   "summary": "AIの普及に伴い、人月計算に基づくITサービスの値付けが見直されています。成果報酬型や従量課金制への移行が進むなか、ベンダーの価格モデル転換や値上げに対応するユーザー企業の視点から、2027年に向けたIT調達の方向性を探っています。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+   "source": "ITmedia",
+   "lang": "ja",
+   "date": "2026-12-23T09:00+09:00",
+   "title_ja": "富士通が「脱人月」を宣言、AI時代のIT調達の行方"
   },
   {
    "category": "politics",
-   "title": "廃炉閣僚会議 \"政策パッケージ議論開始\" 廃炉工程表改訂検討へ",
-   "summary": "福島第一原発の廃炉に関する関係閣僚会議が開催され、現場作業を担う「フィジカルAI」の開発支援などを盛り込んだ新たな政策パッケージの議論を開始した。今後の廃炉工程表の改訂に向けた検討が進められる。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261222de95456",
+   "title": "来年度予算案の編成大詰め きょう閣僚折衝2日目",
+   "summary": "来年度予算案の編成が大詰めを迎え、財務大臣と各閣僚による折衝が行われています。一般会計総額が150兆円を超える規模となる方向で調整が進むなか、介護報酬の改定率や地方交付税の配分を巡って最終的な協議が実施されています。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261223de96040",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-22T10:52+09:00",
-   "title_ja": "政府、福島第一廃炉に「フィジカルAI」導入へ政策パッケージ議論"
+   "date": "2026-12-23T06:43+09:00",
+   "title_ja": "来年度予算案の編成が大詰め、介護報酬や地方交付税を巡り閣僚折衝"
   },
   {
    "category": "politics",
-   "title": "日中経済交流の維持確認、関西財界訪中団が何立峰副首相と会談…「政治と経済は無縁でない」とけん制も - 読売新聞",
-   "summary": "関西財界の訪中団が中国の何立峰副首相と会談し、経済交流の維持や航空路線回復などを要望した。何副首相は経済協力を評価しつつも「政治と経済は無縁ではない」と述べ、日本側の対中姿勢を牽制した。",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yQVlKU28yc1lVVEVmNHdoV1RtOEVncEFVYk1RUnEzeExwcDVTZEYtMVp6cFZoX0dlcVVWLWNjaDQtYjVqdmFYbkZtUGZhRC1hXzZ2MHVobVpXN3NiSmxyUHRxRnc?oc=5",
-   "source": "Google News 政治",
+   "title": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
+   "summary": "臨時国会会期末を迎え、衆議院議員の定数削減法案の採決が焦点となっています。与党に加え国民民主党も賛成の意向を示しているため、採決されれば法案は可決・成立する公算が大きい状況です。一方で他の野党各党は反発を強めています。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261223de96036",
+   "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-22T08:15+09:00",
-   "title_ja": "関西財界訪中団、中国副首相と会談し経済交流継続を確認も政治的牽制受ける"
+   "date": "2026-12-23T06:22+09:00",
+   "title_ja": "衆院定数削減法案、会期末の採決で成立する公算大"
   },
   {
    "category": "ai",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "summary": "米下院はエヌビディアの大規模セキュリティ問題を契機に、半導体輸出規制法案3本を331対0の全会一致で可決し、大統領へ送付した。先端半導体技術の対中流出阻止に向けた法規制が急速に進んでいる。",
-   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "source": "The Verge AI",
-   "lang": "en",
-   "date": "2026-12-22T08:05+09:00",
-   "title_ja": "米下院、エヌビディア巡る問題受け半導体輸出規制法案を全会一致で可決"
+   "title": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
+   "summary": "生成AIの普及により、従来の工数ベース（人月計算）によるITサービスの見積もりが見直しを迫られています。成果連動型や従量課金モデルへの移行が進むなか、2027年に向けたベンダーの値上げや新たなIT調達手法への現実的な対応策を探ります。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-23T09:00+09:00",
+   "title_ja": "富士通の「脱人月」宣言が変えるIT調達の価格モデル"
   },
   {
    "category": "ai",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "summary": "Anthropicは新モデル「Claude Opus 5.6」と「Sonnet 5.6」を発表した。日常のプログラミングや業務用途の向上を謳う一方、モデル提供に伴うAI研究上の制限事項が業界内で議論を呼んでいる。",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "summary": "グラマリーの親会社Superhumanは、AI機能「エキスパートレビュー」でメディア記者らの氏名を無断使用したとして起こされていた訴訟について、300万〜350万ドルを支払い和解に合意しました。AI機能の適正運用が問われた事例です。",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
    "source": "The Verge AI",
    "lang": "en",
-   "date": "2026-12-22T04:00+09:00",
-   "title_ja": "Anthropicが「Claude 5.6」発表、研究利用制限で議論呼ぶ"
+   "date": "2026-12-23T07:54+09:00",
+   "title_ja": "グラマリー、AI専門家レビュー訴訟で約300万ドル支払い和解"
+  },
+  {
+   "category": "finance",
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "summary": "アジアの大半の地域において、自然災害や地政学的リスクが依然として存在するにもかかわらず、商業保険料率が2027年にかけて下落圧力を受け続ける可能性があると専門家が指摘している。",
+   "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "source": "CNBC Markets",
+   "lang": "en",
+   "date": "2026-12-22T14:53+09:00",
+   "title_ja": "リスクの代償：自然災害や戦争が続く中での2027年保険業界見通し"
   },
   {
    "category": "society",
-   "title": "薬価改定 品目全体の48％引き下げ調整 物価高で一部引き上げも",
-   "summary": "厚生労働省は来年度の薬価改定で、全体の48％にあたる約7700品目の価格を引き下げる方向で調整を進めています。一方、物価高などを考慮し、採算が見込めなくても医療上の必要性が高い薬品については一部引き上げも検討されています。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261222de95458",
-   "source": "NHK 社会",
-   "lang": "ja",
-   "date": "2026-12-22T10:25+09:00",
-   "title_ja": "薬価改定で全体の48％を引き下げへ 物価高受け一部引き上げも調整"
-  },
-  {
-   "category": "society",
-   "title": "国連 女性幹部を“暫定”事務総長に任命へ 後任選び難航のなか",
-   "summary": "国連の安全保障理事会は、事務総長の後任選びが難航している状況を受け、女性幹部を暫定的な事務総長に任命するよう総会へ推薦することを決定しました。今後、国連総会において正式に任命される予定となっています。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261222de95449",
+   "title": "トランプ大統領とイスラエルのアイゼンコット首相が会談",
+   "summary": "米国のトランプ大統領とイスラエルのアイゼンコット新首相による初の対面での首脳会談が開催された。終結の見通しが立たないイラン情勢などをめぐり意見交換が行われたとみられる。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261223de96019",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2026-12-22T09:59+09:00",
-   "title_ja": "国連安保理、後任選び難航で女性幹部を「暫定」事務総長に推薦へ"
+   "date": "2026-12-23T08:49+09:00",
+   "title_ja": "トランプ大統領とイスラエルのアイゼンコット首相が初の首脳会談"
   },
   {
    "category": "world",
-   "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
-   "summary": "EU加盟国はEVの公共調達などで域内製を優遇する措置の導入に向け協議を行っていましたが、意見が折り合わず年内合意を見送りました。域外生産の日本車は優遇対象外となる方向で協議が進められています。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261222de95425",
-   "source": "NHK 国際",
-   "lang": "ja",
-   "date": "2026-12-22T06:14+09:00",
-   "title_ja": "EU、EV優遇措置の年内合意を見送り 日本車に影響の可能性も"
+   "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "summary": "イランのイスラム革命防衛隊（IRGC）は、イラク国内での攻撃によりイラン人4人が死亡したと発表した。この事態を受け、米国に対して厳しい対応を行うと警告を表明している。",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "date": "2026-12-23T09:00+09:00",
+   "title_ja": "イラン革命防衛隊、イラクでの攻撃による4人死亡を発表し米へ報復を警告"
   },
   {
    "category": "world",
-   "title": "Why Canada is asking citizens to keep cash on hand",
-   "summary": "カナダ政府が策定したサイバー攻撃への備えに関する新ガイドラインにおいて、AIを活用した潜在的なサイバー攻撃への対策として国民に現金を常備するよう促す内容が含まれ、議論を呼んでいます。",
-   "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+   "summary": "イスラエルのアイゼンコット新首相がフロリダ州を訪問し、トランプ米大統領と初の対面首脳会談に臨む。今後の両首脳の関係性を決定づけるものとなり、イラン問題が重要課題となっている。",
+   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "lang": "en",
-   "date": "2026-12-22T08:02+09:00",
-   "title_ja": "カナダ、AIを悪用したサイバー攻撃に備え現金の所持を推奨"
+   "date": "2026-12-23T07:17+09:00",
+   "title_ja": "イスラエル新首相、イラン情勢を主要課題にトランプ氏と初会談へ"
   },
   {
    "category": "science",
-   "title": "三菱UFJ銀も「iOS更新」呼び掛け 広告見ただけで不正プログラム感染のおそれも",
-   "summary": "古いiOSの脆弱性を突いた端末乗っ取り事案をめぐり、三菱UFJ銀行もOSの更新を呼びかけています。三井住友銀行はアプリのサポート対象をiOS 18以上に引き上げると発表しており、広告閲覧のみで不正プログラムに感染する恐れが指摘されています。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004274/",
+   "title": "ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
+   "summary": "ユナイテッドアローズは、EC管理・分析システムが不正アクセスを受け、約542万人の個人情報や一部クレジットカード情報が漏洩したと発表した。第三者が制限を回避してサーバ内の情報を持ち出した。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
    "source": "ITmedia NEWS",
    "lang": "ja",
-   "date": "2026-12-22T10:39+09:00",
-   "title_ja": "三菱UFJ銀行もiOS更新を推奨 旧版脆弱性で不正侵入の恐れ"
+   "date": "2026-12-23T08:42+09:00",
+   "title_ja": "ユナイテッドアローズで約542万人の情報漏洩　クレカ情報も流出"
   },
   {
    "category": "science",
-   "title": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
-   "summary": "深刻な言語障害や認知機能障害を伴う重度の自閉症を発症するリスクがある幼児について、早ければ1歳の段階で脳の差異をスキャンによって検知し、将来的な発症リスクを予測できることが研究で示されました。",
-   "link": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
+   "title": "At world’s biggest AI conference, all eyes were on automated research",
+   "summary": "世界最大のAI国際会議では、自動化された研究手法に強い関心が寄せられた。AIの再帰的自己改善技術が進化を遂げるなか、このアプローチを他の研究分野へも応用可能かどうかが注目されている。",
+   "link": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
    "source": "Science News",
    "lang": "en",
-   "date": "2026-12-22T11:19+09:00",
-   "title_ja": "脳スキャンにより1歳時点で重度自閉症の予測が可能に"
+   "date": "2026-12-23T09:39+09:00",
+   "title_ja": "世界最大のAI国際会議、自律的・再帰的自己改善による自動研究に関心集中"
+  },
+  {
+   "category": "law",
+   "title": "「今後の自動車排出ガス総合対策の在り方について（答申）」案に関する意見募集（パブリック・コメント）について",
+   "summary": "環境省は「今後の自動車排出ガス総合対策の在り方について（答申）」案に関するパブリックコメントの募集を開始した。意見の提出締め切りは2027年1月22日までに設定されている。",
+   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260089&Mode=0",
+   "source": "パブリックコメント(e-Gov)",
+   "lang": "ja",
+   "date": "2026-12-23T00:00+09:00",
+   "title_ja": "今後の自動車排出ガス総合対策の在り方（答申案）に関するパブリックコメント開始"
   },
   {
    "category": "environment",
-   "title": "Washington State passes heat pump-forward commercial energy code",
-   "summary": "米ワシントン州は、ビルの空調更新時にヒートポンプへの移行を促す商業用エネルギー基準の新規定を可決した。5月に発効予定で、省エネ推進に向けた優遇措置を設ける全米で2番目の州基準となる。（93字）",
-   "link": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298/",
-   "source": "Utility Dive",
-   "lang": "en",
-   "date": "2026-12-22T02:23+09:00",
-   "title_ja": "米ワシントン州、ヒートポンプ推進に向けた商業用エネルギー基準を可決"
+   "title": "妊娠中の母親のスプレー製剤の使用と、2歳までに診断された子どもの腎泌尿器異常との関連を解析した学術論文が、小児泌尿器分野の学術誌『Journal of Pediatric Urology』に掲載されました。 | 新着情報一覧 | エコチル調査 - 環境省",
+   "summary": "環境省のエコチル調査において、妊娠中の母親によるスプレー製剤の使用と、2歳までに診断された子どもの腎泌尿器異常との関連を解析した学術論文が、小児泌尿器分野の学術誌「Journal of Pediatric Urology」に掲載された。",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1QTE1bjZiUng4c29INGJUQUU2dTJUZy1iVEhBS3d5QUJWZTZ5YU1mclJoUnBwWTBQZEUtRVA2clVLRFV4MHRERlo0S2xlQkVSV2RfbWVuNkx6dUQ1STJOZGZB?oc=5",
+   "source": "環境省・資源エネルギー庁",
+   "lang": "ja",
+   "date": "2026-12-22T21:58+09:00",
+   "title_ja": "妊婦のスプレー使用と小児の腎泌尿器異常の関連を解析＝環境省エコチル調査"
   },
   {
    "category": "environment",
-   "title": "States will decide if Americans benefit from BAAJA’s clean energy promise",
-   "summary": "超党派のアメリカ負担軽減・雇用創出法によりエネルギー基盤整備は容易になるが、実際の費用や排出削減成果は州政府の政策判断に左右されると専門機関が指摘している。（78字）",
-   "link": "https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267/",
+   "title": "Transmission spending to blame for 20% of retail electricity price rise: LBL",
+   "summary": "米ローレンス・バークレー国立研究所の報告書によると、インフレを上回る送電設備の費用高騰や、規制審査の緩い事業者主導プロジェクトへの移行が原因となり、送電網への投資支出が小売電力価格上昇の20％を占めている。",
+   "link": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
    "source": "Utility Dive",
    "lang": "en",
-   "date": "2026-12-22T00:05+09:00",
-   "title_ja": "米クリーンエネルギー法の恩恵は各州の判断次第か"
+   "date": "2026-12-23T02:51+09:00",
+   "title_ja": "送電網投資が小売電気料金上昇の2割を占める＝米研究所報告"
   },
   {
    "category": "security",
-   "title": "サイバー対処能力強化巡る政府の有識者会議が初会合…国内通信監視の是非や事業者との官民連携など論点 - 読売新聞",
-   "summary": "政府はサイバー対処能力強化に関する有識者会議の初会合を開催した。能動的サイバー防御の導入に向け、国内通信の監視に関する法的是非や通信事業者との官民連携のあり方などが主な論点となっている。（94字）",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlSkxnRnpoU1FpdTBBT1prd291ektLMlo2dFRiSWJGdXk5NUg5RkdxMktOUl91dERfU3ZJLUFPYzhYU21kSmUtMHRFbGdhcXhiSk0ycUt1M1ZwcmdLT3Y1ZW84VDlOUQ?oc=5",
+   "title": "日本専門医機構、サイバー攻撃で医師の個人情報漏洩 公式発表6日前にハッカーが約12万件のデータ販売声明 - 合同会社ロケットボーイズ",
+   "summary": "日本専門医機構がサイバー攻撃を受け、医師の個人情報が漏洩した。公式発表の6日前には、ハッカーにより約12万件のデータを販売するとの声明が出されていたことが報じられている。",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZUFyUW5jbFMxSG9UM1ZlZ2s3eWNlLXlPQTlhd1R6SC1uR1JQd2lqd2RhSmJaOU1IY19rdVAyYlo5NkRCMkpENkdKWjBCeGdsaGh4OU5Rc1Zrb2dWV29vLTZ5bEdHLVdOM1hSLWxCZGstbXRVTURWTW9YTGdZX3pMOXViM2Nvel9wb0tMQ01MdzE4RUN6b2JmOFVJWEppekE?oc=5",
    "source": "Google News 災害・防衛",
    "lang": "ja",
-   "date": "2026-12-22T11:13+09:00",
-   "title_ja": "政府、サイバー対処能力強化に向けた有識者会議の初会合を開催"
+   "date": "2026-12-23T09:15+09:00",
+   "title_ja": "日本専門医機構がサイバー攻撃被害、医師情報12万件の販売声明も"
   },
   {
    "category": "security",
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "summary": "カロリー管理アプリ「Yazio」の社内データ分析環境が不正アクセスを受け、2600万人を超える利用者の個人情報が外部に漏洩したことが判明した。（70字）",
-   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "summary": "損害保険ジャパンは、今月初旬に公表されたサイバーセキュリティ事案により、最大2757万件の顧客データが外部へ漏洩した可能性があることを明らかにした。",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
    "source": "BleepingComputer",
    "lang": "en",
-   "date": "2026-12-22T08:00+09:00",
-   "title_ja": "カロリー管理アプリ「Yazio」で情報流出、2650万人分の個人データに影響"
+   "date": "2026-12-23T07:32+09:00",
+   "title_ja": "損保ジャパン、最大2757万件の顧客データ漏洩の恐れを警告"
   }
  ]
 }
