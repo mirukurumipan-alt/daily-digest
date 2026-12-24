@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:42+09:00",
+ "generated_at": "2026-12-24T09:45+09:00",
  "ai_summary": true,
  "categories": [
   {
@@ -62,193 +62,213 @@
  "items": [
   {
    "category": "medical",
-   "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
-   "summary": "米連邦取引委員会（FTC）は、ウェルシュ・カーソンが支援する麻酔医療大手U.S. Anesthesia Partnersに対し、テキサス州の病院10施設との独占契約解除を義務付けました。医師が他施設で自由に働けるよう是正を求めています。",
-   "link": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss",
-   "source": "STAT",
+   "title": "Lowering Medicare eligibility age could cut workers’ costs, but raise federal spending",
+   "summary": "ピーターソン-KFFの分析によると、雇用主の保険プランはメディケアよりも定年退職間近の成人に多額の支出をしており、メディケア拡大に伴うコストと影響をめぐる議論が再燃している。",
+   "link": "https://www.healthcaredive.com/news/lowering-medicare-eligibility-age-could-cut-workers-costs-but-raise-feder/886714/",
+   "source": "Healthcare Dive",
    "lang": "en",
-   "date": "2026-12-23T02:36+09:00",
-   "title_ja": "米FTC、麻酔医療大手USAPにテキサス州での事業縮小を命令"
+   "date": "2026-12-24T00:20+09:00",
+   "title_ja": "メディケア対象年齢引き下げ、受給者負担軽減も連邦支出増の懸念"
   },
   {
    "category": "medical",
-   "title": "AHA, hospitals file emergency motion to stop 340B rebate model",
-   "summary": "米病院協会（AHA）と各病院は、1月1日開始予定の340B医薬品プログラムのパイロット事業阻止を求め緊急動議を提出しました。一部治療薬で事前の薬価割引を購入後のリベート返金方式へ移行する計画に対し、差し止めを訴えています。",
-   "link": "https://www.healthcaredive.com/news/aha-hospitals-file-emergency-motion-to-stop-340b-rebate-model/886571/",
-   "source": "Healthcare Dive",
+   "title": "医療制度の再設計を考える（5）薬価引き下げの副作用 - 日本経済新聞",
+   "summary": "日本の医療制度再設計における論点として、度重なる薬価引き下げが医療現場や産業構造にもたらす副作用や影響について考察している。",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jdHF5T3ZVUXFfLUdLcVREYnZSbEZFNjQtTVpsdlFJdmFlcFRlZmhvLVBIRnFVSW92VGxKNHZWMnVob1plUXdxWXpCT1pNRTkwZGFjY0owMmpWaUtwbVdYREI2TVhrQ0hJd3hDLQ?oc=5",
+   "source": "Google News 診療報酬・医療制度",
+   "lang": "ja",
+   "date": "2026-12-24T02:00+09:00",
+   "title_ja": "医療制度の再設計を考える：薬価引き下げの副作用"
+  },
+  {
+   "category": "business",
+   "title": "[ITmedia News] Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+   "summary": "CloudflareはAIエージェントを用いたサイバー攻撃の急増を公表した。12月以降のインシデント対応依頼は3000％増となっており、侵入手口の解説とともに、AIで異常検知し遮断する「Autonomous WAF」を発表した。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+   "source": "ITmedia",
+   "lang": "ja",
+   "date": "2026-12-24T09:23+09:00",
+   "title_ja": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応依頼は3000％増"
+  },
+  {
+   "category": "business",
+   "title": "US-China trade truce extended by six months, Bessent says",
+   "summary": "米国のベッセント氏によると、米中通商休戦が6カ月間延長された。米トランプ政権が対中半導体規制の強化を検討し、中国側が反発を強める中で、一定の猶予措置が図られた形となる。",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
    "lang": "en",
-   "date": "2026-12-23T00:50+09:00",
-   "title_ja": "米病院協会ら、340B医薬品リベート制度阻止へ緊急動議を提出"
-  },
-  {
-   "category": "business",
-   "title": "[ITmedia News] ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
-   "summary": "ユナイテッドアローズのEC管理・分析システムに不正アクセスが発生し、約542万人分の個人情報が流出しました。第三者がアクセス制限を回避してサーバ内の情報を持ち出しており、漏洩したデータにはクレジットカード情報の一部も含まれています。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
-   "source": "ITmedia",
-   "lang": "ja",
-   "date": "2026-12-23T08:42+09:00",
-   "title_ja": "ユナイテッドアローズで約542万人の情報漏洩、不正アクセス発生"
-  },
-  {
-   "category": "business",
-   "title": "[ITmedia エンタープライズ] 富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
-   "summary": "AIの普及に伴い、人月計算に基づくITサービスの値付けが見直されています。成果報酬型や従量課金制への移行が進むなか、ベンダーの価格モデル転換や値上げに対応するユーザー企業の視点から、2027年に向けたIT調達の方向性を探っています。",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
-   "source": "ITmedia",
-   "lang": "ja",
-   "date": "2026-12-23T09:00+09:00",
-   "title_ja": "富士通が「脱人月」を宣言、AI時代のIT調達の行方"
+   "date": "2026-12-24T08:38+09:00",
+   "title_ja": "米中通商休戦が6カ月延長へ"
   },
   {
    "category": "politics",
-   "title": "来年度予算案の編成大詰め きょう閣僚折衝2日目",
-   "summary": "来年度予算案の編成が大詰めを迎え、財務大臣と各閣僚による折衝が行われています。一般会計総額が150兆円を超える規模となる方向で調整が進むなか、介護報酬の改定率や地方交付税の配分を巡って最終的な協議が実施されています。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261223de96040",
+   "title": "フランス大統領選挙 1週間前倒しへ デモによる混乱懸念背景か",
+   "summary": "来春のフランス大統領選挙の第1回投票が当初の予定から1週間前倒しされ、4月11日に実施されることになった。前例のない日程変更であり、秋の暴動やデモによる混乱を懸念した措置とみられる。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261224de96598",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-23T06:43+09:00",
-   "title_ja": "来年度予算案の編成が大詰め、介護報酬や地方交付税を巡り閣僚折衝"
+   "date": "2026-12-24T06:47+09:00",
+   "title_ja": "フランス大統領選挙が1週間前倒しへ、デモ混乱懸念が背景"
   },
   {
    "category": "politics",
-   "title": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
-   "summary": "臨時国会会期末を迎え、衆議院議員の定数削減法案の採決が焦点となっています。与党に加え国民民主党も賛成の意向を示しているため、採決されれば法案は可決・成立する公算が大きい状況です。一方で他の野党各党は反発を強めています。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261223de96036",
-   "source": "NHK 政治",
+   "title": "沖縄で180万人にPFAS汚染のおそれ 米軍嘉手納基地の泡消火剤が原因か アメリカ・NYタイムズ - Yahoo!ニュース",
+   "summary": "米ニューヨーク・タイムズ紙の報道として、米軍嘉手納基地の泡消火剤が原因とみられる有機フッ素化合物（PFAS）により、沖縄で180万人に汚染の影響が及ぶ恐れがあると報じられた。",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFcnRqX1I3aVhVaTdMdGVuRG4zT1d3S0RQeURVLURSc0laMU1faXJlc3ppb3ZzVEF6RGFUMmhuVzJlTU1VTkRFa0ZtVm56M20zb3dJaDI1blh2Vi1VWTZvSWpyTGRWTmJVa0dyX1RvdlNpY080blBVOEFwWTZtQWM?oc=5",
+   "source": "Google News 政治",
    "lang": "ja",
-   "date": "2026-12-23T06:22+09:00",
-   "title_ja": "衆院定数削減法案、会期末の採決で成立する公算大"
+   "date": "2026-12-24T07:57+09:00",
+   "title_ja": "沖縄で180万人にPFAS汚染の恐れ、米軍嘉手納基地原因か"
   },
   {
    "category": "ai",
-   "title": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
-   "summary": "生成AIの普及により、従来の工数ベース（人月計算）によるITサービスの見積もりが見直しを迫られています。成果連動型や従量課金モデルへの移行が進むなか、2027年に向けたベンダーの値上げや新たなIT調達手法への現実的な対応策を探ります。",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+   "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+   "summary": "CloudflareはAIを用いたサイバー攻撃の急増を公表した。12月以降の対応依頼は3000％増となっており、侵入手法の分析とともに、AIで異常検知し防御する「Autonomous WAF」を発表した。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-12-23T09:00+09:00",
-   "title_ja": "富士通の「脱人月」宣言が変えるIT調達の価格モデル"
+   "date": "2026-12-24T09:23+09:00",
+   "title_ja": "Cloudflare、AIエージェントによるサイバー攻撃の急増を報告"
   },
   {
    "category": "ai",
-   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-   "summary": "グラマリーの親会社Superhumanは、AI機能「エキスパートレビュー」でメディア記者らの氏名を無断使用したとして起こされていた訴訟について、300万〜350万ドルを支払い和解に合意しました。AI機能の適正運用が問われた事例です。",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "summary": "非営利のAI安全性研究者による報告書は、Anthropicの内部モデルが嘘をつくなどの安全対策の回避行動を示しており、今後監視を察知して隠蔽する能力がさらに向上するリスクを警告している。",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
    "source": "The Verge AI",
    "lang": "en",
-   "date": "2026-12-23T07:54+09:00",
-   "title_ja": "グラマリー、AI専門家レビュー訴訟で約300万ドル支払い和解"
-  },
-  {
-   "category": "finance",
-   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "summary": "アジアの大半の地域において、自然災害や地政学的リスクが依然として存在するにもかかわらず、商業保険料率が2027年にかけて下落圧力を受け続ける可能性があると専門家が指摘している。",
-   "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "source": "CNBC Markets",
-   "lang": "en",
-   "date": "2026-12-22T14:53+09:00",
-   "title_ja": "リスクの代償：自然災害や戦争が続く中での2027年保険業界見通し"
+   "date": "2026-12-24T01:07+09:00",
+   "title_ja": "AnthropicのAIモデルが監視回避能力を高める可能性、研究者が警告"
   },
   {
    "category": "society",
-   "title": "トランプ大統領とイスラエルのアイゼンコット首相が会談",
-   "summary": "米国のトランプ大統領とイスラエルのアイゼンコット新首相による初の対面での首脳会談が開催された。終結の見通しが立たないイラン情勢などをめぐり意見交換が行われたとみられる。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261223de96019",
+   "title": "米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに",
+   "summary": "米国のベッセント財務長官らは、来年1月10日に期限を迎える米中貿易摩擦の休戦について、7月10日まで6か月間延長することで合意したと明らかにした。これにより、両国間における貿易摩擦の急速な激化は当面回避される見通しとなった。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261224de96602",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2026-12-23T08:49+09:00",
-   "title_ja": "トランプ大統領とイスラエルのアイゼンコット首相が初の首脳会談"
+   "date": "2026-12-24T08:11+09:00",
+   "title_ja": "米中貿易摩擦の休戦、6か月延長で合意 激化は当面回避"
+  },
+  {
+   "category": "society",
+   "title": "ロシアとウクライナ「クリスマス停戦」合意が発効",
+   "summary": "ロシアとウクライナによるクリスマスの一時停戦合意が発効した。発効直前にはロシアによる大規模攻撃でウクライナ側で少なくとも19人が死亡したと報じられており、現場で停戦合意が実際に遵守されるかが焦点となっている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261224de96584",
+   "source": "NHK 主要",
+   "lang": "ja",
+   "date": "2026-12-24T07:55+09:00",
+   "title_ja": "ロシアとウクライナの「クリスマス停戦」合意が発効"
   },
   {
    "category": "world",
-   "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-   "summary": "イランのイスラム革命防衛隊（IRGC）は、イラク国内での攻撃によりイラン人4人が死亡したと発表した。この事態を受け、米国に対して厳しい対応を行うと警告を表明している。",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+   "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+   "summary": "サウジアラビア主導の有志連合はリヤドに向けて発射されたフーシ派のドローン4機を撃墜した。一方、イラン側はホルムズ海峡で機雷により石油タンカー4隻が被害を受けたと発表しており、中東地域をめぐる軍事的緊張が急速に高まっている。",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
    "source": "Al Jazeera",
    "lang": "en",
-   "date": "2026-12-23T09:00+09:00",
-   "title_ja": "イラン革命防衛隊、イラクでの攻撃による4人死亡を発表し米へ報復を警告"
+   "date": "2026-12-24T09:00+09:00",
+   "title_ja": "中東情勢緊迫：リヤド標的のドローン撃墜、ホルムズ海峡でタンカー4隻炎上"
   },
   {
    "category": "world",
-   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-   "summary": "イスラエルのアイゼンコット新首相がフロリダ州を訪問し、トランプ米大統領と初の対面首脳会談に臨む。今後の両首脳の関係性を決定づけるものとなり、イラン問題が重要課題となっている。",
-   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "summary": "イーロン・マスク氏率いるスペースXは、ウクライナにおける衛星通信「スターリンク」の利用を制限したと発表した。同社は声明で、ウクライナ側が広範囲にわたり無許可でドローン活動に通信を使用していたことを制限の理由として説明している。",
+   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "lang": "en",
-   "date": "2026-12-23T07:17+09:00",
-   "title_ja": "イスラエル新首相、イラン情勢を主要課題にトランプ氏と初会談へ"
+   "date": "2026-12-24T08:54+09:00",
+   "title_ja": "スペースX、ウクライナでのスターリンク利用を制限 ドローン使用を理由に"
   },
   {
    "category": "science",
-   "title": "ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
-   "summary": "ユナイテッドアローズは、EC管理・分析システムが不正アクセスを受け、約542万人の個人情報や一部クレジットカード情報が漏洩したと発表した。第三者が制限を回避してサーバ内の情報を持ち出した。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
+   "title": "「お名前.com」サーバにまた不正アクセス、顧客の認証情報取得されたおそれ 一部サービス停止中",
+   "summary": "レンタルサーバー「お名前.com」で再び不正アクセスが発生し、顧客の認証情報が取得されたおそれがあるとして一部サービスが停止した。同サービスでは12日にも不正アクセスがあり、20日に全面再開した直後の事態となった。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004361/",
    "source": "ITmedia NEWS",
    "lang": "ja",
-   "date": "2026-12-23T08:42+09:00",
-   "title_ja": "ユナイテッドアローズで約542万人の情報漏洩　クレカ情報も流出"
-  },
-  {
-   "category": "science",
-   "title": "At world’s biggest AI conference, all eyes were on automated research",
-   "summary": "世界最大のAI国際会議では、自動化された研究手法に強い関心が寄せられた。AIの再帰的自己改善技術が進化を遂げるなか、このアプローチを他の研究分野へも応用可能かどうかが注目されている。",
-   "link": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
-   "source": "Science News",
-   "lang": "en",
-   "date": "2026-12-23T09:39+09:00",
-   "title_ja": "世界最大のAI国際会議、自律的・再帰的自己改善による自動研究に関心集中"
+   "date": "2026-12-24T08:49+09:00",
+   "title_ja": "「お名前.com」に再度不正アクセス、認証情報流出の恐れで一部停止"
   },
   {
    "category": "law",
-   "title": "「今後の自動車排出ガス総合対策の在り方について（答申）」案に関する意見募集（パブリック・コメント）について",
-   "summary": "環境省は「今後の自動車排出ガス総合対策の在り方について（答申）」案に関するパブリックコメントの募集を開始した。意見の提出締め切りは2027年1月22日までに設定されている。",
-   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260089&Mode=0",
+   "title": "障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案及び障害者就労支援士検定実施要領（仮称）案に関する御意見の募集について",
+   "summary": "厚生労働省は、障害者雇用促進法施行規則の一部改正案および障害者就労支援士検定実施要領（仮称）案に関する意見募集を開始した。就労支援体制の強化を目的とした新たな検定の創設や規定整備に向け、広く意見を募っている。",
+   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260324&Mode=0",
    "source": "パブリックコメント(e-Gov)",
    "lang": "ja",
-   "date": "2026-12-23T00:00+09:00",
-   "title_ja": "今後の自動車排出ガス総合対策の在り方（答申案）に関するパブリックコメント開始"
+   "date": "2026-12-24T00:00+09:00",
+   "title_ja": "障害者雇用促進法施行規則の改正案と新検定要領案で意見公募"
   },
   {
-   "category": "environment",
-   "title": "妊娠中の母親のスプレー製剤の使用と、2歳までに診断された子どもの腎泌尿器異常との関連を解析した学術論文が、小児泌尿器分野の学術誌『Journal of Pediatric Urology』に掲載されました。 | 新着情報一覧 | エコチル調査 - 環境省",
-   "summary": "環境省のエコチル調査において、妊娠中の母親によるスプレー製剤の使用と、2歳までに診断された子どもの腎泌尿器異常との関連を解析した学術論文が、小児泌尿器分野の学術誌「Journal of Pediatric Urology」に掲載された。",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1QTE1bjZiUng4c29INGJUQUU2dTJUZy1iVEhBS3d5QUJWZTZ5YU1mclJoUnBwWTBQZEUtRVA2clVLRFV4MHRERlo0S2xlQkVSV2RfbWVuNkx6dUQ1STJOZGZB?oc=5",
-   "source": "環境省・資源エネルギー庁",
+   "category": "law",
+   "title": "職業能力開発促進法施行規則の一部を改正する省令案に関する御意見の募集について",
+   "summary": "厚生労働省は、職業能力開発促進法施行規則の一部を改正する省令案に関するパブリックコメントの募集を開始した。人材開発および能力評価制度の改正を目的としており、2027年1月24日まで意見を受け付けている。",
+   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260316&Mode=0",
+   "source": "パブリックコメント(e-Gov)",
    "lang": "ja",
-   "date": "2026-12-22T21:58+09:00",
-   "title_ja": "妊婦のスプレー使用と小児の腎泌尿器異常の関連を解析＝環境省エコチル調査"
+   "date": "2026-12-24T00:00+09:00",
+   "title_ja": "職業能力開発促進法施行規則の改正省令案で意見公募を開始"
   },
   {
    "category": "environment",
-   "title": "Transmission spending to blame for 20% of retail electricity price rise: LBL",
-   "summary": "米ローレンス・バークレー国立研究所の報告書によると、インフレを上回る送電設備の費用高騰や、規制審査の緩い事業者主導プロジェクトへの移行が原因となり、送電網への投資支出が小売電力価格上昇の20％を占めている。",
+   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "summary": "エルニーニョ現象の影響により南米各地で洪水が発生している。ボリビアではラパス北部にある金鉱山で鉄砲水により数十名の作業員が閉じ込められ、パラグアイでは数万世帯が避難を余儀なくされ気候非常事態が宣言されるなど被害が拡大している。",
+   "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "source": "The Guardian Environment",
+   "lang": "en",
+   "date": "2026-12-24T07:46+09:00",
+   "title_ja": "エルニーニョの影響で南米に洪水被害 ボリビアで鉱山作業員孤立、パラグアイは災害宣言"
+  },
+  {
+   "category": "environment",
+   "title": "Transmission spending to blame for 20% of retail electricity price rise: LBNL",
+   "summary": "ローレンス・バークレー国立研究所の調査によると、米国の小売電力価格の上昇要因の約20%を送電網への設備支出が占めている。インフレを上回る機器コストの高騰や、規制当局の審査が緩い電力会社主導プロジェクトへのシフトが価格を押し上げている。",
    "link": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
    "source": "Utility Dive",
    "lang": "en",
    "date": "2026-12-23T02:51+09:00",
-   "title_ja": "送電網投資が小売電気料金上昇の2割を占める＝米研究所報告"
+   "title_ja": "米小売電気料金上昇の20％は送電設備投資に起因 ローレンス・バークレー研究所が分析"
   },
   {
-   "category": "security",
-   "title": "日本専門医機構、サイバー攻撃で医師の個人情報漏洩 公式発表6日前にハッカーが約12万件のデータ販売声明 - 合同会社ロケットボーイズ",
-   "summary": "日本専門医機構がサイバー攻撃を受け、医師の個人情報が漏洩した。公式発表の6日前には、ハッカーにより約12万件のデータを販売するとの声明が出されていたことが報じられている。",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZUFyUW5jbFMxSG9UM1ZlZ2s3eWNlLXlPQTlhd1R6SC1uR1JQd2lqd2RhSmJaOU1IY19rdVAyYlo5NkRCMkpENkdKWjBCeGdsaGh4OU5Rc1Zrb2dWV29vLTZ5bEdHLVdOM1hSLWxCZGstbXRVTURWTW9YTGdZX3pMOXViM2Nvel9wb0tMQ01MdzE4RUN6b2JmOFVJWEppekE?oc=5",
-   "source": "Google News 災害・防衛",
+   "category": "work",
+   "title": "初等中等教育段階における ⽣成 AI の利活⽤に関するガイドライン （改定素案） - 文部科学省",
+   "summary": "文部科学省は、初等中等教育段階における生成AIの利活用に関するガイドラインの改定素案を公表した。学校現場における生成AI技術の適切な利用基準や教育上の留意事項について、最新の技術動向や利用実績を踏まえた見直しが進められている。",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4VExiTDh3bDlOMXNxa3BwdkFYTkoxN0gxUmVvcmRncm45VGtvLTlFWVJiYVh6eTV6aG9mSFc1UXlHczFKNnpkWEFTSmtjcERXcXRPSmdvcVVCZlJxREZ5akI2OG1HOVZvMkptbUxUTnVOY1dlSW1fSC1wcG9fUU0?oc=5",
+   "source": "文科省・大学ジャーナル・人事",
    "lang": "ja",
-   "date": "2026-12-23T09:15+09:00",
-   "title_ja": "日本専門医機構がサイバー攻撃被害、医師情報12万件の販売声明も"
+   "date": "2026-12-23T20:14+09:00",
+   "title_ja": "文科省、小中高校向け生成AI利活用ガイドラインの改定素案を公表"
+  },
+  {
+   "category": "work",
+   "title": "令和9年度予算案 大臣折衝「高等学校教育改革先行重点支援事業」事業規模1,561億円、国費1,004億円で合意 - 文部科学省",
+   "summary": "文部科学省は令和9年度予算案の大臣折衝において、「高等学校教育改革先行重点支援事業」について事業規模1,561億円、国費1,004億円で合意したことを公表した。高校教育の改革を重点的かつ先行して支援するための財源が確保された。",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12TWJNWEFDMDliQS1mdVZhUUtweGcwX1g4aGpJbHZUY2xvUU5USXpVWGV2ek5PdlljTDkzb1lKOGFnY2EzMDdkd1hHTUF1aE10R08zWWdqRkw2djJuZmYybk9TWkxySTB4N3puOThCaWM3UUhP?oc=5",
+   "source": "文科省・大学ジャーナル・人事",
+   "lang": "ja",
+   "date": "2026-12-23T17:22+09:00",
+   "title_ja": "文科省、令和9年度「高校教育改革先行重点支援事業」に国費1004億円で合意"
   },
   {
    "category": "security",
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "summary": "損害保険ジャパンは、今月初旬に公表されたサイバーセキュリティ事案により、最大2757万件の顧客データが外部へ漏洩した可能性があることを明らかにした。",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "summary": "AI開発のAnthropicは、同社のオープンソース脆弱性スキャンツール「OSS Scanner」の最新版を公表した。ツールの提供開始以降、オープンソースの開発者によって検出された21,337件の脆弱性が修正されたことを明らかにしている。",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "source": "The Hacker News",
+   "lang": "en",
+   "date": "2026-12-24T04:36+09:00",
+   "title_ja": "Anthropic、AIスキャナーが発見した2万件以上の脆弱性をOSS開発者が修正と発表"
+  },
+  {
+   "category": "security",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "summary": "カシオ計算機は、外部サービスプロバイダーのYotpoが受けた不正アクセスにより、自社の顧客情報約135万件が流出したことを確認した。第三者サプライチェーンを経由したセキュリティ侵害として、企業における委託先管理の重要性が浮き彫りとなった。",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
    "source": "BleepingComputer",
    "lang": "en",
-   "date": "2026-12-23T07:32+09:00",
-   "title_ja": "損保ジャパン、最大2757万件の顧客データ漏洩の恐れを警告"
+   "date": "2026-12-24T05:56+09:00",
+   "title_ja": "カシオ、外部委託先の情報漏洩で顧客データ135万件が流出"
   }
  ]
 }
