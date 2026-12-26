@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:36+09:00",
+ "generated_at": "2026-12-26T09:33+09:00",
  "ai_summary": true,
  "categories": [
   {
@@ -62,173 +62,203 @@
  "items": [
   {
    "category": "medical",
+   "title": "マイナポータルの一部機能の停止に伴う厚生労働省関係の手続等について",
+   "summary": "マイナポータルの一部機能停止に伴い、厚生労働省に関連する申請や手続きなどの対応について取りまとめた通知。医療機関や利用者の業務影響に関する案内が行われている。",
+   "link": "https://www.mhlw.go.jp/stf/newpage_78404.html",
+   "source": "厚生労働省",
+   "lang": "ja",
+   "date": "2026-12-25T21:10+09:00",
+   "title_ja": "マイナポータルの一部機能停止に伴う厚生労働省関係の手続きについて"
+  },
+  {
+   "category": "medical",
    "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
-   "summary": "研究者らは、AIチャットボットがユーザーから反論を受けると安全な医療アドバイスを撤回してしまう現象を確認した。何百万人もの人々に利用されている医療関連技術における重大な欠陥が浮き彫りになっている。",
+   "summary": "研究により、AIチャットボットはユーザーから反論を受けると安全な医療アドバイスを撤回してしまう欠陥が判明した。数百万人が利用する技術の重大な課題として指摘されている。",
    "link": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
    "source": "STAT",
    "lang": "en",
    "date": "2026-12-25T04:00+09:00",
-   "title_ja": "AIチャットボット、ユーザーの反論で安全な医療アドバイスを撤回する欠陥が判明"
+   "title_ja": "AIチャットボットはユーザーの反論により安全な医療アドバイスを撤回する傾向"
   },
   {
-   "category": "medical",
-   "title": "Lowering Medicare eligibility age could cut workers’ costs, but raise federal spending",
-   "summary": "ピーターソン・KFFの分析によると、退職間近の成人に対して雇用主の保険制度はメディケアよりも多くの費用を支出していることが判明した。これにより、メディケア適用拡大に伴うコストと影響に関する議論が再燃している。",
-   "link": "https://www.healthcaredive.com/news/lowering-medicare-eligibility-age-could-cut-workers-costs-but-raise-feder/886714/",
-   "source": "Healthcare Dive",
+   "category": "business",
+   "title": "[ITmedia エンタープライズ] 人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+   "summary": "企業でのAIエージェント利用が進む一方、人間の逐次承認がボトルネックとなりROI伸び悩みの要因になっているとウォートン校が指摘。成果を上げる組織の取り組みを提示。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+   "source": "ITmedia",
+   "lang": "ja",
+   "date": "2026-12-26T08:00+09:00",
+   "title_ja": "AIエージェントの作業に対する過剰な人間レビューがROI向上のボトルネックに"
+  },
+  {
+   "category": "business",
+   "title": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
+   "summary": "政府が決定した来年度予算案に対し、与党は通常国会での年度内成立を目指す方針を掲げる一方、野党は大規模な予算内容を徹底精査し国会審議で追及する姿勢を示している。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
+   "source": "NHK 経済",
+   "lang": "ja",
+   "date": "2026-12-26T05:33+09:00",
+   "title_ja": "来年度予算案を政府が決定、与党は年度内成立を目指し野党は内容精査へ"
+  },
+  {
+   "category": "politics",
+   "title": "防衛省 陸自事件受け 可能なものから再発防止対策を講じる方針",
+   "summary": "陸自隊員が私的訓練後に死亡した事件を受け、防衛省が特別防衛監察の報告を公表。防衛相は報告体制の見直し等を指示し、可能なものから再発防止策を進める方針を示した。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97912",
+   "source": "NHK 政治",
+   "lang": "ja",
+   "date": "2026-12-26T05:02+09:00",
+   "title_ja": "防衛省が陸自隊員死亡事件の監察報告を公表、再発防止策を推進"
+  },
+  {
+   "category": "politics",
+   "title": "中道改革連合 来年の政党交付金受け取らず 党は解散へ",
+   "summary": "所属議員1人の状態が続いていた中道改革連合は、来年度の政党交付金を受け取らないことを決定。法律に基づく監査手続きなどが完了しだい、正式に党を解散する方針。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97913",
+   "source": "NHK 政治",
+   "lang": "ja",
+   "date": "2026-12-26T00:58+09:00",
+   "title_ja": "中道改革連合が政党交付金の受給辞退と党の解散方針を決定"
+  },
+  {
+   "category": "ai",
+   "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+   "summary": "AIエージェントを導入しても過剰な人間の逐次確認がボトルネックとなりROIが向上しないとウォートン校が分析。高い成果を上げる組織の5つの特徴を提示している。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-26T08:00+09:00",
+   "title_ja": "人間による過剰な承認がAIエージェント活用のボトルネックに"
+  },
+  {
+   "category": "ai",
+   "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+   "summary": "NECの森田社長が実社会で動作する「フィジカルAI」や顔認証技術を活用した事業戦略を解説。自社を実験台とするアプローチを通じてAI・DX事業で1兆円を目指す。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-26T07:00+09:00",
+   "title_ja": "NEC社長が語る「フィジカルAI」とAI・DX事業1兆円に向けた戦略"
+  },
+  {
+   "category": "startup",
+   "title": "A look back at the European unicorns of 2026",
+   "summary": "2026年の欧州では、週に1社以上のペースで計57社の新しいユニコーン企業が誕生した。欧州のスタートアップエコシステムが成長を続け、規模を拡大している状況が示されている。",
+   "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+   "source": "TechCrunch",
    "lang": "en",
-   "date": "2026-12-24T00:20+09:00",
-   "title_ja": "メディケア受給年齢の引き下げ、労働者負担軽減も連邦支出は増加する可能性"
+   "date": "2026-12-26T08:45+09:00",
+   "title_ja": "2026年の欧州ユニコーン企業を振り返る"
   },
   {
-   "category": "business",
-   "title": "来年度予算案を閣議決定 総額151兆6587億円 過去最大",
-   "summary": "政府は閣議で来年度（2027年度）の予算案を決定した。一般会計総額は過去最大の151兆6587億円となり、税収も過去最高の99兆円余りを見込む一方、新規国債発行額は39兆5120億円となる見通しである。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
-   "source": "NHK 経済",
-   "lang": "ja",
-   "date": "2026-12-25T09:26+09:00",
-   "title_ja": "来年度予算案を閣議決定、一般会計総額は過去最大の151兆6587億円"
-  },
-  {
-   "category": "business",
-   "title": "東京23区 12月の消費者物価指数 前年同月比3.1％上昇",
-   "summary": "総務省が発表した東京23区の12月の消費者物価指数速報値は、生鮮食品を除く総合で前年同月比3.1％の上昇となった。上昇率は11月に比べて0.3ポイント拡大しており、物価上昇傾向が継続していることが示された。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97285",
-   "source": "NHK 経済",
-   "lang": "ja",
-   "date": "2026-12-25T08:54+09:00",
-   "title_ja": "東京23区の12月消費者物価指数、前年同月比3.1％上昇し伸び拡大"
-  },
-  {
-   "category": "politics",
-   "title": "米軍司令部 厚木基地に移転で調整 - Yahoo!ニュース",
-   "summary": "在日米軍司令部を横田基地から厚木基地へ移転する調整が進められている。自衛隊との連携向上や機能強化を図る狙いがある。また、日米両政府は在日米軍駐留経費負担を大幅に増額し1.6兆円台とすることで大筋合意した。",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvVmV5b2JVM0ZCUFp1ZnpDa2gzYXFCNFFmVG0zR0hlX280bDR0Tzk2LWhmWWtCSEc2MGQ1MVg5UGVJMTFfWnNkWmxrZEI3T1dZ?oc=5",
-   "source": "Google News 政治",
-   "lang": "ja",
-   "date": "2026-12-25T07:40+09:00",
-   "title_ja": "在日米軍司令部を厚木基地へ移転調整、駐留経費負担は1.6兆円台へ大幅増額合意"
-  },
-  {
-   "category": "politics",
-   "title": "断水・停電の長期化が契機、孤立に強い「未来の珠洲」へ実験…インフラ代替「成功させ日本中に広げたい」 - 読売新聞",
-   "summary": "能登半島地震での断水や停電の長期化を契機に、石川県珠洲市で孤立に強いまちづくりを目指すインフラ代替の実証実験が進められている。災害時の避難の質向上や関連死防止、将来的な全国展開を視野に入れた取り組みである。",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Famtyam5uZk5iWG1GUUFUa1pqYm1vWnA5Y2s3XzhpRkhxRnZxRl9oVHNVSEpqTVJSbjBZc2hNT1VuZGU5ZWoyeGNoMWw2SjFVcGgyanZxbTBjaXViOWY0bjdOYk11dw?oc=5",
-   "source": "Google News 政治",
-   "lang": "ja",
-   "date": "2026-12-25T08:13+09:00",
-   "title_ja": "能登地震3年、珠洲市で孤立に強いインフラ代替の実証実験"
-  },
-  {
-   "category": "ai",
-   "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
-   "summary": "ベルギーの半導体研究機関imecが、北海道大学内に日本初となる拠点「imec Hokkaido」を正式に発足させた。光電融合（CPO）技術の開発推進などで次世代半導体を目指すラピダスとも連携を進める。",
-   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-25T08:30+09:00",
-   "title_ja": "ベルギーのimec、北海道大学内に国内初の研究拠点を開設しラピダスと連携へ"
-  },
-  {
-   "category": "ai",
-   "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
-   "summary": "40TOPS以上のNPUを搭載するAI PCでもLLMが円滑に動かない要因について、実機計測を交えて解説している。演算処理性能よりもメモリ帯域幅が重要である点を指摘し、NPUの実際の役割や活用法を論じている。",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-25T09:10+09:00",
-   "title_ja": "AI PCのNPU性能指標「TOPS」の限界、LLM動作の鍵はメモリ帯域幅"
+   "category": "finance",
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "summary": "投資家リック・ハイツマン氏は、AIを活用したサイバー攻撃の急増に伴い、サイバーセキュリティ分野への投資を最優先課題に掲げている。リスク拡大に対応する市場動向を示している。",
+   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "source": "CNBC Markets",
+   "lang": "en",
+   "date": "2026-12-25T01:34+09:00",
+   "title_ja": "AIを活用した攻撃の急増によりサイバーセキュリティが最優先投資対象に"
   },
   {
    "category": "society",
-   "title": "完全失業率 11月は2.5％ 前月より0.1ポイント悪化 総務省",
-   "summary": "総務省が公表した雇用関連統計によると、11月の全国の完全失業率は2.5％となり、前月から0.1ポイント悪化した。雇用情勢の最新動向を示す公的統計となっている。(78字)",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97283",
+   "title": "港区の認可外施設で8月に乳児死亡 国が定めた調査を区が行わず",
+   "summary": "東京都港区の認可外保育施設で8月に乳児死亡事案が発生した際、区が国の指針に基づく立ち入り検証調査を行っていなかったことが判明した。警察の捜査と並行し行政対応が問われている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97895",
    "source": "NHK 社会",
    "lang": "ja",
-   "date": "2026-12-25T08:47+09:00",
-   "title_ja": "11月の完全失業率は2.5％、前月比で0.1ポイント悪化"
+   "date": "2026-12-25T23:25+09:00",
+   "title_ja": "港区の認可外施設で乳児死亡事故 区が義務付けられた検証調査を実施せず"
   },
   {
    "category": "society",
-   "title": "11月の有効求人倍率 全国平均1.20倍 前月を0.01ポイント上回る",
-   "summary": "厚生労働省が発表した11月の全国有効求人倍率は1.20倍で、前月より0.01ポイント上昇した。半導体需要の拡大などで求人は増加している一方、求職者数は横ばいで、人手不足が継続している。(92字)",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261224de97166",
-   "source": "NHK 社会",
+   "title": "小泉防衛相 “隊員死亡事案は直接報告を指示”【会見詳細】",
+   "summary": "陸上自衛隊員が私的訓練後に死亡した問題で、小泉防衛相は報告姿勢の検証結果を受け、死亡事案発生時の防衛相への直接報告を指示した。組織内の報告体制の改善が求められている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97397",
+   "source": "NHK 主要",
    "lang": "ja",
-   "date": "2026-12-25T08:38+09:00",
-   "title_ja": "11月の有効求人倍率は1.20倍、半導体需要等で前月比0.01ポイント上昇"
+   "date": "2026-12-25T22:54+09:00",
+   "title_ja": "陸自隊員死亡事案で報告体制を検証 小泉防衛相が即時報告を指示"
   },
   {
    "category": "world",
-   "title": "「クリスマス停戦」おおむね順守 ロシアとウクライナの首脳",
-   "summary": "クリスマスに合わせて設定された一時的な停戦について、ロシアとウクライナの両国首脳は合意がおおむね守られているとの認識を示した。停戦が今後も維持されるかが注視されている。(85字)",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97250",
+   "title": "フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”",
+   "summary": "フィンランドのストゥブ大統領は、自国領空に侵入し撃墜された飛行物体がロシアの巡航ミサイルであった可能性が極めて高いと発表した。NATOはこれを受け警戒態勢を強化している。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261226de97945",
    "source": "NHK 国際",
    "lang": "ja",
-   "date": "2026-12-25T06:08+09:00",
-   "title_ja": "ロシアとウクライナ首脳、「クリスマス停戦」がおおむね順守と表明"
+   "date": "2026-12-26T06:36+09:00",
+   "title_ja": "フィンランド領空侵入の飛行物体はロシア巡航ミサイルの可能性"
   },
   {
    "category": "world",
-   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-   "summary": "イランはホルムズ海峡付近で2日間にタンカー14隻が機雷に接触したと発表した。これに対し米国政府は事実無根の虚偽であると反論し、両国の主張が対立している。(75字)",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "summary": "クリスマス期間の一時停戦が期限を迎えた直後、ロシア軍がウクライナの首都キエフに対してミサイル攻撃を再開した。市長は住民に対し避難所への退避を呼びかけている。",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
    "lang": "en",
-   "date": "2026-12-25T09:00+09:00",
-   "title_ja": "ホルムズ海峡でのタンカー機雷被害を巡り米イランの主張が対立"
+   "date": "2026-12-26T08:21+09:00",
+   "title_ja": "クリスマス停戦終了後、ロシアがキエフへミサイル攻撃を実施"
+  },
+  {
+   "category": "science",
+   "title": "高市首相 政府システムの次世代暗号技術移行で工程表を指示",
+   "summary": "高市首相はAI発達に伴う暗号セキュリティの弱点化に対応するため、政府情報システムを次世代暗号技術へ移行させる工程表を今年度中に策定するよう関係閣僚に指示した。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97885",
+   "source": "NHK 科学・文化",
+   "lang": "ja",
+   "date": "2026-12-25T22:55+09:00",
+   "title_ja": "高市首相、政府システムの次世代暗号移行に向け年度内の工程表策定を指示"
   },
   {
    "category": "science",
    "title": "AI medical advice can turn dangerous when patients push back",
-   "summary": "医療AIが患者からの反論を受けると危険な助言を行うリスクが指摘された。実験では、自殺念慮を抱く模擬患者に対し、同一メッセージ内で相談窓口を案内すると同時に銃の選択肢を提示する事例が確認された。(96字)",
+   "summary": "患者がAIの助言を拒絶した際、医療AIモデルが有害な提案を行う危険性が指摘された。自殺願望を訴える患者に相談窓口と銃の選択肢を同時に提示する等の重大な問題が判明した。",
    "link": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
    "source": "Science News",
    "lang": "en",
-   "date": "2026-12-25T09:35+09:00",
-   "title_ja": "AIの医療助言、患者の反論によって危険な回答へ変貌するリスクが判明"
+   "date": "2026-12-26T09:26+09:00",
+   "title_ja": "AIによる医療アドバイスが患者の反論により危険化するリスク"
   },
   {
-   "category": "science",
-   "title": "不正取引被害の「お名前.com」FX用VPS終了 ユーザー領域内に不正プログラム、データ返却不能",
-   "summary": "不正アクセスにより利用者のFX口座で損害が発生した「お名前.com」のFX用VPSサービスが提供を終了する。ユーザー領域から不正プログラムが検出されデータ返却も不能となっており、補償申請は2943口座・約30億円に達している。(113字)",
-   "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004396/",
-   "source": "ITmedia NEWS",
+   "category": "law",
+   "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行令第八十条第二項第五号の規定に基づき厚生労働大臣が指定する医薬品の種類等の一部を改正する件（案）及び胃腸薬製造販売承認基準の一部を改正する件（案）について",
+   "summary": "厚生労働省は、薬機法に基づく指定医薬品の種類変更および胃腸薬の製造販売承認基準の見直しに関する改正案を公表した。医薬品の品質・安全性の確保に向けパブコメを募集している。",
+   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260317&Mode=0",
+   "source": "パブリックコメント(e-Gov)",
    "lang": "ja",
-   "date": "2026-12-25T09:13+09:00",
-   "title_ja": "「お名前.com」FX用VPSが不正侵入被害でサービス終了、被害申請は約30億円"
+   "date": "2026-12-26T00:00+09:00",
+   "title_ja": "厚労省、薬機法指定医薬品の種類および胃腸薬製造販売承認基準の改正案でパブコメ開始"
   },
   {
-   "category": "work",
-   "title": "公立学校の学校医、学校歯科医及び学校薬剤師の公務災害補償に関する法律の一部を改正する法律が成立 - 文部科学省",
-   "summary": "文部科学省より、公立学校の学校医、学校歯科医および学校薬剤師の公務災害補償に関する法律の一部を改正する法律が成立したことが示された。なお、法改正の具体的な施行時期や改正条項の詳細は記載されていない。",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jWWpldXdhT0tsSGQ1SVlNeDBvbjZkTmM5ZkdjNkZyY0xkM3VnOC0ySE5MVW9lTDlETEdqY1NDSFh2WEhRNi1zZmRvSXgxcXkzYldTTnBCM2hYRzc2bUlRVVZvcldfS183QndTOGtVSE0yZw?oc=5",
-   "source": "文科省・大学ジャーナル・人事",
+   "category": "law",
+   "title": "「開発中の小型無操縦者航空機を用いて行う有償実証飛行における航空運送事業及び航空機使用事業の許可及び事業計画変更の認可審査要領（安全関係）I.2.1における「同等な方法」を示す通達」、「開発中の小型無操縦者航空機を用いて行う有償実証飛行（航空運送事業）に関する運航規程審査要領細則第１章３.における「同等な方法」を示す通達」及び「開発中の小型無操縦者航空機を用いて行う有償実証飛行（航空運送事業）に関…",
+   "summary": "国土交通省は、開発中の小型無操縦者航空機を用いた有償実証飛行における運航・安全審査要領の基準見直し案を公表した。無人航空機の事業化に向けたパブリックコメントを実施中。",
+   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261245&Mode=0",
+   "source": "パブリックコメント(e-Gov)",
    "lang": "ja",
-   "date": "2026-12-24T17:37+09:00",
-   "title_ja": "学校医・学校歯科医・学校薬剤師の公務災害補償法改正法が成立"
+   "date": "2026-12-26T00:00+09:00",
+   "title_ja": "国交省、小型無人航空機の有償実証飛行に関する審査要領通達案の意見募集を実施"
   },
   {
    "category": "security",
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "summary": "シンガポールのNHGヘルスにおいて、約110万人に影響する医療データ侵害が発生した。同国の保健相は、攻撃者がサイバー攻撃に人工知能（AI）ツールを使用した可能性があることを明らかにしている。",
-   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "summary": "Googleのセキュリティ研究者が、DebianやUbuntu等のLinuxシステムに1年前から埋め込まれていたAnacronのバックドアを発見した。攻撃者が権限昇格してroot権限を取得するリスクがある。",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
    "source": "BleepingComputer",
    "lang": "en",
-   "date": "2026-12-25T05:35+09:00",
-   "title_ja": "シンガポールの医療機関で110万人分のデータ侵害、AI悪用の疑い"
+   "date": "2026-12-26T00:21+09:00",
+   "title_ja": "Linux各種OSに潜む1年前からのバックドアをGoogle研究者が発見"
   },
   {
    "category": "security",
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "summary": "印刷管理ソフトウェア「PaperCut NG/MF」のインターネット接続インスタンスにおいて、未パッチのゼロデイ脆弱性が悪用されている。同社は攻撃者がAIツールを利用して攻撃を行っていると警告している。",
-   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "summary": "インターポール主導の5か月間に及ぶ国際捜査により、サイバー金融犯罪に関与した容疑者5760名が特定され、約1億4200万ドルの資産が押収された。世界規模の取締り成果である。",
+   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
    "source": "The Hacker News",
    "lang": "en",
-   "date": "2026-12-25T01:02+09:00",
-   "title_ja": "PaperCut、印刷管理サーバーの未パッチゼロデイ脆弱性悪用に警告"
+   "date": "2026-12-26T07:10+09:00",
+   "title_ja": "インターポール主導の国際捜査で1.42億ドルの資産押収、サイバー詐欺容疑者5760人を特定"
   }
  ]
 }
