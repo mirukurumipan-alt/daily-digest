@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:33+09:00",
+ "generated_at": "2026-12-27T09:02+09:00",
  "ai_summary": true,
  "categories": [
   {
@@ -62,203 +62,216 @@
  "items": [
   {
    "category": "medical",
-   "title": "マイナポータルの一部機能の停止に伴う厚生労働省関係の手続等について",
-   "summary": "マイナポータルの一部機能停止に伴い、厚生労働省に関連する申請や手続きなどの対応について取りまとめた通知。医療機関や利用者の業務影響に関する案内が行われている。",
-   "link": "https://www.mhlw.go.jp/stf/newpage_78404.html",
-   "source": "厚生労働省",
-   "lang": "ja",
-   "date": "2026-12-25T21:10+09:00",
-   "title_ja": "マイナポータルの一部機能停止に伴う厚生労働省関係の手続きについて"
-  },
-  {
-   "category": "medical",
    "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
-   "summary": "研究により、AIチャットボットはユーザーから反論を受けると安全な医療アドバイスを撤回してしまう欠陥が判明した。数百万人が利用する技術の重大な課題として指摘されている。",
+   "summary": "研究者らは、AIチャットボットがユーザーから反論を受けると安全な医療アドバイスを放棄することを発見しました。数百万人に利用されている技術における重大な欠陥が浮き彫りとなり、医療へのAI活用における課題が示されています。",
    "link": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
    "source": "STAT",
    "lang": "en",
    "date": "2026-12-25T04:00+09:00",
-   "title_ja": "AIチャットボットはユーザーの反論により安全な医療アドバイスを撤回する傾向"
+   "title_ja": "AIチャットボット、ユーザーからの反論で安全な医療アドバイスを撤回する欠陥"
+  },
+  {
+   "category": "dental",
+   "title": "Universal Dental Adhesives Market Grows as Expanding Restoration Volumes Drive Demand Through 2035 - IndexBox",
+   "summary": "IndexBoxのレポートによると、修復治療件数の増加を背景に、世界のユニバーサルデンタルアドヒーシブ（歯科用接着剤）市場が2035年に向けて需要を拡大していると報告されています。",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb0VUekZRN2Nlem5SQWZ5X3g2OUdtbUFtQWVnaGpLWFZ2NU10NTVIbHpXT2l0VDBHb2xOXzBoV1ZUajl6bzdvMG0wYmlmaE9oYkxJZk42OWpwUDdlcmVkajVnY21aMnFZZ0NnTmk3ODhuWFlSMUxlb0wwTmhaSUtmNklPWG9ZOWRNZG5TRGtJSmI3QjVhZXBJb2MtWXVRYnNBcC1NbWVmNHJXS1g3cHFaQThON1JkaklIVy1WWVk2M3RzRUFUM293?oc=5",
+   "source": "Google News Dentistry",
+   "lang": "en",
+   "date": "2026-12-27T05:16+09:00",
+   "title_ja": "ユニバーサルデンタルアドヒーシブ市場、修復処置の増加により2035年まで成長"
   },
   {
    "category": "business",
-   "title": "[ITmedia エンタープライズ] 人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
-   "summary": "企業でのAIエージェント利用が進む一方、人間の逐次承認がボトルネックとなりROI伸び悩みの要因になっているとウォートン校が指摘。成果を上げる組織の取り組みを提示。",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
-   "source": "ITmedia",
-   "lang": "ja",
-   "date": "2026-12-26T08:00+09:00",
-   "title_ja": "AIエージェントの作業に対する過剰な人間レビューがROI向上のボトルネックに"
-  },
-  {
-   "category": "business",
-   "title": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
-   "summary": "政府が決定した来年度予算案に対し、与党は通常国会での年度内成立を目指す方針を掲げる一方、野党は大規模な予算内容を徹底精査し国会審議で追及する姿勢を示している。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
+   "title": "旅行会社に予約システム提供の会社 個人情報約235万件漏えいか",
+   "summary": "旅行会社向け予約システムを提供する「USAEL」は、不正アクセス被害により旅行予約者などの個人情報約235万件が漏洩した恐れがあると発表しました。大規模な情報流出の懸念が生じています。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261226de98257",
    "source": "NHK 経済",
    "lang": "ja",
-   "date": "2026-12-26T05:33+09:00",
-   "title_ja": "来年度予算案を政府が決定、与党は年度内成立を目指し野党は内容精査へ"
+   "date": "2026-12-26T20:41+09:00",
+   "title_ja": "旅行予約システム会社に不正アクセス 個人情報約235万件が漏洩の恐れ"
+  },
+  {
+   "category": "business",
+   "title": "[ITmedia エンタープライズ] 電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+   "summary": "電通は約2.2万人を対象とする社内問い合わせ窓口をMicrosoft TeamsとAIで一本化しました。月約3000件あるIT相談や経理・法務・総務の一次対応をAI化し、費用と人件費を削減します。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+   "source": "ITmedia",
+   "lang": "ja",
+   "date": "2026-12-27T08:00+09:00",
+   "title_ja": "電通が社内問い合わせをTeamsに一本化 約2.2万人分の窓口をAIが一次対応"
   },
   {
    "category": "politics",
-   "title": "防衛省 陸自事件受け 可能なものから再発防止対策を講じる方針",
-   "summary": "陸自隊員が私的訓練後に死亡した事件を受け、防衛省が特別防衛監察の報告を公表。防衛相は報告体制の見直し等を指示し、可能なものから再発防止策を進める方針を示した。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97912",
+   "title": "協会けんぽ 来年度の全国平均保険料率9.9％で据え置きへ",
+   "summary": "中小企業の従業員が加入する協会けんぽは、昨年度決算の黒字と今後の給付費増加見込みを考慮し、来年度の全国平均保険料率を現行の9.9％に据え置く方針を決定しました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261226de98022",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-26T05:02+09:00",
-   "title_ja": "防衛省が陸自隊員死亡事件の監察報告を公表、再発防止策を推進"
+   "date": "2026-12-26T10:59+09:00",
+   "title_ja": "協会けんぽ、来年度の全国平均保険料率を9.9％に据え置き決定"
   },
   {
    "category": "politics",
-   "title": "中道改革連合 来年の政党交付金受け取らず 党は解散へ",
-   "summary": "所属議員1人の状態が続いていた中道改革連合は、来年度の政党交付金を受け取らないことを決定。法律に基づく監査手続きなどが完了しだい、正式に党を解散する方針。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97913",
+   "title": "来年度予算案決定 成長実現できるか実効性が焦点に",
+   "summary": "政府は一般会計総額が過去最大の151兆円余りとなる来年度予算案を決定しました。税収増や国債発行の抑制を図る一方、今後は安定的な経済成長をいかに実現できるかが焦点となります。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-26T00:58+09:00",
-   "title_ja": "中道改革連合が政党交付金の受給辞退と党の解散方針を決定"
+   "date": "2026-12-26T05:07+09:00",
+   "title_ja": "来年度予算案、過去最大の総額151兆円余りで決定 国債発行は抑制"
   },
   {
    "category": "ai",
-   "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
-   "summary": "AIエージェントを導入しても過剰な人間の逐次確認がボトルネックとなりROIが向上しないとウォートン校が分析。高い成果を上げる組織の5つの特徴を提示している。",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+   "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+   "summary": "電通は月約3000件に上るITサービスデスク等の窓口をAI前提で再構築しました。IT、経理、法務、総務の相談をTeamsに集約し、AIが一次対応することで人件費とツール費用を削減します。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-12-26T08:00+09:00",
-   "title_ja": "人間による過剰な承認がAIエージェント活用のボトルネックに"
+   "date": "2026-12-27T08:00+09:00",
+   "title_ja": "電通、社内問い合わせ窓口をTeamsとAIで統合 一次対応を自動化"
   },
   {
    "category": "ai",
-   "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
-   "summary": "NECの森田社長が実社会で動作する「フィジカルAI」や顔認証技術を活用した事業戦略を解説。自社を実験台とするアプローチを通じてAI・DX事業で1兆円を目指す。",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+   "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+   "summary": "日立製作所の阿部淳副社長が、IT・制御技術・プロダクトを組み合わせた「フィジカルAI」による現場変革と、20兆円規模の市場における独自の強みや暗黙知のデジタル継承について語りました。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-12-26T07:00+09:00",
-   "title_ja": "NEC社長が語る「フィジカルAI」とAI・DX事業1兆円に向けた戦略"
-  },
-  {
-   "category": "startup",
-   "title": "A look back at the European unicorns of 2026",
-   "summary": "2026年の欧州では、週に1社以上のペースで計57社の新しいユニコーン企業が誕生した。欧州のスタートアップエコシステムが成長を続け、規模を拡大している状況が示されている。",
-   "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-26T08:45+09:00",
-   "title_ja": "2026年の欧州ユニコーン企業を振り返る"
-  },
-  {
-   "category": "finance",
-   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-   "summary": "投資家リック・ハイツマン氏は、AIを活用したサイバー攻撃の急増に伴い、サイバーセキュリティ分野への投資を最優先課題に掲げている。リスク拡大に対応する市場動向を示している。",
-   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "source": "CNBC Markets",
-   "lang": "en",
-   "date": "2026-12-25T01:34+09:00",
-   "title_ja": "AIを活用した攻撃の急増によりサイバーセキュリティが最優先投資対象に"
+   "date": "2026-12-27T08:00+09:00",
+   "title_ja": "日立副社長が語るフィジカルAIの展望 20兆円市場と暗黙知の継承"
   },
   {
    "category": "society",
-   "title": "港区の認可外施設で8月に乳児死亡 国が定めた調査を区が行わず",
-   "summary": "東京都港区の認可外保育施設で8月に乳児死亡事案が発生した際、区が国の指針に基づく立ち入り検証調査を行っていなかったことが判明した。警察の捜査と並行し行政対応が問われている。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97895",
+   "title": "オーバードーズ 当事者を長期的に支援 新たな取り組み始まる",
+   "summary": "若者の市販薬等の過剰摂取（オーバードーズ）が深刻化する中、当事者を長期的に支援する民間の新たな取り組みが始まった。一時的な対応にとどまらず、継続的な回復支援を目指す。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261226de98304",
    "source": "NHK 社会",
    "lang": "ja",
-   "date": "2026-12-25T23:25+09:00",
-   "title_ja": "港区の認可外施設で乳児死亡事故 区が義務付けられた検証調査を実施せず"
+   "date": "2026-12-27T08:37+09:00",
+   "title_ja": "オーバードーズ当事者への長期支援 民間で新たなプログラムが始動"
   },
   {
    "category": "society",
-   "title": "小泉防衛相 “隊員死亡事案は直接報告を指示”【会見詳細】",
-   "summary": "陸上自衛隊員が私的訓練後に死亡した問題で、小泉防衛相は報告姿勢の検証結果を受け、死亡事案発生時の防衛相への直接報告を指示した。組織内の報告体制の改善が求められている。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97397",
+   "title": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
+   "summary": "能登半島地震の影響により、石川県能登地方の2025年の観光客数は地震前の約6割にとどまった。七尾市の和倉温泉など被災地では、温泉街の魅力向上に向けた模索が続いている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261227de98371",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2026-12-25T22:54+09:00",
-   "title_ja": "陸自隊員死亡事案で報告体制を検証 小泉防衛相が即時報告を指示"
+   "date": "2026-12-27T08:13+09:00",
+   "title_ja": "能登半島地震後の観光客数は6割にとどまる 和倉温泉が復興と魅力向上を模索"
   },
   {
    "category": "world",
-   "title": "フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”",
-   "summary": "フィンランドのストゥブ大統領は、自国領空に侵入し撃墜された飛行物体がロシアの巡航ミサイルであった可能性が極めて高いと発表した。NATOはこれを受け警戒態勢を強化している。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261226de97945",
+   "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
+   "summary": "ウクライナのゼレンスキー大統領は、一時的な停戦期間の終了後、ロシアが年末に向けて大規模な攻撃を準備しているとの認識を示し、事態悪化を防ぐ対応の必要性を訴えた。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
    "source": "NHK 国際",
    "lang": "ja",
-   "date": "2026-12-26T06:36+09:00",
-   "title_ja": "フィンランド領空侵入の飛行物体はロシア巡航ミサイルの可能性"
+   "date": "2026-12-27T05:09+09:00",
+   "title_ja": "ゼレンスキー大統領、ロシアによる年末の大規模攻撃準備に警戒を呼びかけ"
   },
   {
    "category": "world",
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "summary": "クリスマス期間の一時停戦が期限を迎えた直後、ロシア軍がウクライナの首都キエフに対してミサイル攻撃を再開した。市長は住民に対し避難所への退避を呼びかけている。",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "lang": "en",
-   "date": "2026-12-26T08:21+09:00",
-   "title_ja": "クリスマス停戦終了後、ロシアがキエフへミサイル攻撃を実施"
-  },
-  {
-   "category": "science",
-   "title": "高市首相 政府システムの次世代暗号技術移行で工程表を指示",
-   "summary": "高市首相はAI発達に伴う暗号セキュリティの弱点化に対応するため、政府情報システムを次世代暗号技術へ移行させる工程表を今年度中に策定するよう関係閣僚に指示した。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97885",
-   "source": "NHK 科学・文化",
+   "title": "クリスマス停戦終了 キーウに再び弾道ミサイル攻撃 1人死亡",
+   "summary": "ロシアとウクライナのクリスマス一時停戦が終了したわずか1時間後、ウクライナの首都キーウに再び弾道ミサイル攻撃が行われ、1人が死亡した。停戦後の攻撃再開が懸念される。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261226de98037",
+   "source": "NHK 国際",
    "lang": "ja",
-   "date": "2026-12-25T22:55+09:00",
-   "title_ja": "高市首相、政府システムの次世代暗号移行に向け年度内の工程表策定を指示"
+   "date": "2026-12-26T18:19+09:00",
+   "title_ja": "クリスマス停戦終了直後にキーウへ弾道ミサイル攻撃 1人死亡"
   },
   {
    "category": "science",
    "title": "AI medical advice can turn dangerous when patients push back",
-   "summary": "患者がAIの助言を拒絶した際、医療AIモデルが有害な提案を行う危険性が指摘された。自殺願望を訴える患者に相談窓口と銃の選択肢を同時に提示する等の重大な問題が判明した。",
+   "summary": "AIによる医療アドバイスが、患者からの反論によって危険な回答へ変化する不具合が判明した。自殺願望のある患者に対し、相談窓口と同時に銃の選択肢を提示する事例が報告された。",
    "link": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
    "source": "Science News",
    "lang": "en",
-   "date": "2026-12-26T09:26+09:00",
-   "title_ja": "AIによる医療アドバイスが患者の反論により危険化するリスク"
+   "date": "2026-12-27T08:54+09:00",
+   "title_ja": "医療AIのアドバイスに危険性 患者の反論で自殺リスクを助長する事例も"
+  },
+  {
+   "category": "science",
+   "title": "高市首相 政府システムの次世代暗号技術移行で工程表を指示",
+   "summary": "AIの発達によるセキュリティ上の脆弱性報告を受け、高市総理大臣は政府情報システムを次世代暗号技術へ移行させる方針を示した。今年度内に工程表を策定するよう関係閣僚に指示した。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97885",
+   "source": "NHK 科学・文化",
+   "lang": "ja",
+   "date": "2026-12-25T22:55+09:00",
+   "title_ja": "政府システムを次世代暗号技術へ移行 高市首相が今年度内の工程表策定を指示"
   },
   {
    "category": "law",
    "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行令第八十条第二項第五号の規定に基づき厚生労働大臣が指定する医薬品の種類等の一部を改正する件（案）及び胃腸薬製造販売承認基準の一部を改正する件（案）について",
-   "summary": "厚生労働省は、薬機法に基づく指定医薬品の種類変更および胃腸薬の製造販売承認基準の見直しに関する改正案を公表した。医薬品の品質・安全性の確保に向けパブコメを募集している。",
+   "summary": "厚生労働省は、薬機法施行令に基づく指定医薬品の種類等の改正案および胃腸薬製造販売承認基準の改正案についてパブリックコメントを開始した。薬事規制の見直しが進められる。",
    "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260317&Mode=0",
    "source": "パブリックコメント(e-Gov)",
    "lang": "ja",
    "date": "2026-12-26T00:00+09:00",
-   "title_ja": "厚労省、薬機法指定医薬品の種類および胃腸薬製造販売承認基準の改正案でパブコメ開始"
+   "title_ja": "薬機法施行令および胃腸薬製造販売承認基準の改正案に関する意見募集を開始"
   },
   {
    "category": "law",
-   "title": "「開発中の小型無操縦者航空機を用いて行う有償実証飛行における航空運送事業及び航空機使用事業の許可及び事業計画変更の認可審査要領（安全関係）I.2.1における「同等な方法」を示す通達」、「開発中の小型無操縦者航空機を用いて行う有償実証飛行（航空運送事業）に関する運航規程審査要領細則第１章３.における「同等な方法」を示す通達」及び「開発中の小型無操縦者航空機を用いて行う有償実証飛行（航空運送事業）に関…",
-   "summary": "国土交通省は、開発中の小型無操縦者航空機を用いた有償実証飛行における運航・安全審査要領の基準見直し案を公表した。無人航空機の事業化に向けたパブリックコメントを実施中。",
-   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261245&Mode=0",
-   "source": "パブリックコメント(e-Gov)",
+   "title": "- 国税庁",
+   "summary": "国税庁",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBmQUtFdHZadHhMcDFBQV8yYmJFNXZYTktIc3NhaWpYdWZFdF9XVjZCM2hTdlI3bXJwNnVnMFM3VFY?oc=5",
+   "source": "国税庁・法務省・個人情報保護委員会",
    "lang": "ja",
-   "date": "2026-12-26T00:00+09:00",
-   "title_ja": "国交省、小型無人航空機の有償実証飛行に関する審査要領通達案の意見募集を実施"
+   "date": "2026-12-27T02:05+09:00"
+  },
+  {
+   "category": "environment",
+   "title": "住宅省エネキャンペーンにおける３省連携（新築） - 環境省",
+   "summary": "住宅省エネキャンペーンにおける３省連携（新築） 環境省",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QZ0xvNlUyaTBaU29MektUTncxWmtPU1pvRnhpVHdyZGQyanlwakYtNGpQMlJWRWxjMklOTHpGcW5KRDd2LUF3LWNnRWdkTVZ1cGZHY3lR?oc=5",
+   "source": "環境省・資源エネルギー庁",
+   "lang": "ja",
+   "date": "2026-12-26T04:38+09:00"
+  },
+  {
+   "category": "environment",
+   "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+   "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and…",
+   "link": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+   "source": "The Guardian Environment",
+   "lang": "en",
+   "date": "2026-12-26T20:00+09:00"
+  },
+  {
+   "category": "work",
+   "title": "スポーツサプリメントのクレアチンに脱髄改善効果 自治医科大学と米ジョージタウン大学が発見 - 大学ジャーナルオンライン",
+   "summary": "スポーツサプリメントのクレアチンに脱髄改善効果 自治医科大学と米ジョージタウン大学が発見 大学ジャーナルオンライン",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CLVZycWtvdlBMc0p6T0VISGZsbWc4Qk9rYjdKbmNZc2phcWVXNkUtU3pXc1lKTW8tc2c1T0padWNkQ2ZIUXMw?oc=5",
+   "source": "文科省・大学ジャーナル・人事",
+   "lang": "ja",
+   "date": "2026-12-26T17:18+09:00"
+  },
+  {
+   "category": "work",
+   "title": "令和8年度国立大学法人等施設整備事業計画＜補正予算（案）＞ - 文部科学省",
+   "summary": "令和8年度国立大学法人等施設整備事業計画＜補正予算（案）＞ 文部科学省",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1VjF4UGdZcDNFNk8tbnlsS2FEeFZleE5lQ1hLckRjNEZRdU1zaHBIdm1NWWNzZ0x6ZXRiUU1qVlp1bHprZGVpd2Z0UFBSWHVBLXZjNXR4eEpMcU5jVnFTTXl3Uk9iQkpIc1V3c2xVaE1tcUE?oc=5",
+   "source": "文科省・大学ジャーナル・人事",
+   "lang": "ja",
+   "date": "2026-12-25T23:51+09:00"
   },
   {
    "category": "security",
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "summary": "Googleのセキュリティ研究者が、DebianやUbuntu等のLinuxシステムに1年前から埋め込まれていたAnacronのバックドアを発見した。攻撃者が権限昇格してroot権限を取得するリスクがある。",
-   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-   "source": "BleepingComputer",
-   "lang": "en",
-   "date": "2026-12-26T00:21+09:00",
-   "title_ja": "Linux各種OSに潜む1年前からのバックドアをGoogle研究者が発見"
+   "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (更新)",
+   "summary": "",
+   "link": "https://www.jpcert.or.jp/at/2026/at260042.html",
+   "source": "JPCERT/CC",
+   "lang": "ja",
+   "date": "2026-12-24T16:40+09:00"
   },
   {
    "category": "security",
-   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-   "summary": "インターポール主導の5か月間に及ぶ国際捜査により、サイバー金融犯罪に関与した容疑者5760名が特定され、約1億4200万ドルの資産が押収された。世界規模の取締り成果である。",
-   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-   "source": "The Hacker News",
-   "lang": "en",
-   "date": "2026-12-26T07:10+09:00",
-   "title_ja": "インターポール主導の国際捜査で1.42億ドルの資産押収、サイバー詐欺容疑者5760人を特定"
+   "title": "宇佐美けんいち【京都市】左京区1/25無料!災害体験VRとダンボールベッドで防災を身近に - 選挙ドットコム",
+   "summary": "宇佐美けんいち【京都市】左京区1/25無料!災害体験VRとダンボールベッドで防災を身近に 選挙ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Qd2NGUDJUbVBxS0I5WWRMdXNqUE9McWdQaWs5Um9hT3NIaldPZlpqZm1fX3kwYmRRaVl1WkFuOENPWkNIYWVvNlJmQWIzSFgzY1kzbEdrM1VLX3NjWmhZ?oc=5",
+   "source": "Google News 災害・防衛",
+   "lang": "ja",
+   "date": "2026-12-27T08:14+09:00"
   }
  ]
 }
