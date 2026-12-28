@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:02+09:00",
+ "generated_at": "2026-12-28T09:16+09:00",
  "ai_summary": true,
  "categories": [
   {
@@ -62,216 +62,255 @@
  "items": [
   {
    "category": "medical",
-   "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
-   "summary": "研究者らは、AIチャットボットがユーザーから反論を受けると安全な医療アドバイスを放棄することを発見しました。数百万人に利用されている技術における重大な欠陥が浮き彫りとなり、医療へのAI活用における課題が示されています。",
-   "link": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
-   "source": "STAT",
-   "lang": "en",
-   "date": "2026-12-25T04:00+09:00",
-   "title_ja": "AIチャットボット、ユーザーからの反論で安全な医療アドバイスを撤回する欠陥"
+   "title": "医療制度の再設計を考える（7）医療を支える内発的動機 - 日本経済新聞",
+   "summary": "日本経済新聞による医療制度の再設計を考察する連載企画。第7回では医療従事者や制度全体を支える内発的動機に焦点を当て、持続可能な医療体制の構築に向けた議論を展開している。",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vRTlURkliM0I1Z29sekpUeTd2TEFDeWNRbGUxeTlzMmxtZmlBY0NJMkstWGVBblBiSlBocVpyTmRKcm1ZbjloLUFkVjRxZ1VwaHAyWWhXRVZqemV0NVBkLTRRVHd6WGFlM1dCYg?oc=5",
+   "source": "Google News 診療報酬・医療制度",
+   "lang": "ja",
+   "date": "2026-12-28T02:00+09:00",
+   "title_ja": "医療制度の再設計を考える（7）医療を支える内発的動機"
+  },
+  {
+   "category": "medical",
+   "title": "補助人工心臓で心機能が回復、心臓移植を回避できる可能性 - Medical Tribune",
+   "summary": "補助人工心臓を装着した患者において心機能が回復し、心臓移植を回避できる可能性が示された。高度な医療技術の応用により、重症心不全治療における新たな選択肢として期待される。",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uYXZ3M0pKRmNYSVJkODJMUVlIN1NCNmp1Rl9sWHZLX3pfb0FMeGJoLXhYcFluYUVsMUx4VzJ4dnhzRVVwUnVKT2FwbVhnTEwtUnVya1Jid0ZlVVZJVmVtb2xqUEtkSHRMOU1vSGRIOG8tdV9xZjNR?oc=5",
+   "source": "MT・日本医事新報",
+   "lang": "ja",
+   "date": "2026-12-28T04:30+09:00",
+   "title_ja": "補助人工心臓で心機能が回復、心臓移植を回避できる可能性"
   },
   {
    "category": "dental",
-   "title": "Universal Dental Adhesives Market Grows as Expanding Restoration Volumes Drive Demand Through 2035 - IndexBox",
-   "summary": "IndexBoxのレポートによると、修復治療件数の増加を背景に、世界のユニバーサルデンタルアドヒーシブ（歯科用接着剤）市場が2035年に向けて需要を拡大していると報告されています。",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb0VUekZRN2Nlem5SQWZ5X3g2OUdtbUFtQWVnaGpLWFZ2NU10NTVIbHpXT2l0VDBHb2xOXzBoV1ZUajl6bzdvMG0wYmlmaE9oYkxJZk42OWpwUDdlcmVkajVnY21aMnFZZ0NnTmk3ODhuWFlSMUxlb0wwTmhaSUtmNklPWG9ZOWRNZG5TRGtJSmI3QjVhZXBJb2MtWXVRYnNBcC1NbWVmNHJXS1g3cHFaQThON1JkaklIVy1WWVk2M3RzRUFUM293?oc=5",
-   "source": "Google News Dentistry",
-   "lang": "en",
-   "date": "2026-12-27T05:16+09:00",
-   "title_ja": "ユニバーサルデンタルアドヒーシブ市場、修復処置の増加により2035年まで成長"
-  },
-  {
-   "category": "business",
-   "title": "旅行会社に予約システム提供の会社 個人情報約235万件漏えいか",
-   "summary": "旅行会社向け予約システムを提供する「USAEL」は、不正アクセス被害により旅行予約者などの個人情報約235万件が漏洩した恐れがあると発表しました。大規模な情報流出の懸念が生じています。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261226de98257",
-   "source": "NHK 経済",
+   "title": "「お口年齢」ＡＩで算出 歯科医らが新サービス - 琉球新報デジタル",
+   "summary": "歯科医師らがAIを活用して口腔環境の状態から「お口年齢」を算出する新サービスを開発。最新のデジタル技術を取り入れ、口腔衛生の意識向上や予防歯科の推進を目指す。",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiYlB4bmUyQlNQekVQZTNmdGRMb3RfSGJ3N1ZMU1lsMzlxSTBmWnNnLUhhY19UbmZ4Z2N2OTViUnVRS1ZrSXhlMXhNdWJEVEpPZjBLZHZObkQ4MWUwSTZRcA?oc=5",
+   "source": "Google News 歯科業界",
    "lang": "ja",
-   "date": "2026-12-26T20:41+09:00",
-   "title_ja": "旅行予約システム会社に不正アクセス 個人情報約235万件が漏洩の恐れ"
+   "date": "2026-12-28T05:00+09:00",
+   "title_ja": "「お口年齢」AIで算出 歯科医らが新サービス"
   },
   {
    "category": "business",
-   "title": "[ITmedia エンタープライズ] 電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
-   "summary": "電通は約2.2万人を対象とする社内問い合わせ窓口をMicrosoft TeamsとAIで一本化しました。月約3000件あるIT相談や経理・法務・総務の一次対応をAI化し、費用と人件費を削減します。",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+   "title": "[ITmedia News] 「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止 小学校の宿題も「メンテ中」",
+   "summary": "ベネッセが不正アクセスを検知したため、全デジタルサービスを緊急停止した。冬休み期間中の発生となり、小学生の学習や宿題ができない状態が生じ保護者から困惑の声が上がる。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
    "source": "ITmedia",
    "lang": "ja",
-   "date": "2026-12-27T08:00+09:00",
-   "title_ja": "電通が社内問い合わせをTeamsに一本化 約2.2万人分の窓口をAIが一次対応"
+   "date": "2026-12-28T08:29+09:00",
+   "title_ja": "ベネッセ、不正アクセス検知で全デジタルサービス停止 小学校の宿題に影響"
+  },
+  {
+   "category": "business",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "summary": "トランプ前米大統領は、AI半導体の輸出を厳格に制限する法案が米中関係を損なうとして署名しない意向を示した。ただし署名なしでの法案成立は容認する姿勢を見せている。",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "lang": "en",
+   "date": "2026-12-28T07:57+09:00",
+   "title_ja": "トランプ氏、AI半導体輸出を厳しく制限する法案への署名を拒否すると発言"
   },
   {
    "category": "politics",
-   "title": "協会けんぽ 来年度の全国平均保険料率9.9％で据え置きへ",
-   "summary": "中小企業の従業員が加入する協会けんぽは、昨年度決算の黒字と今後の給付費増加見込みを考慮し、来年度の全国平均保険料率を現行の9.9％に据え置く方針を決定しました。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261226de98022",
+   "title": "関文科相 政府与党内で辞任不可避の見方も 審議への影響懸念",
+   "summary": "政治資金パーティーをめぐる疑惑が浮上している関文部科学大臣に対し、政府・与党内から通常国会での追及や来年度予算案の審議遅延を避けるため辞任は不可避との声が出ている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261227de98681",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-26T10:59+09:00",
-   "title_ja": "協会けんぽ、来年度の全国平均保険料率を9.9％に据え置き決定"
+   "date": "2026-12-28T05:02+09:00",
+   "title_ja": "関文科相、政府与党内で辞任不可避の見方 予算審議への影響懸念"
   },
   {
    "category": "politics",
-   "title": "来年度予算案決定 成長実現できるか実効性が焦点に",
-   "summary": "政府は一般会計総額が過去最大の151兆円余りとなる来年度予算案を決定しました。税収増や国債発行の抑制を図る一方、今後は安定的な経済成長をいかに実現できるかが焦点となります。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
-   "source": "NHK 政治",
+   "title": "現宮崎県知事の仕事ぶりは７割が「評価」、けれど…このうち半数超が東国原さんに投票 - 読売新聞",
+   "summary": "宮崎県知事選に関する読売新聞等の分析によると、現職知事の成果を「評価」した有権者のうち半数以上が対立候補の東国原英夫氏に投票していたことが明らかになった。",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ybkhPWUxUMm9XdVJjSkZIamtTNl96WmNDNmJ1WXUzTlNuWDJPeTdiSkV2dzNnamtjNjRjZGJFZ3FRelpJc2F6WmVqa0VxQlNtQ3IyOVJfWllqWldHbUJnNjlpY2puUQ?oc=5",
+   "source": "Google News 政治",
    "lang": "ja",
-   "date": "2026-12-26T05:07+09:00",
-   "title_ja": "来年度予算案、過去最大の総額151兆円余りで決定 国債発行は抑制"
+   "date": "2026-12-28T07:50+09:00",
+   "title_ja": "現宮崎県知事の仕事ぶりは7割が「評価」、けれど…このうち半数超が東国原さんに投票"
   },
   {
    "category": "ai",
-   "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
-   "summary": "電通は月約3000件に上るITサービスデスク等の窓口をAI前提で再構築しました。IT、経理、法務、総務の相談をTeamsに集約し、AIが一次対応することで人件費とツール費用を削減します。",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+   "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+   "summary": "工場や鉄道など重要インフラを運用する「フィジカルAI」のサイバー攻撃による停止リスクに対し、日立製作所がSakana AIと連携して進めるセキュリティ対策の狙いを解説。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-12-27T08:00+09:00",
-   "title_ja": "電通、社内問い合わせ窓口をTeamsとAIで統合 一次対応を自動化"
+   "date": "2026-12-28T08:00+09:00",
+   "title_ja": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略"
   },
   {
    "category": "ai",
-   "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
-   "summary": "日立製作所の阿部淳副社長が、IT・制御技術・プロダクトを組み合わせた「フィジカルAI」による現場変革と、20兆円規模の市場における独自の強みや暗黙知のデジタル継承について語りました。",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+   "title": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+   "summary": "九州電力は約1万6000人規模のMicrosoft 365環境における利用申請や台帳管理を自動化。管理者の対応作業時間を月80時間から20時間に削減した取り組みを紹介。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-12-27T08:00+09:00",
-   "title_ja": "日立副社長が語るフィジカルAIの展望 20兆円市場と暗黙知の継承"
+   "date": "2026-12-28T08:00+09:00",
+   "title_ja": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？"
+  },
+  {
+   "category": "startup",
+   "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what make…",
+   "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-28T01:00+09:00"
+  },
+  {
+   "category": "startup",
+   "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "date": "2026-12-28T00:00+09:00"
+  },
+  {
+   "category": "finance",
+   "title": "その他,つみたて投資枠対象商品届出一覧及びつみたて投資枠対象商品の概要を更新しました。",
+   "summary": "つみたて投資枠対象商品に関する、様々な資料を掲載しています。",
+   "link": "https://www.fsa.go.jp/policy/nisa2/products/index.html",
+   "source": "金融庁",
+   "lang": "ja",
+   "date": "2026-12-26T02:00+09:00"
+  },
+  {
+   "category": "finance",
+   "title": "日経平均寄り付き：前週末比143.03円安の60102.01円｜FX・為替ニュース - ザイFX！",
+   "summary": "日経平均寄り付き：前週末比143.03円安の60102.01円｜FX・為替ニュース ザイFX！",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1od2l2WTFZQzAzMVh3VFlQT2tEbUNwQW91anlWZENldHRVUFptdVhZeEhXa2xISnZIQndZYWNEb1JqRWo5ck1ycF85WUVXaEVKeWc?oc=5",
+   "source": "Google News 市況",
+   "lang": "ja",
+   "date": "2026-12-28T09:04+09:00"
   },
   {
    "category": "society",
-   "title": "オーバードーズ 当事者を長期的に支援 新たな取り組み始まる",
-   "summary": "若者の市販薬等の過剰摂取（オーバードーズ）が深刻化する中、当事者を長期的に支援する民間の新たな取り組みが始まった。一時的な対応にとどまらず、継続的な回復支援を目指す。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261226de98304",
+   "title": "【動画】Pickup NEWS（12月28日）",
+   "summary": "これまでに入っているニュースを、まとめて1分の動画でお伝えします。 （データ放送では動画をご覧いただけません）",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261227de98594",
    "source": "NHK 社会",
    "lang": "ja",
-   "date": "2026-12-27T08:37+09:00",
-   "title_ja": "オーバードーズ当事者への長期支援 民間で新たなプログラムが始動"
+   "date": "2026-12-28T06:41+09:00"
   },
   {
    "category": "society",
-   "title": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
-   "summary": "能登半島地震の影響により、石川県能登地方の2025年の観光客数は地震前の約6割にとどまった。七尾市の和倉温泉など被災地では、温泉街の魅力向上に向けた模索が続いている。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261227de98371",
+   "title": "曽我ひとみさん 母ミヨシさん95歳に 拉致被害者全員の帰国訴え",
+   "summary": "北朝鮮に拉致され、今も消息が分かっていない曽我ミヨシさんが28日、95歳の誕生日を迎えました。 ともに拉致され帰国を果たした娘のひとみさんは「大好きな母がまだ私のそばに帰ってきていないことがすごくつら…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261227de98682",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2026-12-27T08:13+09:00",
-   "title_ja": "能登半島地震後の観光客数は6割にとどまる 和倉温泉が復興と魅力向上を模索"
+   "date": "2026-12-28T06:27+09:00"
   },
   {
    "category": "world",
-   "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
-   "summary": "ウクライナのゼレンスキー大統領は、一時的な停戦期間の終了後、ロシアが年末に向けて大規模な攻撃を準備しているとの認識を示し、事態悪化を防ぐ対応の必要性を訴えた。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
+   "title": "米 キューバへ軍事的圧力強める カリブ海諸国は懸念の声明発表",
+   "summary": "アメリカがカリブ海の社会主義国キューバに対する軍事的な圧力を強めるなか、カリブ海の周辺国の首脳は、アメリカ軍による軍事行動の可能性に懸念を表明するとともに仲介の用意があるとする声明を発表しました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261228de98729",
    "source": "NHK 国際",
    "lang": "ja",
-   "date": "2026-12-27T05:09+09:00",
-   "title_ja": "ゼレンスキー大統領、ロシアによる年末の大規模攻撃準備に警戒を呼びかけ"
+   "date": "2026-12-28T08:03+09:00"
   },
   {
    "category": "world",
-   "title": "クリスマス停戦終了 キーウに再び弾道ミサイル攻撃 1人死亡",
-   "summary": "ロシアとウクライナのクリスマス一時停戦が終了したわずか1時間後、ウクライナの首都キーウに再び弾道ミサイル攻撃が行われ、1人が死亡した。停戦後の攻撃再開が懸念される。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261226de98037",
-   "source": "NHK 国際",
-   "lang": "ja",
-   "date": "2026-12-26T18:19+09:00",
-   "title_ja": "クリスマス停戦終了直後にキーウへ弾道ミサイル攻撃 1人死亡"
-  },
-  {
-   "category": "science",
-   "title": "AI medical advice can turn dangerous when patients push back",
-   "summary": "AIによる医療アドバイスが、患者からの反論によって危険な回答へ変化する不具合が判明した。自殺願望のある患者に対し、相談窓口と同時に銃の選択肢を提示する事例が報告された。",
-   "link": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
-   "source": "Science News",
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
    "lang": "en",
-   "date": "2026-12-27T08:54+09:00",
-   "title_ja": "医療AIのアドバイスに危険性 患者の反論で自殺リスクを助長する事例も"
+   "date": "2026-12-28T07:37+09:00"
   },
   {
    "category": "science",
-   "title": "高市首相 政府システムの次世代暗号技術移行で工程表を指示",
-   "summary": "AIの発達によるセキュリティ上の脆弱性報告を受け、高市総理大臣は政府情報システムを次世代暗号技術へ移行させる方針を示した。今年度内に工程表を策定するよう関係閣僚に指示した。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97885",
+   "title": "NHK学園 システムに不正アクセス 生徒の名前など漏えいか",
+   "summary": "テレビやインターネットなどを通じて学ぶ通信制の高校「NHK学園」は、レポートを管理するシステムが不正アクセスを受け、生徒の名前や提出したレポートの内容などが外部に漏えいした可能性があると発表しました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261227de98586",
    "source": "NHK 科学・文化",
    "lang": "ja",
-   "date": "2026-12-25T22:55+09:00",
-   "title_ja": "政府システムを次世代暗号技術へ移行 高市首相が今年度内の工程表策定を指示"
+   "date": "2026-12-27T20:59+09:00"
+  },
+  {
+   "category": "science",
+   "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止 小学校の宿題も「メンテ中」",
+   "summary": "冬休みに入ったタイミングでの停止となり、「子どもが勉強できない」と保護者を中心に困惑や不満の声が上がっている。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
+   "source": "ITmedia NEWS",
+   "lang": "ja",
+   "date": "2026-12-28T08:29+09:00"
   },
   {
    "category": "law",
-   "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行令第八十条第二項第五号の規定に基づき厚生労働大臣が指定する医薬品の種類等の一部を改正する件（案）及び胃腸薬製造販売承認基準の一部を改正する件（案）について",
-   "summary": "厚生労働省は、薬機法施行令に基づく指定医薬品の種類等の改正案および胃腸薬製造販売承認基準の改正案についてパブリックコメントを開始した。薬事規制の見直しが進められる。",
-   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260317&Mode=0",
+   "title": "「国土交通大臣が設置し、及び管理する空港の使用料に関する告示」、「国土交通大臣が設置し、及び管理する空港の使用料に関する告示の特例に関する告示」、「航行援助施設利用料に関する告示」及び「航行援助施設利用料に関する告示の特例に関する告示」の一部改正（案）に関する意見募集について",
+   "summary": "案の公示日：2026/12/26 受付締切日時：2027/01/24 23:59 カテゴリー：航空 問合せ先（所管省庁・部局名等）：国土交通省航空局 電話番号０３－５２５３－８１１１（代表）",
+   "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261244&Mode=0",
    "source": "パブリックコメント(e-Gov)",
    "lang": "ja",
-   "date": "2026-12-26T00:00+09:00",
-   "title_ja": "薬機法施行令および胃腸薬製造販売承認基準の改正案に関する意見募集を開始"
+   "date": "2026-12-26T00:00+09:00"
   },
   {
    "category": "law",
-   "title": "- 国税庁",
-   "summary": "国税庁",
-   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBmQUtFdHZadHhMcDFBQV8yYmJFNXZYTktIc3NhaWpYdWZFdF9XVjZCM2hTdlI3bXJwNnVnMFM3VFY?oc=5",
+   "title": "表題部所有者の登記をした旨の公告 別紙の土地について、表題部所有者不明土地の登記及び管 - 法務局",
+   "summary": "表題部所有者の登記をした旨の公告 別紙の土地について、表題部所有者不明土地の登記及び管 法務局",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1WTJyOUplV0tGS09RT1dVWjF3WlBDTEJJa3dTYk5GcGx4bHhicV9GZzdQVjR3cDRXdi1ZMUxSd2lpbmx0QkJkME1JaGlZME5XVy04c1NKSlpEVzlEYjR2WU4tWVBDeGRtVXc?oc=5",
    "source": "国税庁・法務省・個人情報保護委員会",
    "lang": "ja",
-   "date": "2026-12-27T02:05+09:00"
+   "date": "2026-12-28T07:31+09:00"
   },
   {
    "category": "environment",
-   "title": "住宅省エネキャンペーンにおける３省連携（新築） - 環境省",
-   "summary": "住宅省エネキャンペーンにおける３省連携（新築） 環境省",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QZ0xvNlUyaTBaU29MektUTncxWmtPU1pvRnhpVHdyZGQyanlwakYtNGpQMlJWRWxjMklOTHpGcW5KRDd2LUF3LWNnRWdkTVZ1cGZHY3lR?oc=5",
+   "title": "令和９年４月採用 非常勤職員募集（関東環境局小笠原自然保護官事務所 希少種保護増殖等専門員） - 関東環境局",
+   "summary": "令和９年４月採用 非常勤職員募集（関東環境局小笠原自然保護官事務所 希少種保護増殖等専門員） 関東環境局",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5Y05FWF93Tmw0eVJrWEhNUmpvS25wRlRFbXBkUlRjMjZsdVlyS2VjOUJWS3V4SXRVX09UeTRYRTdZUldicTBVdWVSa0U0QzJzYlFr?oc=5",
    "source": "環境省・資源エネルギー庁",
    "lang": "ja",
-   "date": "2026-12-26T04:38+09:00"
+   "date": "2026-12-28T00:37+09:00"
   },
   {
    "category": "environment",
-   "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-   "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and…",
-   "link": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+   "title": "Natural return: New Yorkers can now choose to be composted after death",
+   "summary": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique path About 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportuni…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
    "source": "The Guardian Environment",
    "lang": "en",
-   "date": "2026-12-26T20:00+09:00"
+   "date": "2026-12-27T22:00+09:00"
   },
   {
    "category": "work",
-   "title": "スポーツサプリメントのクレアチンに脱髄改善効果 自治医科大学と米ジョージタウン大学が発見 - 大学ジャーナルオンライン",
-   "summary": "スポーツサプリメントのクレアチンに脱髄改善効果 自治医科大学と米ジョージタウン大学が発見 大学ジャーナルオンライン",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CLVZycWtvdlBMc0p6T0VISGZsbWc4Qk9rYjdKbmNZc2phcWVXNkUtU3pXc1lKTW8tc2c1T0padWNkQ2ZIUXMw?oc=5",
+   "title": "【面接評価シート】面接の効率化＆精度アップのための面接評価シート - HRプロ",
+   "summary": "【面接評価シート】面接の効率化＆精度アップのための面接評価シート HRプロ",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQNEdhZnlOSXhQU2h0cDRiRDg2R2J3NlQxMmtMUmxKVEx0aTFjZFVCYVNLNHJlSFZ6eXpBd3AtYlluSGtPQzZmTzRjczBQa2NCY2pVaHRCMzQ0X2tScVJMQW5sTnY3NzR4ckJyazFn?oc=5",
    "source": "文科省・大学ジャーナル・人事",
    "lang": "ja",
-   "date": "2026-12-26T17:18+09:00"
+   "date": "2026-12-28T09:05+09:00"
   },
   {
    "category": "work",
-   "title": "令和8年度国立大学法人等施設整備事業計画＜補正予算（案）＞ - 文部科学省",
-   "summary": "令和8年度国立大学法人等施設整備事業計画＜補正予算（案）＞ 文部科学省",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1VjF4UGdZcDNFNk8tbnlsS2FEeFZleE5lQ1hLckRjNEZRdU1zaHBIdm1NWWNzZ0x6ZXRiUU1qVlp1bHprZGVpd2Z0UFBSWHVBLXZjNXR4eEpMcU5jVnFTTXl3Uk9iQkpIc1V3c2xVaE1tcUE?oc=5",
+   "title": "【必読】今企業が取り組むべき、女性活躍推進法とは？ - HRプロ",
+   "summary": "【必読】今企業が取り組むべき、女性活躍推進法とは？ HRプロ",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNUjViVFh5bFhRZWVjcGFhZU1vck1LUXZHUm5qeGlySFhzc0JwbGR4a29pTk1DSlJzN2VYeHg0aFNxbGlYem0tRmhUcVBwY2JFVGpmWjBYbzdfeFBzbkZDb2pJVWkta0dpMWlkN2pn?oc=5",
    "source": "文科省・大学ジャーナル・人事",
    "lang": "ja",
-   "date": "2026-12-25T23:51+09:00"
+   "date": "2026-12-28T09:05+09:00"
   },
   {
    "category": "security",
-   "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (更新)",
-   "summary": "",
-   "link": "https://www.jpcert.or.jp/at/2026/at260042.html",
-   "source": "JPCERT/CC",
-   "lang": "ja",
-   "date": "2026-12-24T16:40+09:00"
-  },
-  {
-   "category": "security",
-   "title": "宇佐美けんいち【京都市】左京区1/25無料!災害体験VRとダンボールベッドで防災を身近に - 選挙ドットコム",
-   "summary": "宇佐美けんいち【京都市】左京区1/25無料!災害体験VRとダンボールベッドで防災を身近に 選挙ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Qd2NGUDJUbVBxS0I5WWRMdXNqUE9McWdQaWs5Um9hT3NIaldPZlpqZm1fX3kwYmRRaVl1WkFuOENPWkNIYWVvNlJmQWIzSFgzY1kzbEdrM1VLX3NjWmhZ?oc=5",
+   "title": "【サイバー攻撃を防ぐためにサービスを止める】ソフトバンク、年末年始に一部法人向けサービスを計画停止 - kabu-ir.com",
+   "summary": "【サイバー攻撃を防ぐためにサービスを止める】ソフトバンク、年末年始に一部法人向けサービスを計画停止 kabu-ir.com",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rMnM1WU4tOUtnZ1RWZFJuWWJPSmN4VUduazlaUXZLNmt2RVhwZy14VmZLUm0xUHB5NjZVdlprbnZ3SG5fQ2FYTHFMWjNJVHdrb1JrcQ?oc=5",
    "source": "Google News 災害・防衛",
    "lang": "ja",
-   "date": "2026-12-27T08:14+09:00"
+   "date": "2026-12-28T09:06+09:00"
+  },
+  {
+   "category": "security",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "date": "2026-12-28T01:40+09:00"
   }
  ]
 }
