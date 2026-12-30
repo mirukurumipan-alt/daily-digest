@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:17+09:00",
+ "generated_at": "2026-12-30T10:36+09:00",
  "ai_summary": true,
  "categories": [
   {
@@ -62,81 +62,111 @@
  "items": [
   {
    "category": "medical",
-   "title": "国立成育医療研究センター病院が診療報酬の不適切請求で戒告 理事長と病院長が報酬などを自主返納 - Howl.Link",
-   "summary": "国立成育医療研究センター病院において診療報酬の不適切請求が確認され、戒告処分が下された。これを受け、同院の理事長と病院長が報酬などを自主返納する事態となっている。",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE96UDJ5UUNMRjZfbzBpOHNFRUltdGgzZU1HUm9SR05JRGNLVWRlVWsyQnc5ZVZjSWFOOGZ3?oc=5",
+   "title": "医療制度の再設計を考える（9）医療に経済を合わせる - 日本経済新聞",
+   "summary": "我が国の医療制度の再設計に関する解説連載の第9回。持続可能な医療提供体制の構築に向けて、経済成長や財政規模に応じた医療費枠組みの設定と改革の方向性について提言を行っている。",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oYlV0T2lvN25yd2RNMHFWNjFiMUtQU0pGTUI0Z0prV1FyM3ZBc0VHSWdiTlBYMTdmRmo3UlJ1Q3dKYkhVaVc5NUlad3pHcUlYaHpCTG1lYnpPRm1Jd05kdk56Y3JuUWVUSUszUg?oc=5",
    "source": "Google News 診療報酬・医療制度",
    "lang": "ja",
-   "date": "2026-12-29T08:53+09:00",
-   "title_ja": "国立成育医療研究センター病院、診療報酬の不適切請求で戒告"
+   "date": "2026-12-30T02:00+09:00",
+   "title_ja": "医療制度の再設計を考える（9）医療に経済を合わせる"
+  },
+  {
+   "category": "medical",
+   "title": "第９回 医療扶助・健康管理支援等に関する検討会 議事録",
+   "summary": "厚生労働省が開催した第9回医療扶助・健康管理支援等に関する検討会の議事録。生活保護受給者に対する医療扶助の適正化や健康管理支援策の具体的な取り組み方針について議論された。",
+   "link": "https://www.mhlw.go.jp/stf/newpage_78407.html",
+   "source": "厚生労働省",
+   "lang": "ja",
+   "date": "2026-12-28T15:30+09:00",
+   "title_ja": "第9回 医療扶助・健康管理支援等に関する検討会 議事録"
+  },
+  {
+   "category": "dental",
+   "title": "Dio Teams With DentalMax to Target Global Dental Prosthetics Market - Seoul Economic Daily",
+   "summary": "歯科医療機器メーカーのディオがデンタルマックスと業務提携を締結。世界的な需要が高まる歯科補綴物市場において、両社の製品ラインナップや販売網を活用した展開を目指す。",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRl8ydTVsbnBoTzI2MnZ0bE45dmFuRk0yV3FXYVBzcWtVSG1QLVBFVkk2QW5DVXhPRVdFckJLcjVmdjdoSUZwVG5zYTMxTmphQUFTRklzeVNJT1hoSlQ5aUVSMGI5MXBBZFhHSVNwYXRRbi1ibGdqeno1b0hudmpVZDBnOG9CQXpZd0lUSFQ5WjlWZkpuNFE?oc=5",
+   "source": "Google News Dentistry",
+   "lang": "en",
+   "date": "2026-12-30T09:52+09:00",
+   "title_ja": "ディオがデンタルマックスと提携、世界の歯科補綴物市場を開拓へ"
   },
   {
    "category": "business",
-   "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
-   "summary": "民間調査会社のまとめによると、来年1月から3月に値上げが予定される食品は4445品目と前年同期の約3倍に達することが分かった。消費税の減税方針を控えて、企業が値上げを前倒しして実施している可能性が指摘されている。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
+   "title": "小学館 不正アクセスで約228万人分の個人情報漏えいか",
+   "summary": "小学館は、自社が運営する「小学館ID」などのシステムが不正アクセスを受けたことを発表。顧客の氏名やメールアドレスなど、最大で約228万人分の個人情報が漏えいした可能性がある。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99318",
    "source": "NHK 経済",
    "lang": "ja",
-   "date": "2026-12-29T11:24+09:00",
-   "title_ja": "来年3月までの食品値上げ、前年比約3倍の4445品目へ"
+   "date": "2026-12-29T21:15+09:00",
+   "title_ja": "小学館に不正アクセス、約228万人分の個人情報漏えい可能性"
   },
   {
    "category": "business",
-   "title": "円相場 1ドル＝162円台半ばで推移 地政学リスクへの懸念も",
-   "summary": "東京外国為替市場において、米国によるキューバ軍事施設への攻撃を受けた地政学リスクの高まりからドル買いが進行し、円相場は1ドル＝162円台半ばで推移している。国際情勢の緊迫化が金融市場に影響を与えている。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99174",
+   "title": "イトーヨーカ堂 中国事業の経営権手放し日本に集中へ",
+   "summary": "イトーヨーカ堂が中国・四川省でスーパーを展開する現地法人の株式大半を売却し、経営権を手放す方針を決定。今後は事業リソースを日本国内の経営再建に集中させる狙いがある。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99313",
    "source": "NHK 経済",
    "lang": "ja",
-   "date": "2026-12-29T10:03+09:00",
-   "title_ja": "円相場、1ドル＝162円台半ばで推移 米国の軍事行動でドル買い"
+   "date": "2026-12-29T21:10+09:00",
+   "title_ja": "イトーヨーカ堂が中国事業の経営権を現地企業に売却、国内事業へ集中"
   },
   {
    "category": "politics",
-   "title": "関前文科相辞任 政府与党“態勢立て直す” 野党“一斉に批判”",
-   "summary": "関前文部科学大臣の辞任を受け、政府・与党は通常国会に向け態勢を立て直して来年度予算案の早期成立を目指す方針を示した。一方、野党側は辞任が遅きに失したと批判を強め、政権への追及を強化している。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99143",
+   "title": "外務省 海外邦人の安全確保へ全世界共通の電話窓口 来年度設置",
+   "summary": "外務省は、海外に滞在する日本人の安全確保と緊急対応の強化を目的として、事件や事故に関する相談を24時間体制で受け付ける全世界共通の電話窓口を2027年度に新設する方針を固めた。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99370",
    "source": "NHK 政治",
    "lang": "ja",
-   "date": "2026-12-29T05:00+09:00",
-   "title_ja": "関前文科相の辞任で政府与党が態勢立て直しへ、野党は追及強化"
+   "date": "2026-12-30T10:08+09:00",
+   "title_ja": "外務省、海外邦人支援の全世界共通電話窓口を2027年度に設置へ"
+  },
+  {
+   "category": "politics",
+   "title": "政府 外国で情報収集を行う組織創設の検討本格化へ",
+   "summary": "政府は国家インテリジェンス機能の強化を目指し、海外において情報収集活動を行う専門組織の創設に向けた検討を本格化させる方針。既存の外務省部署などの役割を再編・統合した体制づくりを議論する。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99323",
+   "source": "NHK 政治",
+   "lang": "ja",
+   "date": "2026-12-30T06:18+09:00",
+   "title_ja": "政府、海外情報収集組織の創設に向けた検討を本格化"
   },
   {
    "category": "ai",
-   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "summary": "トランプ米大統領は、中国への先端AI半導体輸出を制限する規制強化法案について署名を拒否すると表明した。米中関係への影響を懸念しつつも、大統領署名を経ずに法案をそのまま成立させる方針をとっている。",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-   "source": "The Verge AI",
-   "lang": "en",
-   "date": "2026-12-29T00:13+09:00",
-   "title_ja": "トランプ氏、対中AIチップ輸出規制強化法案に署名拒否も成立容認"
-  },
-  {
-   "category": "ai",
-   "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
-   "summary": "Anthropicは「Claude」デスクトップアプリにおいて、事前説明なしに端末情報を収集していたモジュールを削除した新バージョンを配信した。外部開発者からの指摘を受けたもので、該当データの削除を進めている。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+   "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+   "summary": "米グーグルは、開発中のAIモデル「Gemini 4 Hydrogen」および「Carbon」のソースコードが流出したと発表。クラウドのテスト環境に対する第三者の不正アクセスが原因としている。",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "date": "2026-12-29T11:54+09:00",
-   "title_ja": "Anthropic、「Claude」アプリの未公表データ収集モジュールを削除"
+   "date": "2026-12-30T09:00+09:00",
+   "title_ja": "米グーグル、不正侵入により「Gemini 4」2モデルのコードが流出"
+  },
+  {
+   "category": "ai",
+   "title": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+   "summary": "AIブームに伴う半導体需要の急増を背景に、東京エレクトロンや富士通など関連企業の最新戦略を分析。供給不足やデータセンター投資の動向など警戒感も含めた業界の裏側を検証する。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-30T08:00+09:00",
+   "title_ja": "AI特需に沸く半導体業界、主要各社のビジネス戦略と市場動向"
   },
   {
    "category": "startup",
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
    "source": "TechCrunch",
    "lang": "en",
-   "date": "2026-12-29T05:33+09:00"
+   "date": "2026-12-30T08:23+09:00"
   },
   {
    "category": "startup",
-   "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on wha…",
-   "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
    "source": "TechCrunch",
    "lang": "en",
-   "date": "2026-12-29T01:00+09:00"
+   "date": "2026-12-30T01:05+09:00"
   },
   {
    "category": "finance",
@@ -149,138 +179,138 @@
   },
   {
    "category": "finance",
-   "title": "東京外国為替市場概況・12時 ドル円、小動き(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
-   "summary": "東京外国為替市場概況・12時 ドル円、小動き(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWnY0dzZJRGRDQnlrYjJ1QXFSbExfVEtqdjhodkhrTnR6S0RFdXRtZHQ4dEZjTnpDNHdNVXgzX0hHVE5tb1I1MlVqVFlVXzlpcVVWbEx1VnBWSmh1U1hnUndtY2VVVEZIR0hpd1I3a0pETEh5cEdKZkF4dkYxNGFaeEZaclBKOEU?oc=5",
+   "title": "東京外国為替市場概況・10時 ドル円、小動き(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+   "summary": "東京外国為替市場概況・10時 ドル円、小動き(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3Nfd0lFQ091aFhGYzhxM2tBYkppVDY3MWtSTmtDbnNSLU9EQ0U0bzVFR0pXSGhzUW5kM3puNFFNV3cwYXpJeERaWmg0SnFiOExQaVFzbi0tU2IzZkRxRnktUmNvU1hWTjhyR1ZkWHdDaExxNEFraGhpSjZRTEh5ZjdLa2EwaGc?oc=5",
    "source": "Google News 市況",
    "lang": "ja",
-   "date": "2026-12-29T12:06+09:00"
+   "date": "2026-12-30T10:06+09:00"
   },
   {
    "category": "society",
-   "title": "【速報】JR予讃線 列車と車衝突 運転士搬送 再開見通し立たず",
-   "summary": "年末年始の帰省ラッシュが始まる中、29日午前、高松市のJR予讃線の踏切で、特急列車と車が衝突する事故がありました。この影響で、岡山と高松を結ぶJRが運転見合わせとなっていて、帰省客に影響が出ています。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99179",
+   "title": "JR西日本 広島と山口の在来線 運転再開 一部区間で大幅な遅れ",
+   "summary": "JR西日本によりますと、運行管理システムのトラブルが起こったため、広島県と山口県の在来線は、広い範囲で運転を見合わせていましたが、システムが復旧し、午前8時45分ごろから順次、運転を再開しています。 …",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99379",
    "source": "NHK 社会",
    "lang": "ja",
-   "date": "2026-12-29T12:00+09:00"
+   "date": "2026-12-30T10:04+09:00"
   },
   {
    "category": "society",
-   "title": "新幹線下りが混雑のピーク 東京駅では家族連れなどが列作る",
-   "summary": "年末年始をふるさとや行楽地で過ごす人たちで、JR東京駅の新幹線のホームは、29日も午前中から多くの人で混雑しています。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99202",
+   "title": "ウクライナ軍「2027年はクリミアのロシア軍を徹底的に弱体化」",
+   "summary": "ウクライナ軍の主力となっている無人機部隊の司令官が会見を開き、来年の主要な作戦目標として、ロシアが軍事拠点化を進めてきたウクライナ南部のクリミア半島をあげました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99398",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2026-12-29T11:53+09:00"
+   "date": "2026-12-30T10:13+09:00"
   },
   {
    "category": "world",
-   "title": "ロシア大統領がスロバキア首相と会談 欧州の結束にくさびか",
-   "summary": "EU＝ヨーロッパ連合が1月からロシア産の天然ガスの輸入を段階的に禁止するのを前に、ロシアのプーチン大統領は、輸入禁止に懸念を示すスロバキアのフィツォ首相と会談しました。 ウクライナ情勢をめぐるヨーロ…",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99154",
+   "title": "ガザ地区の死者 7万5000人超 冬の雨期で人道状況が悪化",
+   "summary": "パレスチナのガザ地区では、停戦合意のあともイスラエル軍の攻撃で死者が増え続け、2023年の戦闘開始以降の死者が7万5000人を超えたと現地当局が発表しました。ガザ地区は冬の雨期に入り、幼い子どもが寒さ…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99381",
    "source": "NHK 国際",
    "lang": "ja",
-   "date": "2026-12-29T05:28+09:00"
+   "date": "2026-12-30T09:51+09:00"
   },
   {
    "category": "world",
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "lang": "en",
-   "date": "2026-12-29T11:58+09:00"
+   "date": "2026-12-30T10:21+09:00"
   },
   {
    "category": "science",
-   "title": "ミンカブに不正アクセス 法人向けサービスで個人情報が漏えい",
-   "summary": "金融関連の情報サービスを展開する「ミンカブ・ジ・インフォノイド」は、法人向けにFX＝外国為替証拠金取引などの情報を提供するサービスのシステムが不正アクセスを受け、利用者のID、パスワード、氏名などが漏…",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261228de98990",
+   "title": "コミックマーケット「コミケ」に長蛇の列 3日間で45万人見込む",
+   "summary": "漫画やアニメなどの愛好家たちが自ら制作した作品を出展する日本最大規模のイベント「コミックマーケット」が29日から東京・江東区で始まり、大勢の人でにぎわっています。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99230",
    "source": "NHK 科学・文化",
    "lang": "ja",
-   "date": "2026-12-28T17:39+09:00"
+   "date": "2026-12-29T14:30+09:00"
   },
   {
    "category": "science",
-   "title": "「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く",
-   "summary": "三菱UFJ銀行などが、広告の表示やクリックでiPhoneが不正プログラムに感染する可能性に注意を促している。見ただけで乗っ取りは本当に起こり得るのか、どう備えればよいのかを、セキュリティ企業ラックの専門家に聞いた。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+   "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+   "summary": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
    "source": "ITmedia NEWS",
    "lang": "ja",
-   "date": "2026-12-28T19:04+09:00"
+   "date": "2026-12-30T07:29+09:00"
   },
   {
    "category": "law",
-   "title": "人権教室実施申込書（中学校・札幌市） - 法務局",
-   "summary": "人権教室実施申込書（中学校・札幌市） 法務局",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvNnpGU3FfTWRZLTFONUtuM2hyTHgzYVQ4VUY5dmFiVUcxTWpKc2ZJREhmVWlzcm11UWhKM24xc05UMDlDel9oXzhQdVNSRVFLSWJIbHJOSm96ZnpxVG9rbmM3YzZXT180U1RF?oc=5",
+   "title": "- 確定申告書等作成コーナー",
+   "summary": "確定申告書等作成コーナー",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4STBuZEl5YTFmbTQ1Slp3NGFxNkR4Y3VHU2V2Q0p4UTF4dkZ2WEFnLUNpR0pkYU1WYldSXzIzeHh0RWhVS2xVZ201TGZCc2RtdXFDMGpTTkE?oc=5",
    "source": "国税庁・法務省・個人情報保護委員会",
    "lang": "ja",
-   "date": "2026-12-29T07:18+09:00"
+   "date": "2026-12-30T09:22+09:00"
   },
   {
    "category": "law",
-   "title": "公 募 結 果 - 法務局",
-   "summary": "公 募 結 果 法務局",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wUUF3ZkFiVU1oOGhFaEF5SEE4S25Pek5JWjkySWJKQmVKdnNfanZGMWdWVWhjcDJUbldMSzNGRzlsXy02emdhYWNBQ19LYm1qNVJlQ21TQjNfTzZwbXNQOGk5Z0s2RVk?oc=5",
+   "title": "学 校 等 名 住 所（市区町村） 札幌市立太平南小学校 札幌市北区 札幌市立屯田小学校 札 - 法務局",
+   "summary": "学 校 等 名 住 所（市区町村） 札幌市立太平南小学校 札幌市北区 札幌市立屯田小学校 札 法務局",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wMEplQ2lvd18tdTBYLVVydmtRZGNBa1JJb3hLMzV6MlY4YW1pU1VZWTVYRzRjbExGMWNiZUMtN0x3cFNTVDQwbkEwaFMxZTNDdTBJVE1mUjVfUkJ5b0E5aW9jeTJtYmYxNlE?oc=5",
    "source": "国税庁・法務省・個人情報保護委員会",
    "lang": "ja",
-   "date": "2026-12-29T06:50+09:00"
+   "date": "2026-12-30T06:18+09:00"
   },
   {
    "category": "environment",
-   "title": "福祉×教育×環境の協働で人と自然の共生を目指す「山の学校」 - 環境省",
-   "summary": "福祉×教育×環境の協働で人と自然の共生を目指す「山の学校」 環境省",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vUUljclpXbm5jcE45S184Vlk3d1RPb18zdGhSM25iYk9LS1hVVDV0dFdvdF82U1YzT25IWUQzcEdvX0FZeUVrRzRFVS11YTF3Njh4NEViVQ?oc=5",
+   "title": "非常勤職員（期間業務職員）採用情報 - 環境調査研修所",
+   "summary": "非常勤職員（期間業務職員）採用情報 環境調査研修所",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mV1hFVzZFWDZqZ2t0eHRfVjhMWnBnMTVwMHZ1VHdDbGlMQkh4cDRCWUZUS2RUTk1ZVUMwemRXSnl2R2dNTExSWkZiLXdJeVdDZ0kxc3hn?oc=5",
    "source": "環境省・資源エネルギー庁",
    "lang": "ja",
-   "date": "2026-12-29T01:31+09:00"
+   "date": "2026-12-29T20:12+09:00"
   },
   {
    "category": "environment",
-   "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
-   "summary": "Researchers and activists have secured important victories despite a president set on removing protections Despite a year of political turmoil in the US, environmental activists have secured important victories at state …",
-   "link": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+   "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+   "summary": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year of extreme weather California ’s most scenic highway was built on borrowed tim…",
+   "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
    "source": "The Guardian Environment",
    "lang": "en",
-   "date": "2026-12-28T22:00+09:00"
+   "date": "2026-12-30T01:00+09:00"
   },
   {
    "category": "work",
-   "title": "沖縄近代史の新聞史料 北海道大学総合博物館が植物標本から発見 - 大学ジャーナルオンライン",
-   "summary": "沖縄近代史の新聞史料 北海道大学総合博物館が植物標本から発見 大学ジャーナルオンライン",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QdjM1MjFSa195ckRCMUFkMjRnQlc2YmtmdjVSd1JBWXRTYV81QXFYWVVGcDRweVpjMlZTVHVfeldmU0hsaUpJ?oc=5",
+   "title": "（別紙３ー１）就任承諾書（基幹教員） - 文部科学省",
+   "summary": "（別紙３ー１）就任承諾書（基幹教員） 文部科学省",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGVKWVRIejdVLU0tY3ZVTS1rZ29DVHNteEpqazVPaWVpSjJaaGFGbjFfQ2xtVGZBOHpYT2xPZ01tNEc2VVBEd01FaEVVelVEYS1IMjUtWnJQeWRKeERWek1UMGFPSmNWZEF0cV9DTmhCcS1KdmFTRVVkckNPZWxVbGI4MlY4c1U?oc=5",
    "source": "文科省・大学ジャーナル・人事",
    "lang": "ja",
-   "date": "2026-12-29T11:01+09:00"
+   "date": "2026-12-30T08:48+09:00"
   },
   {
    "category": "work",
-   "title": "令和7年度決算の概要 - 文部科学省",
-   "summary": "令和7年度決算の概要 文部科学省",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OQ01fVU5YT1g1TlhLMGhHZEZhTHhVU0VkdDlzMlNOOHhUSURIT2lMSmJEZ0JzRTVrbVpUV05vYXlhNmFEZmFGTjd5ck1OYkI0eXJ2YnVPYm5ja1hpcWdKdGdFdGxPWnc5S25PNk5Fejc2bXZEQjNsZg?oc=5",
+   "title": "07-1 様式第4号（教員個人調書） (Word:18KB) - 文部科学省",
+   "summary": "07-1 様式第4号（教員個人調書） (Word:18KB) 文部科学省",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV1FGaWN6bm8tZEFpcWhtRE9RTTdaUnBISldUNjFmVTM4QVNlSjFOS09OSTJJa3F6SlJkWmZmOGlfVjk1bGJsQ2cyTkRkMi1QdS1keGJXMWVnS3h0UUtfaUtUcXlvcGZHdDduS0wxaTdTVkc3dHZaejNaQ1hDTzMtR2tVNm4?oc=5",
    "source": "文科省・大学ジャーナル・人事",
    "lang": "ja",
-   "date": "2026-12-29T09:50+09:00"
+   "date": "2026-12-30T07:18+09:00"
   },
   {
    "category": "security",
-   "title": "英ボーダフォンにサイバー攻撃、英国の顧客2万5,000人未満に影響 銀行口座番号などにアクセスの恐れ｜情報漏洩ニュース - 合同会社ロケットボーイズ",
-   "summary": "英ボーダフォンにサイバー攻撃、英国の顧客2万5,000人未満に影響 銀行口座番号などにアクセスの恐れ｜情報漏洩ニュース 合同会社ロケットボーイズ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2l0NkQzeFQ3ZnBlSWJoaHNqSWFSa0tnS0NrUzRiNjE4OVpyLTA1ZzZCcWNPYnh1cTctanpOdnNITjdSeHRLaHlNYjd5SUplSGtZRWlXSG9Mam9zMXVhTEFsRl9FOXFrZE9rcGhsVjZ0MlJ3U1ZrX3k2d01IUDVIOFBueGZ2WVhzc0R5WEhEZTZsOHBjZlR5bW9qcw?oc=5",
+   "title": "韓国入管サイトにサイバー攻撃、外国人39.8万人の情報流出か - Reuters",
+   "summary": "韓国入管サイトにサイバー攻撃、外国人39.8万人の情報流出か Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTlHX3V6WDhlX2lBLTJsUFl2Rlota192bDJFRXN3OGtoVkU0Q181dGw0ZnU3OEFvQ1Nmb19ZNnZnaUpLVm1veDczVjVrMnBRUUUzbTVZSzhvSFl5SnA0bXVPRWNVWnlIbXIxb0NjVUN2QWpfeFdtcGJMWEZfRWlTVWVPZmVBVlo1em9v?oc=5",
    "source": "Google News 災害・防衛",
    "lang": "ja",
-   "date": "2026-12-29T12:00+09:00"
+   "date": "2026-12-30T10:14+09:00"
   },
   {
    "category": "security",
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
    "source": "BleepingComputer",
    "lang": "en",
-   "date": "2026-12-29T07:51+09:00"
+   "date": "2026-12-30T05:36+09:00"
   }
  ]
 }
