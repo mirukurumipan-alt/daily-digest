@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T10:40+09:00",
+ "generated_at": "2027-01-02T10:31+09:00",
  "ai_summary": true,
  "categories": [
   {
@@ -62,245 +62,193 @@
  "items": [
   {
    "category": "medical",
-   "title": "ベイラー・スコット・アンド・ホワイト・ヘルスで情報流出、878万人の社会保障番号が被害に - CEO Economy",
-   "summary": "米国のヘルスケアシステムであるベイラー・スコット・アンド・ホワイト・ヘルスにおいて情報流出が発生し、878万人の社会保障番号が被害を受けたことが明らかになった。医療分野における大規模な個人情報漏洩事例である。",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVHVNTWJQSE5QeUVtMUx3Smp4X2Q3a3VBang4MmxkcDZVaDQ0SFV4VEt6QkpPTloyZE5nNjdZWF91VGtZRkpxSmZfT3NqY1Q0VHJQdDRSSmdkUmdZandxaU9VQ25SUGZQcWdCbk50NGVQMnlKVzlzRm9Qa1JhVXN6Q3RUOHFoUGY1VW5XdlJyOU1RekZNdVZ5a0ZSSUdTT3lTWk9ZSW9fdmFROFJpU2ZvOG1kTzU?oc=5",
-   "source": "Google News 診療報酬・医療制度",
-   "lang": "ja",
-   "date": "2027-01-01T08:28+09:00",
-   "title_ja": "ベイラー・スコット・アンド・ホワイト・ヘルスで情報流出、878万人の社会保障番号が被害に"
-  },
-  {
-   "category": "medical",
-   "title": "STAT+: The top medical advances of 2026",
-   "summary": "2026年は医療イノベーションにおいて極めて成果の多い一年となった。年間を通じて達成された画期的な医療技術の進歩や、今後の医療現場に影響を与える重要な研究成果がまとめられている。",
-   "link": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+   "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+   "summary": "2027年の米食品医薬品局（FDA）における重要課題として、バーニー・サンダース議員が主導する極めて重要な予算関連法案の行方や、急速に台頭するAIへの対応が挙げられており、規制のあり方が注目されている。（102字）",
+   "link": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
    "source": "STAT",
    "lang": "en",
-   "date": "2026-12-31T18:30+09:00",
-   "title_ja": "2026年における主要な医療の進歩"
+   "date": "2026-12-30T18:30+09:00",
+   "title_ja": "2027年の米FDAをめぐる3つの重要課題"
   },
   {
    "category": "business",
-   "title": "ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯",
-   "summary": "ニューヨーク株式市場の2026年の取引が終了し、ダウ平均株価の年間上昇率は約3％となった。米国景気やAI技術への期待感から株価は上昇基調を見せたものの、リスクへの懸念も交錯する展開となった。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20270101de99850",
+   "title": "ことしの日本経済 緩やかな成長見通し 個人消費は見方分かれる",
+   "summary": "民間エコノミストによる2027年の日本経済予測では、企業の設備投資がけん引し緩やかな成長が続く見通しとなっている。一方で、賃上げによる個人消費の回復が力強いものになるかについては専門家の間で意見が分かれている。（106字）",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270101de00168",
    "source": "NHK 経済",
    "lang": "ja",
-   "date": "2027-01-01T07:24+09:00",
-   "title_ja": "2026年のダウ平均株価、年間上昇率は約3％に AIへの期待と懸念が影響"
+   "date": "2027-01-02T05:16+09:00",
+   "title_ja": "2027年日本経済は設備投資主導で緩やかな成長予測、個人消費は二分"
   },
   {
    "category": "business",
-   "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
-   "summary": "企業はサブスクリプション契約の自動更新時に事前に顧客へ通知し、契約終了を判断する猶予を与えることが求められる。解約手続きを容易にする新たな規制への対応が必要となる。",
-   "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "lang": "en",
-   "date": "2027-01-01T09:15+09:00",
-   "title_ja": "企業に対しサブスクリプション解約手続きの簡素化を義務付け"
+   "title": "日本郵便 はがきの料金を85円から120円に値上げへ 10月にも",
+   "summary": "郵便事業の赤字が続く日本郵便は、はがきの料金を10月にも現行の85円から120円に値上げする方針を固めた。人件費や輸送費の上昇に対応し、値上げによる収支改善を通じて郵便サービスの維持を図る狙いがある。（102字）",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270101de99989",
+   "source": "NHK 経済",
+   "lang": "ja",
+   "date": "2027-01-01T13:10+09:00",
+   "title_ja": "日本郵便が10月にもはがき料金を85円から120円へ値上げへ"
   },
   {
    "category": "politics",
    "title": "出産無償化へ 2028年2月に新たな仕組み開始 妊婦に現金給付",
-   "summary": "出産の無償化に向け、公的医療保険を活用した新制度が2028年2月に開始される。基本単価を55万円に設定し、すべての妊婦に2万円の現金給付を行うほか費用構造の透明化が進められる。",
+   "summary": "出産の無償化に向け、公的医療保険で賄う新仕組みが2028年2月に開始される。出産の基本単価を55万円とし、全妊婦へ2万円の現金給付を実施するほか、費用構造を本人が把握できるよう医療機関ごとの透明化を進める。（105字）",
    "link": "https://news.web.nhk/newsweb/na/nd-20261231de99619",
    "source": "NHK 政治",
    "lang": "ja",
    "date": "2026-12-31T10:42+09:00",
-   "title_ja": "2028年2月より出産無償化の新制度が開始、妊婦へ2万円給付も実施"
+   "title_ja": "2028年2月から出産無償化の新制度開始、基本単価55万円と妊婦へ現金給付"
   },
   {
    "category": "politics",
    "title": "高市首相 年頭所感“責任ある積極財政元年”",
-   "summary": "高市総理大臣は令和9年の年頭所感を発表し、今年を「責任ある積極財政元年」と位置づけた。GDP拡大や4月からの食料品消費税減税の実施など、経済最優先で政権運営を進める方針を示した。",
+   "summary": "高市首相は年頭所感を発表し、今年を「責任ある積極財政元年」と位置づけた。GDP拡大を通じた好循環の実現や、4月から実施する食料品の消費税減税など、経済を最優先とした政権運営を行う姿勢を明確にした。（99字）",
    "link": "https://news.web.nhk/newsweb/na/nd-20261231de99731",
    "source": "NHK 政治",
    "lang": "ja",
    "date": "2027-01-01T00:03+09:00",
-   "title_ja": "高市首相が年頭所感を発表、「責任ある積極財政元年」を掲げる"
+   "title_ja": "高市首相が年頭所感で「積極財政元年」を表明、4月の食料品減税へ"
   },
   {
    "category": "ai",
-   "title": "2026’s biggest power play",
-   "summary": "Metaがルイジアナ州に建設した新たなAIデータセンターは、ニューオーリンズ市の年間電力消費量の3倍を要すると予測された。これに伴い地元電力会社がインフラ拡張を迫られている。",
-   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "summary": "AIボイスレコーダーを展開するPlaudがデータ侵害を発表した。ハッカーによって利用者の録音データ、文字起こし、AIによる要約情報などが不正にアクセスされた可能性があり、プライベートな会話の漏洩が懸念されている。（106字）",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
    "source": "The Verge AI",
    "lang": "en",
-   "date": "2026-12-31T21:00+09:00",
-   "title_ja": "Metaの巨大AIデータセンター建設に伴う膨大な電力需要のインパクト"
+   "date": "2027-01-02T06:08+09:00",
+   "title_ja": "AIボイスレコーダーのPlaudでデータ侵害、録音や要約が流出の恐れ"
   },
   {
    "category": "ai",
-   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-   "summary": "Googleに対するサイバー攻撃により、最近公開された2つの「Gemini」AIモデルのコードがハッカーに窃取された疑いがあり、FBIが本格的な捜査を開始したことが報じられた。",
-   "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "summary": "Anthropicは、Claudeのチャットタイトルおよび位置情報データを不正防止対策プラットフォームSiftへ2年以上にわたり意図せず送信していたと公表した。同社はSiftにとって不要なデータであったと説明している。（107字）",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
    "source": "The Verge AI",
    "lang": "en",
-   "date": "2026-12-30T23:28+09:00",
-   "title_ja": "GoogleのGemini AIコード流出被害、FBIがサイバー攻撃として捜査"
+   "date": "2027-01-02T01:56+09:00",
+   "title_ja": "AnthropicがClaudeのチャット題名と位置情報を外部企業へ誤送信"
   },
   {
    "category": "startup",
-   "title": "AI will get cheaper to use, and pricier to build, in 2027",
-   "summary": "AI投資家や起業家は、2027年にAI利用の低価格化と開発インフラの集約が進むと予測している。最先端研究所の価格決定力低下が、企業の競合関係や投資戦略を再編する見込みだ。",
-   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+   "summary": "2026年はAI分野が投資家の熱狂を呼び、毎月のようにスタートアップが評価額10億ドル超のユニコーン企業へと成長した。本記事では、この1年間に新たにユニコーンの仲間入りを果たした約190社の詳細なリストを紹介する。（108字）",
+   "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
    "source": "TechCrunch",
    "lang": "en",
-   "date": "2026-12-30T00:45+09:00",
-   "title_ja": "2027年のAIは利用コストが下がる一方、開発費用は高騰へ"
-  },
-  {
-   "category": "startup",
-   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "summary": "半導体大手Nvidiaは直近数年間で100社を超えるAIスタートアップへ投資を行ってきた。本記事では、AI研究機関からロボット分野に至る同社の大型投資先をまとめている。",
-   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-   "source": "TechCrunch",
-   "lang": "en",
-   "date": "2026-12-30T01:05+09:00",
-   "title_ja": "Nvidiaが2023年以降に行った主なスタートアップ投資"
+   "date": "2027-01-01T01:00+09:00",
+   "title_ja": "2026年に新たに誕生した約190社のユニコーン企業一覧"
   },
   {
    "category": "finance",
    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "summary": "米連邦準備制度理事会（FRB）が公開した12月会合の議事要旨によると、当局者は今後も利上げが必要との見方を示しており、一部の参加者はより大幅な引き上げにも前向きであることが判明した。",
+   "summary": "米連邦準備制度理事会（FRB）が公表した12月会合の議事要旨によると、当局者らは今後の追加利上げを想定していることが判明した。一部の参加者は状況に応じて、より大幅な利上げを行うことにも柔軟な姿勢を示している。（105字）",
    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
    "source": "CNBC Markets",
    "lang": "en",
    "date": "2026-12-31T04:43+09:00",
-   "title_ja": "米FRB議事要旨、当局者は追加利上げを示唆"
-  },
-  {
-   "category": "finance",
-   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-   "summary": "中国のエアタクシー企業Ehangが、中国屋外では初となる航空運送事業許可をスリランカから取得した。同国は観光客向けにエアタクシーを運航する最初のアジア国家となる。",
-   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-   "source": "CNBC Markets",
-   "lang": "en",
-   "date": "2026-12-31T08:13+09:00",
-   "title_ja": "スリランカ、中国企業による観光用エアタクシーの運航許可を発行"
+   "title_ja": "米FRB会合議事録、追加利上げ支持と大幅利上げへの柔軟姿勢を示す"
   },
   {
    "category": "society",
-   "title": "【気象予報士解説】日本海側を中心に大雪 猛吹雪に警戒を",
-   "summary": "強い冬型の気圧配置の影響で、北日本から西日本の日本海側を中心に大雪となり積雪が急増するおそれがある。非常に強い風による猛吹雪や交通への影響にも警戒が必要とされる。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20270101de99852",
+   "title": "【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復",
+   "summary": "米国とイスラエルがイランに対して大規模な攻撃を実施したと発表した。これに対し、イラン側も報復として米国やイスラエルの基地などに向けてミサイル攻撃の第1波を開始し、戦闘の激化やエネルギーへの影響が懸念されている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2027-01-01T07:52+09:00",
-   "title_ja": "日本海側を中心に大雪や猛吹雪に警戒を"
+   "date": "2027-01-02T10:23+09:00",
+   "title_ja": "米国とイスラエルがイランを攻撃、イラン側も報復ミサイルを開始"
   },
   {
    "category": "society",
-   "title": "北日本～西日本の日本海側中心に大雪 猛吹雪も 交通影響は",
-   "summary": "強い冬型の気圧配置により、日本海側を中心とする広い地域で積雪が急増し猛吹雪となる見込みである。車の立ち往生など交通機関への深刻な影響が懸念され、警戒が呼びかけられている。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261231de99806",
+   "title": "【デスク解説】アメリカとイスラエル イランに大規模攻撃",
+   "summary": "米国とイスラエルがイランに対して大規模な攻撃を実施したと発表した。一方、イラン側も報復として米国やイスラエルの基地を標的にミサイル攻撃の第1波を開始したとしており、軍事衝突の激化やエネルギー供給への影響が警戒されている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00308",
    "source": "NHK 主要",
    "lang": "ja",
-   "date": "2027-01-01T06:15+09:00",
-   "title_ja": "北日本から西日本の日本海側で大雪や猛吹雪のおそれ"
+   "date": "2027-01-02T10:21+09:00",
+   "title_ja": "米国とイスラエルがイランへ大規模攻撃、イランも基地へ報復ミサイル"
   },
   {
    "category": "world",
-   "title": "EU ロシア産LNGの輸入を1月1日から全面的に禁止",
-   "summary": "ヨーロッパ連合（EU）は、ウクライナ侵攻を継続するロシアへの圧力を強めるため、1月1日よりロシア産液化天然ガス（LNG）の輸入を全面禁止した。エネルギー政策における大きな転換となる。",
-   "link": "https://news.web.nhk/newsweb/na/nd-20270101de99853",
+   "title": "ロシアとウクライナ 年末年始の停戦 双方が違反主張して終了",
+   "summary": "ロシアとウクライナによる年末年始の48時間停戦が2日朝に終了した。双方が相手側の違反行為を主張して反撃を実施したと発表しており、停戦期間の終了に伴って再び激しい戦闘が再開することが強く懸念されている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00205",
    "source": "NHK 国際",
    "lang": "ja",
-   "date": "2027-01-01T09:10+09:00",
-   "title_ja": "EUがロシア産LNGの輸入を全面的に禁止"
+   "date": "2027-01-02T06:34+09:00",
+   "title_ja": "ロシアとウクライナの年末年始停戦、双方が違反を主張し終了"
   },
   {
    "category": "world",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "summary": "米国はカナダに対する自動車関税を引き上げ、貿易摩擦を激化させた。専門家は、この課税措置が中国に次ぐ世界第2位の規模を誇る北米の自動車産業を混乱させる可能性があると指摘する。",
-   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
+   "title": "Explosions reported in Tel Aviv and Jerusalem",
+   "summary": "米国とイスラエルがイランへの攻撃を再開したことを受け、テルアビブやエルサレムで大きな爆発音が報告された。両国の攻撃に対するイラン側からの報復措置が開始されたことに関連した動きとみられている。",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "source": "Al Jazeera",
    "lang": "en",
-   "date": "2027-01-01T08:49+09:00",
-   "title_ja": "トランプ氏、カナダ産自動車への関税を引き上げ"
+   "date": "2027-01-02T09:24+09:00",
+   "title_ja": "テルアビブとエルサレムで爆発音、米とイスラエルの対イラン攻撃再開後"
+  },
+  {
+   "category": "science",
+   "title": "“海底に20ｍ段差”能登半島地震や過去地震の活断層か 富山大",
+   "summary": "石川県珠洲市沖の海底で、富山大学の研究チームが高さ約20メートルに達する活断層とみられる段差の撮影に成功した。能登半島地震や過去の大地震によって形成された断層である可能性が指摘されている。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270101de00180",
+   "source": "NHK 科学・文化",
+   "lang": "ja",
+   "date": "2027-01-02T05:53+09:00",
+   "title_ja": "能登半島沖の海底に高さ20メートルの段差、過去の地震活断層か"
   },
   {
    "category": "science",
    "title": "NSF must pause closing social sciences unit, judge orders",
-   "summary": "ホワイトハウスの予算案を受けて解体が進められていた全米科学財団（NSF）の社会・行動・経済科学部門について、連邦裁判所は同組織の閉鎖手続きを一時停止するよう命令を下した。",
+   "summary": "米連邦判事は、国立科学財団（NSF）の社会・行動・経済科学局の閉鎖手続きを一時停止するよう命じた。同部門は米国内の社会科学研究費の大部分を助成してきたが、ホワイトハウスの予算提案を受けて大幅に縮小されていた。",
    "link": "https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders",
    "source": "Science News",
    "lang": "en",
-   "date": "2027-01-01T10:31+09:00",
-   "title_ja": "米裁判所、全米科学財団による社会科学部門の閉鎖一時停止を命令"
-  },
-  {
-   "category": "law",
-   "title": "心の片隅に - 法務省",
-   "summary": "心の片隅に 法務省",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52aFpkbXo1eDNiTERiWUJ3QVNFR1I1eFhhMk5xNXE1R2xOOVNGY21qSHN2WUpQT05uNXpKTzdPNmFRVXE3cjhWS0padm4yanh2RGZsMXFn?oc=5",
-   "source": "国税庁・法務省・個人情報保護委員会",
-   "lang": "ja",
-   "date": "2027-01-01T07:50+09:00"
-  },
-  {
-   "category": "law",
-   "title": "国の債権に係る情報の公表 - 法務省",
-   "summary": "国の債権に係る情報の公表 法務省",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KYWpUZkI0ODhQczRUQ2gzYWZob1A1dlVOemNUOHpxUFRTWGdibTB5TEQwblYyVkVqamJlOXl1bmFLOWxGZzhqNXNmLW5yZVJKVkJSdXRR?oc=5",
-   "source": "国税庁・法務省・個人情報保護委員会",
-   "lang": "ja",
-   "date": "2027-01-01T07:20+09:00"
+   "date": "2027-01-02T10:29+09:00",
+   "title_ja": "米裁判所、国立科学財団の社会科学部門閉鎖を一時差し止め命令"
   },
   {
    "category": "environment",
-   "title": "温室効果ガス排出量算定・報告・公表制度 フロン類算定漏えい量報告・公表制度ウェブサイト - 環境省",
-   "summary": "温室効果ガス排出量算定・報告・公表制度 フロン類算定漏えい量報告・公表制度ウェブサイト 環境省",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmIxLWx5eG5ILXB2Y1laWXA5S3J4aTBENy1fdHp2Y19pbV9jYi1OWm9HSGZVRzBnQ3ZmRGxtaUJ1WXFwa0VGdnQ2VFIwdzI5QzhHS3dMN243S0pTSjhEaHBsZ3lQd0tDVXJ2cm1hekwzeEdLajc3OHRzUzVicU1TT0hLdnhMZXBVeUxyVGY3YWg1RGZNTnZvSVlFc3VWTVp1VEVraEs3NkI0RE05UnRyNzJNeUxvNFA1?oc=5",
-   "source": "環境省・資源エネルギー庁",
-   "lang": "ja",
-   "date": "2026-12-31T19:54+09:00"
+   "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+   "summary": "英国における2026年の電力需要が3年連続で増加した。電気自動車（EV）の急速な普及に加え、データセンターの電力消費の拡大や夏季の猛暑による影響が背景にあると分析されている。",
+   "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+   "source": "Carbon Brief",
+   "lang": "en",
+   "date": "2027-01-01T15:00+09:00",
+   "title_ja": "英国の電力需要が3年連続で増加、EV普及やデータセンター急増が影響"
   },
   {
    "category": "environment",
-   "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-   "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will a…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+   "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+   "summary": "英国で長年続いていた電力使用量の減少傾向が終わり、3年連続で増加に転じた。電気自動車の普及拡大に加え、人工知能（AI）の急速な利用増加や空調需要の高まりが電力消費を押し上げていると報告された。",
+   "link": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
    "source": "The Guardian Environment",
    "lang": "en",
-   "date": "2027-01-01T07:48+09:00"
-  },
-  {
-   "category": "work",
-   "title": "文部科学省所管特殊法人の理事長の任命について - 文部科学省",
-   "summary": "文部科学省所管特殊法人の理事長の任命について 文部科学省",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKd2tFMklxRTBRRnByNi1CUFJ4LWZRNWxHcUszd3ljYjVjYXZMYkY1S2dHLTFmMWl1b2FmY3hKRVNxLTd6SmJUSHprT2l6NXlsZEhHSFk1bUxMa3FaaVpiYTBGb3VEWWhGU1hV?oc=5",
-   "source": "文科省・大学ジャーナル・人事",
-   "lang": "ja",
-   "date": "2027-01-01T10:08+09:00"
-  },
-  {
-   "category": "work",
-   "title": "スポーツの「楽しさ」 - 文部科学省",
-   "summary": "スポーツの「楽しさ」 文部科学省",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XOGhacUIwT0Rxd0l0M3RUdks2RXh3MFduaXJXQVhYb1hKS3R1WEtZRjZOR3pETUZic1V3S3d4Skw1QkJERDAxWEpUbmsya1JpQmR6R3U3czdDeWhCUWdNVF9JRkMwTFcyZkgzNUVXTWtWWXVjZGxwdVpFbw?oc=5",
-   "source": "文科省・大学ジャーナル・人事",
-   "lang": "ja",
-   "date": "2027-01-01T07:18+09:00"
+   "date": "2027-01-01T15:00+09:00",
+   "title_ja": "英国内の電力使用量が3年連続増加、EV普及やAI利用拡大が要因"
   },
   {
    "category": "security",
-   "title": "災害相次ぐ2026年、防災技術に5年で官民2.6兆円投資 - NEWS SALT",
-   "summary": "災害相次ぐ2026年、防災技術に5年で官民2.6兆円投資 NEWS SALT",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5vb0NaLVdVY2xtVXVqZDFvam1jVTBBOXJYZktFVFpWaEgwVG5CWktiOUxBdnNBSklORUoyNmt3cUhyMy1N?oc=5",
-   "source": "Google News 災害・防衛",
-   "lang": "ja",
-   "date": "2027-01-01T09:27+09:00"
-  },
-  {
-   "category": "security",
-   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
-   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "summary": "改ざんされたWebサイトを通じて脆弱なiPhoneを攻撃し、セッションCookieを窃取してオンラインアカウントを乗っ取る新たなiOS向けエクスプロイトキット「d0wnp0ur」の展開が確認され、警戒が高まっている。",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
    "source": "BleepingComputer",
    "lang": "en",
-   "date": "2027-01-01T05:56+09:00"
+   "date": "2027-01-01T22:31+09:00",
+   "title_ja": "iPhoneを標的にセッション情報を盗む新エクスプロイト「d0wnp0ur」"
+  },
+  {
+   "category": "security",
+   "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+   "summary": "数カ月にわたる外交協議の膠着を経て、米国とイスラエルが金曜日にイラン国内の標的へ新たな空爆を実施した。軍事的な敵対関係が再び本格化し、中東地域における緊張が急速に高まっている。",
+   "link": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+   "source": "Defense News",
+   "lang": "en",
+   "date": "2027-01-02T10:05+09:00",
+   "title_ja": "米国とイスラエルがイランへ新たな空爆を実施、数カ月の膠着破り軍事衝突"
   }
  ]
 }
